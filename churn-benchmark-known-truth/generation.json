@@ -1,0 +1,554 @@
+{
+  "dataset": "Customer Churn Benchmark with Known Ground Truth",
+  "kaggle_slug": "customer-churn-benchmark-known-truth",
+  "made_with": "GenerateRealData (https://www.generaterealdata.com), AI/ML training data engine (scenario 'churn')",
+  "engine_version": "GenerateRealData AI/ML Engine v1 (2026-11-26)",
+  "seed": 20261126,
+  "rows_per_version": 100000,
+  "versions": {
+    "clean": {
+      "request": {
+        "scenario": "churn",
+        "rows": 100000,
+        "difficulty": 0.85,
+        "difficulty_label": "medium",
+        "relationship": "nonlinear",
+        "shares": [
+          0.8,
+          0.2
+        ],
+        "noise_rate": 0.0,
+        "noise_kind": "random",
+        "outlier_rate": 0.0,
+        "missing_rate": 0.0,
+        "missing_kind": "mcar",
+        "drift_kind": "",
+        "drift_size": "small",
+        "drift_mode": "sudden",
+        "drift_at": 0.6,
+        "leakage": false,
+        "split_kind": "stratified",
+        "valid_share": 0.15,
+        "test_share": 0.15,
+        "format": "csv",
+        "seed": 20261126,
+        "dispersion": "poisson",
+        "shortcut": false,
+        "fairness_group": "",
+        "fairness_ratio": 1.0,
+        "task": "",
+        "recipe": {},
+        "design": {}
+      },
+      "files_bytes": {
+        "train.csv": 7296291,
+        "valid.csv": 1563040,
+        "test.csv": 1563730,
+        "answer.json": 6269,
+        "row_truth.csv": 3374036
+      },
+      "scores": {
+        "split_scored": "test",
+        "rows_scored": 15000,
+        "main_score": "auc",
+        "interval_confidence": 0.9,
+        "best_possible": {
+          "auc": 0.8408,
+          "accuracy": 0.8385,
+          "interval_90": [
+            0.8276,
+            0.8514
+          ]
+        },
+        "baselines": {
+          "linear": {
+            "model": "logistic regression",
+            "auc": 0.8219,
+            "accuracy": 0.8317,
+            "interval_90": [
+              0.8106,
+              0.8327
+            ]
+          },
+          "boosted_trees": {
+            "model": "gradient-boosted trees (150 rounds, depth 3)",
+            "auc": 0.8383,
+            "accuracy": 0.8383,
+            "interval_90": [
+              0.8281,
+              0.85
+            ]
+          }
+        }
+      }
+    },
+    "label_noise": {
+      "request": {
+        "scenario": "churn",
+        "rows": 100000,
+        "difficulty": 0.85,
+        "difficulty_label": "medium",
+        "relationship": "nonlinear",
+        "shares": [
+          0.8,
+          0.2
+        ],
+        "noise_rate": 0.1,
+        "noise_kind": "harder_rows",
+        "outlier_rate": 0.0,
+        "missing_rate": 0.0,
+        "missing_kind": "mcar",
+        "drift_kind": "",
+        "drift_size": "small",
+        "drift_mode": "sudden",
+        "drift_at": 0.6,
+        "leakage": false,
+        "split_kind": "stratified",
+        "valid_share": 0.15,
+        "test_share": 0.15,
+        "format": "csv",
+        "seed": 20261126,
+        "dispersion": "poisson",
+        "shortcut": false,
+        "fairness_group": "",
+        "fairness_ratio": 1.0,
+        "task": "",
+        "recipe": {},
+        "design": {}
+      },
+      "files_bytes": {
+        "train.csv": 7295519,
+        "valid.csv": 1564482,
+        "test.csv": 1563060,
+        "answer.json": 6401,
+        "row_truth.csv": 3374036
+      },
+      "scores": {
+        "split_scored": "test",
+        "rows_scored": 15000,
+        "main_score": "auc",
+        "interval_confidence": 0.9,
+        "best_possible": {
+          "auc": 0.8185,
+          "accuracy": 0.7977,
+          "interval_90": [
+            0.8098,
+            0.8297
+          ]
+        },
+        "baselines": {
+          "linear": {
+            "model": "logistic regression",
+            "auc": 0.8032,
+            "accuracy": 0.7929,
+            "interval_90": [
+              0.7935,
+              0.8139
+            ]
+          },
+          "boosted_trees": {
+            "model": "gradient-boosted trees (150 rounds, depth 3)",
+            "auc": 0.8161,
+            "accuracy": 0.7985,
+            "interval_90": [
+              0.8052,
+              0.8277
+            ]
+          }
+        }
+      }
+    },
+    "missing_mnar": {
+      "request": {
+        "scenario": "churn",
+        "rows": 100000,
+        "difficulty": 0.85,
+        "difficulty_label": "medium",
+        "relationship": "nonlinear",
+        "shares": [
+          0.8,
+          0.2
+        ],
+        "noise_rate": 0.0,
+        "noise_kind": "random",
+        "outlier_rate": 0.0,
+        "missing_rate": 0.15,
+        "missing_kind": "mnar",
+        "drift_kind": "",
+        "drift_size": "small",
+        "drift_mode": "sudden",
+        "drift_at": 0.6,
+        "leakage": false,
+        "split_kind": "stratified",
+        "valid_share": 0.15,
+        "test_share": 0.15,
+        "format": "csv",
+        "seed": 20261126,
+        "dispersion": "poisson",
+        "shortcut": false,
+        "fairness_group": "",
+        "fairness_ratio": 1.0,
+        "task": "",
+        "recipe": {},
+        "design": {}
+      },
+      "files_bytes": {
+        "train.csv": 7201714,
+        "valid.csv": 1542852,
+        "test.csv": 1542997,
+        "answer.json": 6732,
+        "row_truth.csv": 3374036,
+        "missing_cells.csv": 1595137
+      },
+      "scores": {
+        "split_scored": "test",
+        "rows_scored": 15000,
+        "main_score": "auc",
+        "interval_confidence": 0.9,
+        "best_possible": {
+          "auc": 0.8418,
+          "accuracy": 0.8392,
+          "interval_90": [
+            0.8294,
+            0.8531
+          ]
+        },
+        "baselines": {
+          "linear": {
+            "model": "logistic regression",
+            "auc": 0.8218,
+            "accuracy": 0.8323,
+            "interval_90": [
+              0.8088,
+              0.8329
+            ]
+          },
+          "boosted_trees": {
+            "model": "gradient-boosted trees (150 rounds, depth 3)",
+            "auc": 0.835,
+            "accuracy": 0.8359,
+            "interval_90": [
+              0.8239,
+              0.8459
+            ]
+          }
+        }
+      }
+    },
+    "drift": {
+      "request": {
+        "scenario": "churn",
+        "rows": 100000,
+        "difficulty": 0.85,
+        "difficulty_label": "medium",
+        "relationship": "nonlinear",
+        "shares": [
+          0.8,
+          0.2
+        ],
+        "noise_rate": 0.0,
+        "noise_kind": "random",
+        "outlier_rate": 0.0,
+        "missing_rate": 0.0,
+        "missing_kind": "mcar",
+        "drift_kind": "concept",
+        "drift_size": "large",
+        "drift_mode": "gradual",
+        "drift_at": 0.6,
+        "leakage": false,
+        "split_kind": "time",
+        "valid_share": 0.15,
+        "test_share": 0.15,
+        "format": "csv",
+        "seed": 20261126,
+        "dispersion": "poisson",
+        "shortcut": false,
+        "fairness_group": "",
+        "fairness_ratio": 1.0,
+        "task": "",
+        "recipe": {},
+        "design": {}
+      },
+      "files_bytes": {
+        "train.csv": 7296541,
+        "valid.csv": 1563068,
+        "test.csv": 1563452,
+        "answer.json": 6501,
+        "row_truth.csv": 3374188
+      },
+      "scores": {
+        "split_scored": "test",
+        "rows_scored": 15000,
+        "main_score": "auc",
+        "interval_confidence": 0.9,
+        "best_possible": {
+          "auc": 0.8755,
+          "accuracy": 0.8563,
+          "interval_90": [
+            0.8653,
+            0.8838
+          ]
+        },
+        "baselines": {
+          "linear": {
+            "model": "logistic regression",
+            "auc": 0.832,
+            "accuracy": 0.8283,
+            "interval_90": [
+              0.8212,
+              0.8438
+            ]
+          },
+          "boosted_trees": {
+            "model": "gradient-boosted trees (150 rounds, depth 3)",
+            "auc": 0.8433,
+            "accuracy": 0.8301,
+            "interval_90": [
+              0.8347,
+              0.8555
+            ]
+          }
+        }
+      }
+    },
+    "leakage": {
+      "request": {
+        "scenario": "churn",
+        "rows": 100000,
+        "difficulty": 0.85,
+        "difficulty_label": "medium",
+        "relationship": "nonlinear",
+        "shares": [
+          0.8,
+          0.2
+        ],
+        "noise_rate": 0.0,
+        "noise_kind": "random",
+        "outlier_rate": 0.0,
+        "missing_rate": 0.0,
+        "missing_kind": "mcar",
+        "drift_kind": "",
+        "drift_size": "small",
+        "drift_mode": "sudden",
+        "drift_at": 0.6,
+        "leakage": true,
+        "split_kind": "stratified",
+        "valid_share": 0.15,
+        "test_share": 0.15,
+        "format": "csv",
+        "seed": 20261126,
+        "dispersion": "poisson",
+        "shortcut": false,
+        "fairness_group": "",
+        "fairness_ratio": 1.0,
+        "task": "",
+        "recipe": {},
+        "design": {}
+      },
+      "files_bytes": {
+        "train.csv": 7435897,
+        "valid.csv": 1594201,
+        "test.csv": 1593032,
+        "answer.json": 6797,
+        "row_truth.csv": 3374036
+      },
+      "scores": {
+        "split_scored": "test",
+        "rows_scored": 15000,
+        "main_score": "auc",
+        "interval_confidence": 0.9,
+        "best_possible": {
+          "auc": 0.848,
+          "accuracy": 0.8413,
+          "interval_90": [
+            0.8368,
+            0.8582
+          ]
+        },
+        "baselines": {
+          "linear": {
+            "model": "logistic regression",
+            "auc": 0.8277,
+            "accuracy": 0.8301,
+            "interval_90": [
+              0.8142,
+              0.8374
+            ]
+          },
+          "boosted_trees": {
+            "model": "gradient-boosted trees (150 rounds, depth 3)",
+            "auc": 0.8437,
+            "accuracy": 0.839,
+            "interval_90": [
+              0.833,
+              0.8557
+            ]
+          },
+          "linear_with_leak": {
+            "model": "logistic regression including retention_offer_sent",
+            "auc": 0.9799,
+            "accuracy": 0.9612
+          }
+        }
+      }
+    },
+    "shortcut": {
+      "request": {
+        "scenario": "churn",
+        "rows": 100000,
+        "difficulty": 0.85,
+        "difficulty_label": "medium",
+        "relationship": "nonlinear",
+        "shares": [
+          0.8,
+          0.2
+        ],
+        "noise_rate": 0.0,
+        "noise_kind": "random",
+        "outlier_rate": 0.0,
+        "missing_rate": 0.0,
+        "missing_kind": "mcar",
+        "drift_kind": "",
+        "drift_size": "small",
+        "drift_mode": "sudden",
+        "drift_at": 0.6,
+        "leakage": false,
+        "split_kind": "stratified",
+        "valid_share": 0.15,
+        "test_share": 0.15,
+        "format": "csv",
+        "seed": 20261126,
+        "dispersion": "poisson",
+        "shortcut": true,
+        "fairness_group": "",
+        "fairness_ratio": 1.0,
+        "task": "",
+        "recipe": {},
+        "design": {}
+      },
+      "files_bytes": {
+        "train.csv": 8416307,
+        "valid.csv": 1803056,
+        "test.csv": 1803746,
+        "answer.json": 6690,
+        "row_truth.csv": 3374036
+      },
+      "scores": {
+        "split_scored": "test",
+        "rows_scored": 15000,
+        "main_score": "auc",
+        "interval_confidence": 0.9,
+        "best_possible": {
+          "auc": 0.8408,
+          "accuracy": 0.8385,
+          "interval_90": [
+            0.8276,
+            0.8514
+          ]
+        },
+        "baselines": {
+          "linear": {
+            "model": "logistic regression",
+            "auc": 0.6734,
+            "accuracy": 0.6333,
+            "interval_90": [
+              0.6595,
+              0.6904
+            ],
+            "on_valid": {
+              "auc": 0.98,
+              "accuracy": 0.9595
+            }
+          },
+          "boosted_trees": {
+            "model": "gradient-boosted trees (150 rounds, depth 3)",
+            "auc": 0.677,
+            "accuracy": 0.6467,
+            "interval_90": [
+              0.6605,
+              0.6921
+            ]
+          }
+        }
+      }
+    },
+    "biased_labels": {
+      "request": {
+        "scenario": "churn",
+        "rows": 100000,
+        "difficulty": 0.85,
+        "difficulty_label": "medium",
+        "relationship": "nonlinear",
+        "shares": [
+          0.8,
+          0.2
+        ],
+        "noise_rate": 0.0,
+        "noise_kind": "random",
+        "outlier_rate": 0.0,
+        "missing_rate": 0.0,
+        "missing_kind": "mcar",
+        "drift_kind": "",
+        "drift_size": "small",
+        "drift_mode": "sudden",
+        "drift_at": 0.6,
+        "leakage": false,
+        "split_kind": "stratified",
+        "valid_share": 0.15,
+        "test_share": 0.15,
+        "format": "csv",
+        "seed": 20261126,
+        "dispersion": "poisson",
+        "shortcut": false,
+        "fairness_group": "Female",
+        "fairness_ratio": 1.5,
+        "task": "",
+        "recipe": {},
+        "design": {}
+      },
+      "files_bytes": {
+        "train.csv": 7854507,
+        "valid.csv": 1684219,
+        "test.csv": 1684200,
+        "answer.json": 6837,
+        "row_truth.csv": 3574051
+      },
+      "scores": {
+        "split_scored": "test",
+        "rows_scored": 15000,
+        "main_score": "auc",
+        "interval_confidence": 0.9,
+        "best_possible": {
+          "auc": 0.772,
+          "accuracy": 0.7934,
+          "interval_90": [
+            0.76,
+            0.7843
+          ]
+        },
+        "baselines": {
+          "linear": {
+            "model": "logistic regression",
+            "auc": 0.7674,
+            "accuracy": 0.7801,
+            "interval_90": [
+              0.7556,
+              0.7793
+            ]
+          },
+          "boosted_trees": {
+            "model": "gradient-boosted trees (150 rounds, depth 3)",
+            "auc": 0.7887,
+            "accuracy": 0.7901,
+            "interval_90": [
+              0.7792,
+              0.801
+            ]
+          }
+        }
+      }
+    }
+  },
+  "generated_on": "2026-11-26",
+  "licence": "Attribution 4.0 International (CC BY 4.0)"
+}

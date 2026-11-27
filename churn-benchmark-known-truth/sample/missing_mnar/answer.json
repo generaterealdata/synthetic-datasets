@@ -1,0 +1,284 @@
+{
+  "dataset": {
+    "scenario": "churn",
+    "title": "Customer churn",
+    "task": "binary",
+    "rows": 100000,
+    "target": "churned",
+    "target_meaning": "1 if the customer cancelled within the next month, else 0",
+    "classes": [
+      "0",
+      "1"
+    ],
+    "seed": 20261126,
+    "made_by": "GenerateRealData (https://www.generaterealdata.com)"
+  },
+  "request": {
+    "scenario": "churn",
+    "rows": 100000,
+    "difficulty": 0.85,
+    "difficulty_label": "medium",
+    "relationship": "nonlinear",
+    "shares": [
+      0.8,
+      0.2
+    ],
+    "noise_rate": 0.0,
+    "noise_kind": "random",
+    "outlier_rate": 0.0,
+    "missing_rate": 0.15,
+    "missing_kind": "mnar",
+    "drift_kind": "",
+    "drift_size": "small",
+    "drift_mode": "sudden",
+    "drift_at": 0.6,
+    "leakage": false,
+    "split_kind": "stratified",
+    "valid_share": 0.15,
+    "test_share": 0.15,
+    "format": "csv",
+    "seed": 20261126,
+    "dispersion": "poisson",
+    "shortcut": false,
+    "fairness_group": "",
+    "fairness_ratio": 1.0,
+    "task": "",
+    "recipe": {},
+    "design": {}
+  },
+  "true_rule": {
+    "parts": [
+      {
+        "name": "Month-to-month contract",
+        "kind": "map",
+        "columns": [
+          "contract_type"
+        ],
+        "formula": "score of contract_type (see mapping)",
+        "mean": 0.610773,
+        "sd": 0.436686,
+        "mapping": {
+          "Month-to-month": 1.0,
+          "One year": 0.25,
+          "Two year": 0.0
+        },
+        "importance": 0.2755
+      },
+      {
+        "name": "Short tenure",
+        "kind": "log",
+        "columns": [
+          "tenure_months"
+        ],
+        "formula": "log(1 + tenure_months)",
+        "mean": 2.793404,
+        "sd": 0.911605,
+        "importance": 0.2277
+      },
+      {
+        "name": "Monthly charges",
+        "kind": "linear",
+        "columns": [
+          "monthly_charges"
+        ],
+        "formula": "monthly_charges",
+        "mean": 53.800406,
+        "sd": 26.029327,
+        "importance": 0.0461
+      },
+      {
+        "name": "More than 1 support ticket",
+        "kind": "hinge",
+        "columns": [
+          "support_tickets_90d"
+        ],
+        "formula": "max(0, support_tickets_90d - 1)",
+        "mean": 0.25262,
+        "sd": 0.590206,
+        "importance": 0.082
+      },
+      {
+        "name": "Days since last login",
+        "kind": "log",
+        "columns": [
+          "days_since_last_login"
+        ],
+        "formula": "log(1 + days_since_last_login)",
+        "mean": 1.637532,
+        "sd": 0.846186,
+        "importance": 0.1116
+      },
+      {
+        "name": "Satisfaction score",
+        "kind": "linear",
+        "columns": [
+          "satisfaction_score"
+        ],
+        "formula": "satisfaction_score",
+        "mean": 7.03483,
+        "sd": 1.538667,
+        "importance": 0.1457
+      },
+      {
+        "name": "Autopay",
+        "kind": "flag",
+        "columns": [
+          "autopay"
+        ],
+        "formula": "autopay",
+        "mean": 0.51467,
+        "sd": 0.499785,
+        "importance": 0.0364
+      },
+      {
+        "name": "Products held",
+        "kind": "linear",
+        "columns": [
+          "products_held"
+        ],
+        "formula": "products_held",
+        "mean": 2.09081,
+        "sd": 1.147939,
+        "importance": 0.0205
+      },
+      {
+        "name": "Month-to-month contract with high charges",
+        "kind": "inter",
+        "columns": [
+          "contract_type",
+          "monthly_charges"
+        ],
+        "formula": "standardized contract_type x standardized monthly_charges",
+        "mean": 0.00461,
+        "sd": 0.999745,
+        "mapping": {
+          "Month-to-month": 1.0,
+          "One year": 0.0,
+          "Two year": 0.0
+        },
+        "importance": 0.0364
+      },
+      {
+        "name": "Age (young and old customers leave more)",
+        "kind": "ushape",
+        "columns": [
+          "age"
+        ],
+        "formula": "(age - its mean) squared",
+        "mean": 159.058356,
+        "sd": 204.747879,
+        "importance": 0.0091
+      },
+      {
+        "name": "Discount",
+        "kind": "linear",
+        "columns": [
+          "discount_pct"
+        ],
+        "formula": "discount_pct",
+        "mean": 5.01475,
+        "sd": 6.141419,
+        "importance": 0.0091
+      }
+    ],
+    "formula": "P(churned = 1) = 1 / (1 + exp(-(scale * F + intercept)))",
+    "F": "F = (S - S_mean) / S_sd, where S = sum of weight x standardized part (part - mean) / sd",
+    "scale": 1.704896,
+    "intercept": -2.047524,
+    "S_mean": 0.0,
+    "S_sd": 2.422898,
+    "weights": {
+      "Month-to-month contract": 1.1,
+      "Short tenure": -1.0,
+      "Monthly charges": 0.45,
+      "More than 1 support ticket": 0.6,
+      "Days since last login": 0.7,
+      "Satisfaction score": -0.8,
+      "Autopay": -0.4,
+      "Products held": -0.3,
+      "Month-to-month contract with high charges": 0.4,
+      "Age (young and old customers leave more)": 0.2,
+      "Discount": -0.2
+    }
+  },
+  "difficulty": {
+    "asked": 0.85,
+    "level": "medium",
+    "score": "AUC",
+    "best_possible_all_rows": 0.8477,
+    "relationship": "nonlinear"
+  },
+  "target": {
+    "positive_share_asked": 0.2,
+    "positive_share_made": 0.2,
+    "positive_share_before_noise": 0.2
+  },
+  "label_noise": null,
+  "outliers": null,
+  "missing_values": {
+    "mechanism": "mnar",
+    "meaning": "Missing not at random: higher values are more likely to be missing",
+    "rate_asked": 0.15,
+    "columns": {
+      "satisfaction_score": {
+        "missing": 15164,
+        "share": 0.1516
+      },
+      "days_since_last_login": {
+        "missing": 14938,
+        "share": 0.1494
+      },
+      "total_charges": {
+        "missing": 15051,
+        "share": 0.1505
+      }
+    },
+    "cells_file": "missing_cells.csv"
+  },
+  "drift": null,
+  "leakage": null,
+  "shortcut": null,
+  "fairness": null,
+  "splits": {
+    "kind": "stratified",
+    "rows": {
+      "train": 70000,
+      "valid": 15000,
+      "test": 15000
+    }
+  },
+  "scores": {
+    "split_scored": "test",
+    "rows_scored": 15000,
+    "main_score": "auc",
+    "interval_confidence": 0.9,
+    "best_possible": {
+      "auc": 0.8418,
+      "accuracy": 0.8392,
+      "interval_90": [
+        0.8294,
+        0.8531
+      ]
+    },
+    "baselines": {
+      "linear": {
+        "model": "logistic regression",
+        "auc": 0.8218,
+        "accuracy": 0.8323,
+        "interval_90": [
+          0.8088,
+          0.8329
+        ]
+      },
+      "boosted_trees": {
+        "model": "gradient-boosted trees (150 rounds, depth 3)",
+        "auc": 0.835,
+        "accuracy": 0.8359,
+        "interval_90": [
+          0.8239,
+          0.8459
+        ]
+      }
+    }
+  }
+}

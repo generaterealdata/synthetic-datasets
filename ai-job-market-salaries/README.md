@@ -2,7 +2,7 @@
 
 **509K AI and data job postings, 42 columns: pay, skills, hiring in 21 countries.**
 
-> **Made with [GenerateRealData](https://www.generaterealdata.com?ref=github).** You can create your own realistic datasets like this one in minutes, from a single table to a full database with many linked tables. Just describe what you need in plain English, or upload your SQL schema. IDs match across tables, totals add up, and your business rules hold on every row. With 232 data types and 222 built-in generators, it has one of the largest libraries of any test data generator. **Try it free at [www.generaterealdata.com](https://www.generaterealdata.com?ref=github)**, or write to support@generaterealdata.com.
+> **Made with [GenerateRealData](https://www.generaterealdata.com?ref=github).** GenerateRealData makes realistic synthetic data of every kind for testing, demos and AI: SQL databases with many linked tables, NoSQL collections, knowledge graphs, time series, PDF and Word documents, AI-written text, and AI/ML training data with known truth (the true rule behind every label, the best score a model can reach, and every planted problem labelled). Describe what you need in plain English, or upload your SQL schema or a sample of your data, and get a dataset like this one in minutes. IDs match across tables, totals add up, and your business rules hold on every row. It has a broad library of built-in generators for realistic test data. **Start free at [www.generaterealdata.com](https://www.generaterealdata.com?ref=github)**, no card needed, or write to support@generaterealdata.com.
 
 509,441 job postings for AI, machine-learning and data roles, posted between January 2024 and September 2026 by 510 companies in 49 cities and 21 countries. Each posting has the role and level, the company, the location, what the job asks for (degree, skills, framework, LLM experience, Python, cloud), the pay (yearly salary in USD and in local currency, bonus, equity, paid leave) and how hiring went (applicants, views, status, days to fill). The main file is one wide table that works on its own; two small lookup tables describe the companies and the cities. All companies are fictional.
 
@@ -13,7 +13,7 @@
 | Full data | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/500k-ai-jobs-and-salaries-dataset): CSV files and a SQLite database |
 | Sample in this folder | [`sample/`](sample/), a connected slice of up to 1,000 rows per table |
 | Licence | [CC BY 4.0](../LICENSE): free to use, share and adapt, with credit |
-| Made with | [GenerateRealData](https://www.generaterealdata.com/use-cases/machine-learning-training-data/?ref=github), a relational synthetic data generator with 232 data types and 222 built-in generators, one of the largest libraries of any test data generator; fully synthetic, no real records |
+| Made with | [GenerateRealData](https://www.generaterealdata.com/use-cases/machine-learning-training-data/?ref=github), a synthetic data generator for every kind of data (SQL databases, NoSQL, knowledge graphs, time series, documents, and AI/ML training data with known truth), with built-in generators for realistic values and rules; fully synthetic, no real records |
 
 ## What makes it useful
 

@@ -31,6 +31,14 @@ The same engine also makes document databases and knowledge graphs. Each comes r
 | [Food Delivery NoSQL Database (MongoDB)](food-delivery-nosql/) | MongoDB (+ JSON Lines) | 6 collections | 512,550 documents | MongoDB practice, nested JSON, document-to-table ETL | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/food-delivery-nosql-database-mongodb) |
 | [Bank Fraud & AML Knowledge Graph (Neo4j)](banking-knowledge-graph/) | Neo4j (+ CSV) | 10 labels, 14 relationship types | 539,361 nodes, 2,066,637 relationships | Cypher, graph analytics, fraud and AML features | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/banking-payments-knowledge-graph-neo4j) |
 
+## ML benchmark datasets
+
+Controlled tabular benchmarks with known latent probabilities, answer keys and per-row ground truth flags for label noise, MNAR missingness, concept drift, leakage, shortcuts and label bias.
+
+| Dataset | Versions | Size | Target | Good for | Full data |
+|---|---|---|---|---|---|
+| [Customer Churn Benchmark with Known Ground Truth](churn-benchmark-known-truth/) | 7 (`clean`, `label_noise`, `missing_mnar`, `drift`, `leakage`, `shortcut`, `biased_labels`) | 700,000 rows (100,000 per version) | `churned` | Model benchmarking, leakage/shortcut auditing, drift and fairness tests | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/customer-churn-benchmark-known-truth) |
+
 ## What is in each folder
 
 | File | What it is |
@@ -76,7 +84,7 @@ For the NoSQL and knowledge graph datasets, run `proof_queries.js` with mongosh 
 
 ## How the data is made
 
-The datasets are generated with [GenerateRealData](https://www.generaterealdata.com), a relational synthetic data generator with 232 data types and 222 built-in generators, one of the largest libraries of any test data generator, from a database schema plus rules in plain terms (for example: a payment equals its order total; a cancelled order has no shipment). Each run uses a fixed seed, so it can be repeated exactly: [`scripts/recreate.py`](scripts/recreate.py) rebuilds any of the SQL datasets above through the [API](https://www.generaterealdata.com/docs/api/). No value is edited after generation, and no field is written by AI.
+The datasets are generated with [GenerateRealData](https://www.generaterealdata.com), a synthetic data generator for every kind of data (SQL databases, NoSQL, knowledge graphs, time series, documents, and AI/ML training data with known truth), with built-in generators for realistic values and rules, from a database schema plus rules in plain terms (for example: a payment equals its order total; a cancelled order has no shipment). Each run uses a fixed seed, so it can be repeated exactly: [`scripts/recreate.py`](scripts/recreate.py) rebuilds any of the SQL datasets above through the [API](https://www.generaterealdata.com/docs/api/). No value is edited after generation, and no field is written by AI.
 
 Each data card also has a *Good to know* section listing what the dataset does not model. Read it before drawing conclusions: these are teaching and testing datasets, not samples of a real population.
 

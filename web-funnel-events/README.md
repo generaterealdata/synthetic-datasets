@@ -2,7 +2,7 @@
 
 **Sessions that walk a shop funnel step by step, with real drop-off.**
 
-> **Made with [GenerateRealData](https://www.generaterealdata.com?ref=github).** You can create your own realistic datasets like this one in minutes, from a single table to a full database with many linked tables. Just describe what you need in plain English, or upload your SQL schema. IDs match across tables, totals add up, and your business rules hold on every row. With 232 data types and 222 built-in generators, it has one of the largest libraries of any test data generator. **Try it free at [www.generaterealdata.com](https://www.generaterealdata.com?ref=github)**, or write to support@generaterealdata.com.
+> **Made with [GenerateRealData](https://www.generaterealdata.com?ref=github).** GenerateRealData makes realistic synthetic data of every kind for testing, demos and AI: SQL databases with many linked tables, NoSQL collections, knowledge graphs, time series, PDF and Word documents, AI-written text, and AI/ML training data with known truth (the true rule behind every label, the best score a model can reach, and every planted problem labelled). Describe what you need in plain English, or upload your SQL schema or a sample of your data, and get a dataset like this one in minutes. IDs match across tables, totals add up, and your business rules hold on every row. It has a broad library of built-in generators for realistic test data. **Start free at [www.generaterealdata.com](https://www.generaterealdata.com?ref=github)**, no card needed, or write to support@generaterealdata.com.
 
 Website tracking for an online outdoor shop, 1 July to 30 September 2026. Each session is one journey through the funnel: it starts, searches or views products, adds to the cart, begins checkout and either purchases or leaves. Events are ordered within the session, time moves forward, and every purchase has a matching conversion.
 
@@ -13,7 +13,7 @@ Website tracking for an online outdoor shop, 1 July to 30 September 2026. Each s
 | Full data | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/synthetic-web-analytics-funnel-events): CSV files and a SQLite database |
 | Sample in this folder | [`sample/`](sample/), a connected slice of up to 1,000 rows per table |
 | Licence | [CC BY 4.0](../LICENSE): free to use, share and adapt, with credit |
-| Made with | [GenerateRealData](https://www.generaterealdata.com/use-cases/user-behavior-data/?ref=github), a relational synthetic data generator with 232 data types and 222 built-in generators, one of the largest libraries of any test data generator; fully synthetic, no real records |
+| Made with | [GenerateRealData](https://www.generaterealdata.com/use-cases/user-behavior-data/?ref=github), a synthetic data generator for every kind of data (SQL databases, NoSQL, knowledge graphs, time series, documents, and AI/ML training data with known truth), with built-in generators for realistic values and rules; fully synthetic, no real records |
 
 ## What makes it useful
 

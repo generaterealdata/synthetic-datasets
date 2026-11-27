@@ -1,0 +1,129 @@
+{
+  "dataset": "Customer Churn Benchmark with Known Ground Truth",
+  "base_columns": {
+    "customer_id": {
+      "type": "string",
+      "description": "Unique customer identifier (C0000001 to C0100000), shared across all 7 versions."
+    },
+    "snapshot_date": {
+      "type": "string",
+      "description": "Snapshot date in 2025 (YYYY-MM-DD)."
+    },
+    "age": {
+      "type": "integer",
+      "description": "Customer age in years."
+    },
+    "region": {
+      "type": "string",
+      "description": "Customer home region."
+    },
+    "plan_type": {
+      "type": "string",
+      "description": "Subscription plan tier."
+    },
+    "contract_type": {
+      "type": "string",
+      "description": "Contract length (Month-to-month, One year, Two year)."
+    },
+    "tenure_months": {
+      "type": "integer",
+      "description": "Months as an active customer."
+    },
+    "monthly_charges": {
+      "type": "float",
+      "description": "Monthly bill in USD."
+    },
+    "total_charges": {
+      "type": "float",
+      "description": "Total amount billed so far in USD."
+    },
+    "products_held": {
+      "type": "integer",
+      "description": "Number of telecom products held."
+    },
+    "support_tickets_90d": {
+      "type": "integer",
+      "description": "Support tickets opened in the last 90 days."
+    },
+    "days_since_last_login": {
+      "type": "integer",
+      "description": "Days since the last app or web login."
+    },
+    "payment_method": {
+      "type": "string",
+      "description": "How the customer pays (electronic check, card, bank transfer, mailed check)."
+    },
+    "autopay": {
+      "type": "integer",
+      "description": "1 if automatic payments are enabled, else 0."
+    },
+    "satisfaction_score": {
+      "type": "integer",
+      "description": "Most recent customer survey score, 1 (poor) to 10 (excellent)."
+    },
+    "discount_pct": {
+      "type": "integer",
+      "description": "Percentage discount on the plan."
+    },
+    "retention_offer_sent": {
+      "type": "integer",
+      "description": "Leakage column (leakage version only): 1 if retention team sent an offer after cancellation."
+    },
+    "record_source": {
+      "type": "string",
+      "description": "Shortcut column (shortcut version only): aligned with churned in train/valid, random in test."
+    },
+    "gender": {
+      "type": "string",
+      "description": "Protected attribute (biased_labels version only; never used in the true churn rule): Female or Male."
+    },
+    "churned": {
+      "type": "integer",
+      "description": "Observed target label: 1 if cancelled within the next month, else 0."
+    }
+  },
+  "row_truth_columns": {
+    "row_id": {
+      "type": "string",
+      "description": "Row identifier (R0000001 to R0100000)."
+    },
+    "split": {
+      "type": "string",
+      "description": "Assigned split: train, valid, or test."
+    },
+    "true_probability": {
+      "type": "float",
+      "description": "True calibrated churn probability from the latent rule before noise/bias."
+    },
+    "true_label": {
+      "type": "integer",
+      "description": "Unbiased ground-truth outcome drawn from true_probability."
+    },
+    "churned": {
+      "type": "integer",
+      "description": "Observed target label matching train/valid/test (after any label noise or label bias)."
+    },
+    "label_flipped": {
+      "type": "integer",
+      "description": "1 if label noise flipped churned away from true_label, else 0."
+    },
+    "label_biased": {
+      "type": "integer",
+      "description": "1 if biased_labels flipped churned to 1 for the protected group, else 0 (biased_labels version)."
+    }
+  },
+  "missing_cells_columns": {
+    "row_id": {
+      "type": "string",
+      "description": "Matches customer_id in splits."
+    },
+    "column": {
+      "type": "string",
+      "description": "Blanked column name."
+    },
+    "true_value": {
+      "type": "float",
+      "description": "True unmasked value before MNAR removal."
+    }
+  }
+}

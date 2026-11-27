@@ -1,0 +1,101 @@
+"customer_id","snapshot_date","age","region","plan_type","contract_type","tenure_months","monthly_charges","total_charges","products_held","support_tickets_90d","days_since_last_login","payment_method","autopay","satisfaction_score","discount_pct","churned"
+"C0000001","2025-01-01",35,"South","Premium","Month-to-month",25,79.45,1930.52,3,1,24,"Electronic check",0,9,0,0
+"C0000002","2025-01-01",39,"North","Standard","Two year",18,65.56,1152.71,2,0,3,"Electronic check",1,7,0,0
+"C0000003","2025-01-01",47,"West","Basic","Two year",44,27.83,1208.68,2,1,4,"Bank transfer",1,9,0,0
+"C0000005","2025-01-01",43,"Central","Basic","Month-to-month",27,33.42,878.61,2,1,6,"PayPal",0,,10,0
+"C0000007","2025-01-01",53,"Central","Standard","Month-to-month",5,51.3,251.72,1,2,1,"Bank transfer",1,7,0,0
+"C0000009","2025-01-01",46,"West","Standard","One year",25,69.84,1719.56,1,1,,"Electronic check",0,7,10,0
+"C0000011","2025-01-01",49,"East","Basic","Two year",19,27.44,530.07,1,2,9,"Electronic check",0,6,0,0
+"C0000012","2025-01-01",24,"Central","Basic","Month-to-month",8,37.31,291.77,1,0,3,"Credit card",0,9,0,1
+"C0000015","2025-01-01",41,"North","Basic","Month-to-month",9,26.9,233.64,2,1,0,"Electronic check",0,,0,0
+"C0000016","2025-01-01",57,"North","Standard","One year",19,66.62,1240.28,2,0,,"Electronic check",0,9,0,0
+"C0000018","2025-01-01",52,"North","Basic","One year",21,27.92,588.23,3,1,8,"Credit card",0,7,0,0
+"C0000019","2025-01-01",36,"South","Premium","Month-to-month",15,88.91,1300,2,1,22,"Bank transfer",0,,20,0
+"C0000020","2025-01-01",60,"North","Basic","One year",42,26.49,1083.36,4,0,5,"Bank transfer",1,6,0,0
+"C0000021","2025-01-01",53,"South","Premium","Month-to-month",12,95.33,1113.13,3,0,13,"Bank transfer",0,,0,1
+"C0000022","2025-01-01",18,"South","Standard","Month-to-month",1,53.15,53.64,3,0,2,"Credit card",0,7,20,1
+"C0000023","2025-01-01",43,"North","Standard","Month-to-month",4,53.32,206.23,3,1,5,"PayPal",1,6,0,1
+"C0000024","2025-01-01",51,"West","Standard","Two year",34,55.25,1803.91,3,2,9,"Bank transfer",1,7,5,0
+"C0000025","2025-01-01",47,"South","Basic","Month-to-month",11,27.07,302.32,1,1,1,"Credit card",1,6,0,0
+"C0000026","2025-01-01",28,"East","Standard","Month-to-month",9,52.6,,2,0,11,"Credit card",1,8,5,1
+"C0000027","2025-01-01",57,"East","Standard","Month-to-month",18,72.73,1290.62,1,0,16,"Credit card",1,9,10,0
+"C0000028","2025-01-01",42,"South","Basic","Month-to-month",4,25.2,98.18,1,1,1,"Bank transfer",0,5,0,1
+"C0000032","2025-01-01",60,"North","Standard","One year",27,68.06,1868.48,3,0,1,"Electronic check",0,,0,0
+"C0000034","2025-01-01",24,"West","Basic","Month-to-month",32,29.03,927.32,1,0,2,"Electronic check",0,7,10,0
+"C0000036","2025-01-01",53,"West","Premium","Month-to-month",30,108.64,3181.11,2,0,6,"Credit card",1,,0,0
+"C0000038","2025-01-01",34,"Central","Basic","Month-to-month",16,23.77,,3,1,,"Credit card",1,6,10,0
+"C0000040","2025-01-01",45,"West","Basic","Month-to-month",9,32.72,292.01,2,0,,"Bank transfer",0,,0,0
+"C0000041","2025-01-01",32,"Central","Premium","One year",16,85.11,,6,1,0,"Credit card",1,8,0,0
+"C0000043","2025-01-01",22,"South","Basic","Month-to-month",30,31.32,943.58,1,0,0,"Credit card",1,10,0,0
+"C0000044","2025-01-01",27,"South","Basic","Two year",22,35.3,776.34,1,2,,"Bank transfer",0,,10,0
+"C0000045","2025-01-01",71,"West","Basic","Month-to-month",6,33.84,,1,0,4,"PayPal",0,5,15,1
+"C0000046","2025-01-01",57,"South","Standard","Two year",76,61.46,4750.24,2,0,3,"PayPal",0,9,20,0
+"C0000048","2025-01-01",32,"East","Premium","One year",50,93.26,4667.21,6,0,0,"Bank transfer",0,7,0,0
+"C0000049","2025-01-01",31,"Central","Standard","Month-to-month",11,60.97,654.21,2,0,7,"Credit card",0,6,5,0
+"C0000050","2025-01-01",33,"West","Standard","Month-to-month",13,70.61,885.22,2,0,6,"Credit card",1,9,10,0
+"C0000051","2025-01-01",35,"North","Standard","One year",12,63.59,747.43,1,1,3,"Bank transfer",1,8,10,0
+"C0000052","2025-01-01",63,"North","Basic","Month-to-month",3,31.21,94.24,1,2,1,"Credit card",1,5,0,1
+"C0000055","2025-01-01",20,"Central","Basic","Month-to-month",10,20.53,198.34,2,0,7,"PayPal",0,8,10,0
+"C0000056","2025-01-01",22,"South","Standard","Month-to-month",7,57.1,402.42,1,0,20,"Electronic check",0,,15,1
+"C0000058","2025-01-01",50,"North","Premium","One year",45,85.85,3767.67,2,2,4,"Electronic check",0,5,5,0
+"C0000059","2025-01-01",47,"Central","Premium","One year",9,80.78,729.67,2,1,,"PayPal",0,5,0,0
+"C0000060","2025-01-01",74,"West","Basic","Month-to-month",9,30.41,265.7,2,1,19,"Bank transfer",1,7,0,0
+"C0000063","2025-01-01",36,"West","Standard","One year",58,54.13,3110.6,2,3,5,"Credit card",1,6,5,0
+"C0000065","2025-01-01",33,"South","Standard","Month-to-month",9,58.23,529.27,6,0,0,"Bank transfer",0,7,20,0
+"C0000066","2025-01-01",51,"North","Basic","Two year",17,23.17,384.87,1,2,1,"Bank transfer",1,8,0,0
+"C0000067","2025-01-01",47,"West","Basic","One year",16,31.06,501.72,1,0,,"Credit card",1,10,10,0
+"C0000069","2025-01-01",48,"West","Standard","Month-to-month",19,55.47,,3,2,,"PayPal",0,5,10,1
+"C0000070","2025-01-01",50,"West","Standard","Month-to-month",40,58.51,2329.06,3,0,6,"Bank transfer",1,7,20,0
+"C0000071","2025-01-01",50,"East","Basic","Two year",71,24.62,,1,2,6,"Credit card",0,6,0,0
+"C0000072","2025-01-01",50,"Central","Basic","Two year",96,26.6,2511.25,1,1,,"Bank transfer",1,7,0,0
+"C0000073","2025-01-01",35,"East","Basic","Two year",71,27.46,,3,1,2,"Bank transfer",1,6,10,0
+"C0000076","2025-01-01",33,"Central","Basic","Two year",23,29.06,667.93,2,1,1,"Electronic check",0,9,15,0
+"C0000077","2025-01-01",32,"West","Basic","Two year",52,26.54,1356.31,3,1,13,"PayPal",0,7,0,0
+"C0000078","2025-01-01",52,"South","Premium","Month-to-month",21,99.73,2025.71,5,3,2,"Bank transfer",0,6,0,1
+"C0000079","2025-01-01",20,"South","Basic","One year",15,34.1,520.09,4,0,11,"Electronic check",0,7,15,0
+"C0000081","2025-01-01",23,"North","Basic","Two year",49,26.55,,2,2,4,"Electronic check",0,4,0,0
+"C0000082","2025-01-01",36,"South","Premium","Month-to-month",3,97.92,285.04,2,0,6,"Electronic check",0,,15,0
+"C0000083","2025-01-01",34,"South","Premium","Month-to-month",6,98.13,586.42,3,0,20,"Electronic check",1,8,15,0
+"C0000084","2025-01-01",43,"East","Standard","Month-to-month",5,56.55,272.71,3,1,,"Bank transfer",1,5,15,0
+"C0000085","2025-01-01",59,"Central","Standard","Month-to-month",3,70.63,214.51,3,2,3,"Bank transfer",1,6,5,0
+"C0000086","2025-01-01",55,"West","Standard","Month-to-month",6,56.96,343.88,3,2,8,"Electronic check",0,5,0,0
+"C0000092","2025-01-01",52,"North","Basic","One year",12,31.75,367.66,1,1,0,"Bank transfer",0,7,0,0
+"C0000093","2025-01-01",43,"North","Standard","One year",28,57.86,1640.77,2,0,4,"Bank transfer",0,8,0,0
+"C0000094","2025-01-01",55,"South","Basic","Two year",26,32.11,839.06,1,1,10,"PayPal",0,5,5,0
+"C0000096","2025-01-01",33,"South","Standard","Month-to-month",14,57.11,811.54,1,1,3,"Credit card",1,10,15,0
+"C0000098","2025-01-01",66,"Central","Standard","One year",15,59.45,907.52,3,0,16,"Electronic check",0,7,5,0
+"C0000099","2025-01-01",51,"East","Basic","Two year",87,36.43,3205.76,1,0,2,"PayPal",0,8,0,0
+"C0000103","2025-01-01",18,"West","Standard","Month-to-month",1,62.71,60.29,2,0,7,"Electronic check",0,7,0,1
+"C0000104","2025-01-01",35,"North","Basic","Two year",5,22.47,108.64,1,0,3,"Electronic check",0,7,5,0
+"C0000105","2025-01-01",44,"North","Standard","Month-to-month",39,56.64,2157.1,2,1,,"Bank transfer",1,5,0,1
+"C0000106","2025-01-01",38,"South","Standard","Month-to-month",17,72.98,1210.84,2,0,12,"Electronic check",0,7,0,1
+"C0000107","2025-01-01",42,"East","Basic","Month-to-month",8,38.06,304.27,2,1,13,"Credit card",1,9,0,0
+"C0000108","2025-01-01",31,"West","Standard","Month-to-month",7,60.28,411.45,3,0,3,"Credit card",1,7,0,0
+"C0000109","2025-01-01",51,"North","Basic","Two year",74,24.1,1729.44,2,1,1,"Credit card",0,5,10,0
+"C0000110","2025-01-01",18,"South","Basic","Two year",1,27.96,26.87,3,1,3,"Bank transfer",0,6,0,0
+"C0000111","2025-01-01",31,"South","Standard","Month-to-month",6,47,277.11,3,1,9,"Bank transfer",1,7,0,0
+"C0000113","2025-01-01",43,"East","Premium","One year",28,98.82,,2,1,13,"PayPal",1,7,15,0
+"C0000115","2025-01-01",48,"West","Premium","Two year",62,92.46,5722.69,3,0,12,"Electronic check",0,5,0,0
+"C0000116","2025-01-01",44,"Central","Premium","Month-to-month",5,77.75,393.65,4,0,1,"Electronic check",0,,15,0
+"C0000117","2025-01-01",18,"North","Standard","Month-to-month",1,57.42,55.84,3,1,2,"Credit card",1,8,10,1
+"C0000118","2025-01-01",60,"Central","Basic","Month-to-month",16,24.62,391.56,2,2,4,"Electronic check",0,3,0,1
+"C0000121","2025-01-01",53,"West","Basic","Two year",31,28.4,869.64,1,0,6,"Bank transfer",0,7,0,0
+"C0000122","2025-01-01",61,"Central","Standard","One year",42,61.57,2579.92,4,3,17,"Electronic check",0,5,10,0
+"C0000124","2025-01-01",43,"North","Standard","Month-to-month",1,65.67,64.22,1,2,1,"Electronic check",0,4,15,1
+"C0000126","2025-01-01",61,"Central","Standard","Two year",67,68.07,4455.19,2,2,4,"Electronic check",0,3,15,0
+"C0000127","2025-01-01",36,"West","Premium","One year",16,112.58,,2,0,4,"PayPal",0,6,10,0
+"C0000129","2025-01-01",44,"West","Standard","Month-to-month",17,72.34,,3,2,2,"Electronic check",0,,0,0
+"C0000130","2025-01-01",37,"East","Standard","Two year",90,62.7,5435.26,1,0,0,"Bank transfer",1,,15,0
+"C0000132","2025-01-01",35,"South","Basic","Two year",14,27.58,382.9,1,1,,"Credit card",0,6,0,0
+"C0000134","2025-01-01",63,"North","Standard","Month-to-month",6,52.19,301.38,1,0,16,"Credit card",1,8,0,1
+"C0000135","2025-01-01",25,"Central","Basic","Month-to-month",7,29.81,201.01,1,0,4,"Electronic check",0,8,20,0
+"C0000136","2025-01-01",42,"Central","Basic","One year",18,31.91,576.92,2,0,,"Electronic check",0,,15,0
+"C0000137","2025-01-01",40,"Central","Basic","Two year",47,26.61,1203.83,2,1,4,"Bank transfer",1,8,5,0
+"C0000138","2025-01-01",22,"Central","Basic","Two year",49,28.32,1350.2,1,1,9,"Bank transfer",0,6,0,0
+"C0000139","2025-01-01",29,"Central","Standard","Month-to-month",4,63.9,251.9,2,4,4,"Credit card",1,,0,1
+"C0000141","2025-01-01",43,"East","Standard","Month-to-month",10,48.4,464.67,5,0,6,"Credit card",1,9,15,0
+"C0000144","2025-01-01",40,"West","Standard","Two year",17,57.41,984.51,2,1,14,"Electronic check",0,5,0,0
+"C0000146","2025-01-01",32,"West","Basic","Two year",18,30.37,546.51,1,0,6,"Bank transfer",0,6,15,0
+"C0000147","2025-01-01",39,"North","Basic","One year",37,37.25,1390.38,1,1,0,"Credit card",1,7,20,0
+"C0000148","2025-01-01",62,"South","Standard","Month-to-month",17,54.29,915.13,2,2,,"Credit card",1,,0,1
+"C0000149","2025-01-01",42,"North","Basic","Month-to-month",10,28.5,277.82,2,0,6,"PayPal",1,8,0,0

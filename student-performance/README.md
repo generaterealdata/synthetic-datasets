@@ -2,7 +2,7 @@
 
 **102K high-school students: study, sleep, screen time, family and exam scores.**
 
-> **Made with [GenerateRealData](https://www.generaterealdata.com?ref=github).** You can create your own realistic datasets like this one in minutes, from a single table to a full database with many linked tables. Just describe what you need in plain English, or upload your SQL schema. IDs match across tables, totals add up, and your business rules hold on every row. With 232 data types and 222 built-in generators, it has one of the largest libraries of any test data generator. **Try it free at [www.generaterealdata.com](https://www.generaterealdata.com?ref=github)**, or write to support@generaterealdata.com.
+> **Made with [GenerateRealData](https://www.generaterealdata.com?ref=github).** GenerateRealData makes realistic synthetic data of every kind for testing, demos and AI: SQL databases with many linked tables, NoSQL collections, knowledge graphs, time series, PDF and Word documents, AI-written text, and AI/ML training data with known truth (the true rule behind every label, the best score a model can reach, and every planted problem labelled). Describe what you need in plain English, or upload your SQL schema or a sample of your data, and get a dataset like this one in minutes. IDs match across tables, totals add up, and your business rules hold on every row. It has a broad library of built-in generators for realistic test data. **Start free at [www.generaterealdata.com](https://www.generaterealdata.com?ref=github)**, no card needed, or write to support@generaterealdata.com.
 
 102,000 high-school students in grades 9 to 12, one row each. For every student the dataset records the school (type, location, teacher quality), the family (parents' education, income, internet at home, distance to school), daily life (study hours, attendance, a part-time job, screen time, social media, sleep, exercise, activities, tutoring), how they feel (motivation, stress, peer influence, learning disability) and the results: last year's score, this year's exam score, the letter grade and whether they passed.
 
@@ -13,7 +13,7 @@
 | Full data | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/student-performance-and-lifestyle): CSV files and a SQLite database |
 | Sample in this folder | [`sample/`](sample/), a connected slice of up to 1,000 rows per table |
 | Licence | [CC BY 4.0](../LICENSE): free to use, share and adapt, with credit |
-| Made with | [GenerateRealData](https://www.generaterealdata.com/industries/education/?ref=github), a relational synthetic data generator with 232 data types and 222 built-in generators, one of the largest libraries of any test data generator; fully synthetic, no real records |
+| Made with | [GenerateRealData](https://www.generaterealdata.com/industries/education/?ref=github), a synthetic data generator for every kind of data (SQL databases, NoSQL, knowledge graphs, time series, documents, and AI/ML training data with known truth), with built-in generators for realistic values and rules; fully synthetic, no real records |
 
 ## What makes it useful
 

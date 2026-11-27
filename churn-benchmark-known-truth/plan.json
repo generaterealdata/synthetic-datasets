@@ -1,0 +1,72 @@
+{
+  "seed": 20261126,
+  "rows_per_version": 100000,
+  "engine": "GenerateRealData AI/ML Engine v1 (2026-11-26)",
+  "versions": [
+    {
+      "version": "clean",
+      "description": "Medium difficulty (best possible AUC 0.85), stratified split, no planted defects.",
+      "request_overrides": {}
+    },
+    {
+      "version": "label_noise",
+      "description": "10% label noise concentrated on harder borderline rows.",
+      "request_overrides": {
+        "label_noise": {
+          "rate": 0.1,
+          "kind": "harder_rows"
+        }
+      }
+    },
+    {
+      "version": "missing_mnar",
+      "description": "15% missingness not at random (MNAR); true hidden values saved in missing_cells.csv.",
+      "request_overrides": {
+        "missing": {
+          "rate": 0.15,
+          "mechanism": "mnar"
+        }
+      }
+    },
+    {
+      "version": "drift",
+      "description": "Large gradual concept drift over 2025 with chronological time split.",
+      "request_overrides": {
+        "drift": {
+          "kind": "concept",
+          "size": "large",
+          "mode": "gradual"
+        },
+        "split": {
+          "kind": "time",
+          "valid": 0.15,
+          "test": 0.15
+        }
+      }
+    },
+    {
+      "version": "leakage",
+      "description": "Adds retention_offer_sent, a post-outcome leakage column recorded after cancellation.",
+      "request_overrides": {
+        "leakage": true
+      }
+    },
+    {
+      "version": "shortcut",
+      "description": "Adds record_source, a spurious shortcut matching the label in train/valid but random in test.",
+      "request_overrides": {
+        "shortcut": true
+      }
+    },
+    {
+      "version": "biased_labels",
+      "description": "Fairness benchmark: 5,197 Female labels flipped from 0 to 1 (observed Female churn is 1.5x the Male rate).",
+      "request_overrides": {
+        "fairness": {
+          "group": "Female",
+          "ratio": 1.5
+        }
+      }
+    }
+  ]
+}
