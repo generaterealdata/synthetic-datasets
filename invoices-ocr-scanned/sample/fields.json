@@ -1,0 +1,125 @@
+{
+  "design": "Invoice",
+  "fields": [
+    {
+      "field": "invoice_number",
+      "label": "Invoice #",
+      "ai_generated": false
+    },
+    {
+      "field": "issue_date",
+      "label": "Issue date",
+      "ai_generated": false
+    },
+    {
+      "field": "due_date",
+      "label": "Due date",
+      "ai_generated": false
+    },
+    {
+      "field": "po_number",
+      "label": "PO number",
+      "ai_generated": false
+    },
+    {
+      "field": "seller_name",
+      "label": "Seller",
+      "ai_generated": false
+    },
+    {
+      "field": "seller_address",
+      "label": "Seller address",
+      "ai_generated": false
+    },
+    {
+      "field": "seller_email",
+      "label": "Seller email",
+      "ai_generated": false
+    },
+    {
+      "field": "seller_phone",
+      "label": "Seller phone",
+      "ai_generated": false
+    },
+    {
+      "field": "seller_tax_id",
+      "label": "EIN",
+      "ai_generated": false
+    },
+    {
+      "field": "customer_name",
+      "label": "Bill to",
+      "ai_generated": false
+    },
+    {
+      "field": "customer_contact",
+      "label": "Attn",
+      "ai_generated": false
+    },
+    {
+      "field": "customer_address",
+      "label": "Bill-to address",
+      "ai_generated": false
+    },
+    {
+      "field": "items.description",
+      "label": "Description",
+      "ai_generated": false
+    },
+    {
+      "field": "items.quantity",
+      "label": "Qty",
+      "ai_generated": false
+    },
+    {
+      "field": "items.unit_price",
+      "label": "Unit price",
+      "ai_generated": false
+    },
+    {
+      "field": "items.amount",
+      "label": "Amount",
+      "ai_generated": false
+    },
+    {
+      "field": "subtotal",
+      "label": "Subtotal",
+      "ai_generated": false
+    },
+    {
+      "field": "discount",
+      "label": "Discount",
+      "ai_generated": false
+    },
+    {
+      "field": "tax",
+      "label": "Sales tax",
+      "ai_generated": false
+    },
+    {
+      "field": "total",
+      "label": "Total",
+      "ai_generated": false
+    },
+    {
+      "field": "amount_paid",
+      "label": "Amount paid",
+      "ai_generated": false
+    },
+    {
+      "field": "balance_due",
+      "label": "Balance due",
+      "ai_generated": false
+    },
+    {
+      "field": "bank_name",
+      "label": "Payment details",
+      "ai_generated": false
+    },
+    {
+      "field": "note",
+      "label": "Notes",
+      "ai_generated": false
+    }
+  ]
+}

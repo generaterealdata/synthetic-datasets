@@ -1,0 +1,37 @@
+document_id,description,quantity,unit,unit_price,amount
+INV-024017,Cloud hosting (standard plan),2.0,month,349.0,698.0
+INV-024017,Domain and SSL renewal,3.0,year,89.0,267.0
+INV-024017,Network installation,2.0,each,1850.0,3700.0
+INV-024017,Project management,33.0,hour,120.0,3960.0
+INV-024017,Onboarding package,6.0,each,750.0,4500.0
+INV-024018,Video editing,30.0,hour,90.0,2700.0
+INV-024018,Project management,14.0,hour,120.0,1680.0
+INV-024018,Social media management,1.0,month,980.0,980.0
+INV-024018,UX design,27.0,hour,110.0,2970.0
+INV-024018,SEO retainer,2.0,month,1200.0,2400.0
+INV-024018,Website maintenance,3.0,month,450.0,1350.0
+INV-024019,Technical writing,8.0,hour,75.0,600.0
+INV-024019,Social media management,3.0,month,980.0,2940.0
+INV-024019,Logo and brand guide,1.0,each,1900.0,1900.0
+INV-024019,UX design,39.0,hour,110.0,4290.0
+INV-024020,Logo and brand guide,2.0,each,1900.0,3800.0
+INV-024020,Translation,2312.0,word,0.14,323.68
+INV-024021,Printer maintenance,1.0,visit,140.0,140.0
+INV-024021,Wireless keyboard and mouse,12.0,set,59.0,708.0
+INV-024021,Laptop setup and imaging,14.0,device,65.0,910.0
+INV-024021,"Copy paper, case of 10 reams",9.0,case,54.5,490.5
+INV-024021,Toner cartridges,9.0,each,118.0,1062.0
+INV-024022,Wireless keyboard and mouse,1.0,set,59.0,59.0
+INV-024022,27-inch monitors,5.0,each,239.0,1195.0
+INV-024022,Office chairs,11.0,each,289.0,3179.0
+INV-024023,Data analysis,9.0,hour,125.0,1125.0
+INV-024023,Security audit,2.0,each,2400.0,4800.0
+INV-024023,Consultant,25.0,hour,135.0,3375.0
+INV-024024,Social media management,2.0,month,980.0,1960.0
+INV-024025,Senior consultant,21.0,hour,185.0,3885.0
+INV-024025,Consultant,20.0,hour,135.0,2700.0
+INV-024025,Project management,2.0,hour,120.0,240.0
+INV-024026,Managed backup,1.0,month,129.0,129.0
+INV-024026,Remote support,5.0,hour,95.0,475.0
+INV-024026,Analytics add-on,1.0,month,199.0,199.0
+INV-024026,Domain and SSL renewal,3.0,year,89.0,267.0

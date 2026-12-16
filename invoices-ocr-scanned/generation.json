@@ -1,0 +1,49 @@
+{
+  "dataset": "Scanned Invoices OCR Dataset with Ground Truth",
+  "made_with": "GenerateRealData PDF and Word document generator (live service), 16 December 2026",
+  "design": "Invoice (ready-made design)",
+  "random_seed": 20261216,
+  "documents": 1000,
+  "runs": {
+    "scanned": {
+      "formats": [
+        "pdf"
+      ],
+      "scan": {
+        "mode": "random",
+        "colour": "random"
+      },
+      "pages": 1005
+    },
+    "clean": {
+      "formats": [
+        "pdf"
+      ],
+      "scan": null,
+      "pages": 1005
+    }
+  },
+  "layout_styles": {
+    "Standard": 125,
+    "Ledger": 125,
+    "Banner": 125,
+    "Modern": 125,
+    "Classic serif": 125,
+    "Corporate": 125,
+    "Minimal": 125,
+    "Formal": 125
+  },
+  "ai_written_values": 0,
+  "length": "auto (1 to 10 line items; 5 invoices run to 2 pages)",
+  "twins_identical": [
+    "answers.jsonl",
+    "documents.csv",
+    "items.csv",
+    "fields.json"
+  ],
+  "page_images": {
+    "scanned": "extracted byte for byte from the scanned PDFs (200 dpi; JPG, PNG for black & white)",
+    "clean": "rendered from the clean PDFs at 200 dpi with PyMuPDF (PNG)"
+  },
+  "build_script": "github/_build/invoices_ocr_build.py"
+}

@@ -39,6 +39,14 @@ Controlled tabular benchmarks with known latent probabilities, answer keys and p
 |---|---|---|---|---|---|
 | [Customer Churn Benchmark with Known Ground Truth](churn-benchmark-known-truth/) | 7 (`clean`, `label_noise`, `missing_mnar`, `drift`, `leakage`, `shortcut`, `biased_labels`) | 700,000 rows (100,000 per version) | `churned` | Model benchmarking, leakage/shortcut auditing, drift and fairness tests | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/customer-churn-benchmark-known-truth) |
 
+## Document datasets
+
+PDF documents with exact ground truth: the true value of every field and where each one is printed on the page.
+
+| Dataset | What is inside | Ground truth | Good for | Full data |
+|---|---|---|---|---|
+| [Scanned Invoices OCR Dataset with Ground Truth](invoices-ocr-scanned/) | 1,000 invoices, each as a scan and a clean twin (PDF + 200 dpi page images) | Answers per field and line item, box coordinates for every printed value | OCR benchmarks, invoice field extraction, table extraction, document AI | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/scanned-invoices-ocr-ground-truth) |
+
 ## What is in each folder
 
 | File | What it is |
@@ -53,6 +61,8 @@ Controlled tabular benchmarks with known latent probabilities, answer keys and p
 The full data of each dataset (CSV files and a SQLite database) is on its Kaggle page, linked in the table above.
 
 The NoSQL and knowledge graph folders hold a sample of every collection or node and relationship file, the database's setup (MongoDB validators, Neo4j constraints), `proof_queries` and `questions` for that database, the design and the generation settings; each README lists them.
+
+The document folders hold sample documents (scanned and clean), the pictures from the data card and the generation settings; each README lists them.
 
 ## Quick start
 
