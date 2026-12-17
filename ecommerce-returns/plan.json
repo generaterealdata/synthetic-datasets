@@ -1,0 +1,3381 @@
+{
+ "dataset_type": "relational",
+ "tables": {
+  "order_item_returns": {
+   "dataset_type": "tabular",
+   "columns": {
+    "item_id": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "sequence",
+       "if": "DEFAULT",
+       "parameters": {
+        "prefix": "RI-",
+        "start": 1,
+        "step": 1,
+        "padding": 8
+       }
+      }
+     ],
+     "unique": true
+    },
+    "order_date": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 1740",
+       "parameters": {
+        "start_date": "2024-01-01",
+        "end_date": "2024-07-07",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 190",
+       "parameters": {
+        "start_date": "2024-07-08",
+        "end_date": "2024-07-14",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 1316",
+       "parameters": {
+        "start_date": "2024-07-15",
+        "end_date": "2024-10-31",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 893",
+       "parameters": {
+        "start_date": "2024-11-01",
+        "end_date": "2024-11-27",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 560",
+       "parameters": {
+        "start_date": "2024-11-28",
+        "end_date": "2024-12-02",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 1039",
+       "parameters": {
+        "start_date": "2024-12-03",
+        "end_date": "2024-12-24",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 248",
+       "parameters": {
+        "start_date": "2024-12-25",
+        "end_date": "2024-12-31",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 3694",
+       "parameters": {
+        "start_date": "2025-01-01",
+        "end_date": "2025-07-07",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 539",
+       "parameters": {
+        "start_date": "2025-07-08",
+        "end_date": "2025-07-14",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 3772",
+       "parameters": {
+        "start_date": "2025-07-15",
+        "end_date": "2025-10-31",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 3543",
+       "parameters": {
+        "start_date": "2025-11-01",
+        "end_date": "2025-11-26",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 3186",
+       "parameters": {
+        "start_date": "2025-11-27",
+        "end_date": "2025-12-01",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 8182",
+       "parameters": {
+        "start_date": "2025-12-02",
+        "end_date": "2025-12-24",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "DEFAULT",
+       "parameters": {
+        "start_date": "2025-12-25",
+        "end_date": "2025-12-31",
+        "include_time": false
+       }
+      }
+     ]
+    },
+    "order_year": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "substring({order_date}, 0, 4)"
+       }
+      }
+     ]
+    },
+    "order_month": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "substring({order_date}, 5, 2)"
+       }
+      }
+     ]
+    },
+    "promo_event": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "({order_date} >= '2024-11-28' and {order_date} <= '2024-12-02') or ({order_date} >= '2025-11-27' and {order_date} <= '2025-12-01')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Black Friday - Cyber Monday",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "({order_date} >= '2024-07-08' and {order_date} <= '2024-07-14') or ({order_date} >= '2025-07-08' and {order_date} <= '2025-07-14')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Summer Sale",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "({order_date} >= '2024-12-26' and {order_date} <= '2024-12-31') or ({order_date} >= '2025-12-26' and {order_date} <= '2025-12-31')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "After-Christmas Sale",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "({order_date} >= '2024-11-01' and {order_date} <= '2024-12-25') or ({order_date} >= '2025-11-01' and {order_date} <= '2025-12-25')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Holiday Season",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "No event",
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "channel": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Website",
+          "percentage": 48
+         },
+         {
+          "value": "Mobile app",
+          "percentage": 40
+         },
+         {
+          "value": "Marketplace",
+          "percentage": 12
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "device": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{channel} == 'Mobile app'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Mobile",
+          "percentage": 90
+         },
+         {
+          "value": "Tablet",
+          "percentage": 10
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{channel} == 'Marketplace'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Mobile",
+          "percentage": 60
+         },
+         {
+          "value": "Desktop",
+          "percentage": 40
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Desktop",
+          "percentage": 55
+         },
+         {
+          "value": "Mobile",
+          "percentage": 38
+         },
+         {
+          "value": "Tablet",
+          "percentage": 7
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "customer_segment": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "New",
+          "percentage": 22
+         },
+         {
+          "value": "Returning",
+          "percentage": 54
+         },
+         {
+          "value": "Loyalty member",
+          "percentage": 24
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "customer_age_group": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "18-24",
+          "percentage": 15
+         },
+         {
+          "value": "25-34",
+          "percentage": 27
+         },
+         {
+          "value": "35-44",
+          "percentage": 23
+         },
+         {
+          "value": "45-54",
+          "percentage": 17
+         },
+         {
+          "value": "55-64",
+          "percentage": 11
+         },
+         {
+          "value": "65+",
+          "percentage": 7
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "customer_gender": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Clothing - Women'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Female",
+          "percentage": 92
+         },
+         {
+          "value": "Male",
+          "percentage": 6
+         },
+         {
+          "value": "Not stated",
+          "percentage": 2
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Clothing - Men'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Male",
+          "percentage": 86
+         },
+         {
+          "value": "Female",
+          "percentage": 12
+         },
+         {
+          "value": "Not stated",
+          "percentage": 2
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Female",
+          "percentage": 52
+         },
+         {
+          "value": "Male",
+          "percentage": 45
+         },
+         {
+          "value": "Not stated",
+          "percentage": 3
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "customer_state": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "primitive",
+       "if": "DEFAULT",
+       "parameters": {
+        "primitive_type": "us_state"
+       }
+      }
+     ]
+    },
+    "customer_tenure_months": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{customer_segment} == 'New'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "{customer_segment} == 'Returning'",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 1,
+          "max": 12,
+          "percentage": 35
+         },
+         {
+          "min": 13,
+          "max": 36,
+          "percentage": 40
+         },
+         {
+          "min": 37,
+          "max": 96,
+          "percentage": 25
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 6,
+          "max": 24,
+          "percentage": 30
+         },
+         {
+          "min": 25,
+          "max": 60,
+          "percentage": 45
+         },
+         {
+          "min": 61,
+          "max": 120,
+          "percentage": 25
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "prior_orders": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{customer_segment} == 'New'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "{customer_segment} == 'Returning'",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 1,
+          "max": 5,
+          "percentage": 55
+         },
+         {
+          "min": 6,
+          "max": 15,
+          "percentage": 32
+         },
+         {
+          "min": 16,
+          "max": 40,
+          "percentage": 13
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 5,
+          "max": 20,
+          "percentage": 40
+         },
+         {
+          "min": 21,
+          "max": 60,
+          "percentage": 45
+         },
+         {
+          "min": 61,
+          "max": 150,
+          "percentage": 15
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "prior_return_rate": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "null_injection",
+       "if": "{customer_segment} == 'New'",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 0,
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "random_int(1, 100) <= 7",
+       "parameters": {
+        "equation": "round(max(0.3, min(0.9, 0.48 + 0.12 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 2)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(0, min(0.6, 0.13 + 0.09 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 2)"
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "product_category": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Clothing - Women",
+          "percentage": 20
+         },
+         {
+          "value": "Clothing - Men",
+          "percentage": 13
+         },
+         {
+          "value": "Shoes",
+          "percentage": 12
+         },
+         {
+          "value": "Accessories",
+          "percentage": 6
+         },
+         {
+          "value": "Electronics",
+          "percentage": 14
+         },
+         {
+          "value": "Home & Kitchen",
+          "percentage": 12
+         },
+         {
+          "value": "Beauty & Personal Care",
+          "percentage": 8
+         },
+         {
+          "value": "Sports & Outdoors",
+          "percentage": 6
+         },
+         {
+          "value": "Toys & Games",
+          "percentage": 5
+         },
+         {
+          "value": "Books",
+          "percentage": 4
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "product_type": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Clothing - Women'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Dress",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Blouse",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Jeans",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Jacket",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Sweater",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Leggings",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Skirt",
+          "percentage": 14.285714285714286
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Clothing - Men'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "T-Shirt",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Shirt",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Jeans",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Jacket",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Hoodie",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Chinos",
+          "percentage": 16.666666666666668
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Shoes'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Sneakers",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Running Shoes",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Boots",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Sandals",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Heels",
+          "percentage": 16.666666666666668
+         },
+         {
+          "value": "Loafers",
+          "percentage": 16.666666666666668
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Accessories'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Handbag",
+          "percentage": 20.0
+         },
+         {
+          "value": "Sunglasses",
+          "percentage": 20.0
+         },
+         {
+          "value": "Belt",
+          "percentage": 20.0
+         },
+         {
+          "value": "Watch",
+          "percentage": 20.0
+         },
+         {
+          "value": "Backpack",
+          "percentage": 20.0
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Electronics'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Wireless Earbuds",
+          "percentage": 12.5
+         },
+         {
+          "value": "Smartphone",
+          "percentage": 12.5
+         },
+         {
+          "value": "Laptop",
+          "percentage": 12.5
+         },
+         {
+          "value": "Tablet",
+          "percentage": 12.5
+         },
+         {
+          "value": "Smartwatch",
+          "percentage": 12.5
+         },
+         {
+          "value": "Bluetooth Speaker",
+          "percentage": 12.5
+         },
+         {
+          "value": "Headphones",
+          "percentage": 12.5
+         },
+         {
+          "value": "Monitor",
+          "percentage": 12.5
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Home & Kitchen'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Air Fryer",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Coffee Maker",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Cookware Set",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Bedding Set",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Vacuum Cleaner",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Blender",
+          "percentage": 14.285714285714286
+         },
+         {
+          "value": "Table Lamp",
+          "percentage": 14.285714285714286
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Beauty & Personal Care'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Skincare Set",
+          "percentage": 20.0
+         },
+         {
+          "value": "Hair Dryer",
+          "percentage": 20.0
+         },
+         {
+          "value": "Perfume",
+          "percentage": 20.0
+         },
+         {
+          "value": "Makeup Palette",
+          "percentage": 20.0
+         },
+         {
+          "value": "Electric Shaver",
+          "percentage": 20.0
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Sports & Outdoors'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Yoga Mat",
+          "percentage": 20.0
+         },
+         {
+          "value": "Camping Tent",
+          "percentage": 20.0
+         },
+         {
+          "value": "Fitness Tracker",
+          "percentage": 20.0
+         },
+         {
+          "value": "Dumbbell Set",
+          "percentage": 20.0
+         },
+         {
+          "value": "Cycling Helmet",
+          "percentage": 20.0
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Toys & Games'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Building Set",
+          "percentage": 20.0
+         },
+         {
+          "value": "Board Game",
+          "percentage": 20.0
+         },
+         {
+          "value": "Remote Control Car",
+          "percentage": 20.0
+         },
+         {
+          "value": "Puzzle",
+          "percentage": 20.0
+         },
+         {
+          "value": "Plush Toy",
+          "percentage": 20.0
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Paperback Novel",
+          "percentage": 25.0
+         },
+         {
+          "value": "Hardcover Novel",
+          "percentage": 25.0
+         },
+         {
+          "value": "Cookbook",
+          "percentage": 25.0
+         },
+         {
+          "value": "Picture Book",
+          "percentage": 25.0
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "brand": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Clothing - Women'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Linden Row",
+          "percentage": 40
+         },
+         {
+          "value": "Marlowe",
+          "percentage": 40
+         },
+         {
+          "value": "Atelier Nove",
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Clothing - Men'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Basecamp",
+          "percentage": 40
+         },
+         {
+          "value": "Fairbank",
+          "percentage": 40
+         },
+         {
+          "value": "Holloway",
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Shoes'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Stridely",
+          "percentage": 40
+         },
+         {
+          "value": "Trailmark",
+          "percentage": 40
+         },
+         {
+          "value": "Vellura",
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Accessories'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Knot & Clasp",
+          "percentage": 40
+         },
+         {
+          "value": "Carryall",
+          "percentage": 40
+         },
+         {
+          "value": "Maison Ardent",
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Electronics'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Voltaro",
+          "percentage": 40
+         },
+         {
+          "value": "Sonique",
+          "percentage": 40
+         },
+         {
+          "value": "Aurion",
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Home & Kitchen'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Homestead",
+          "percentage": 40
+         },
+         {
+          "value": "Kettlewood",
+          "percentage": 40
+         },
+         {
+          "value": "Copperleaf",
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Beauty & Personal Care'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Daybloom",
+          "percentage": 40
+         },
+         {
+          "value": "Purelle",
+          "percentage": 40
+         },
+         {
+          "value": "Lumiere Lab",
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Sports & Outdoors'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Peakline",
+          "percentage": 40
+         },
+         {
+          "value": "Fieldcraft",
+          "percentage": 40
+         },
+         {
+          "value": "Summitra",
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Toys & Games'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Tumbletown",
+          "percentage": 40
+         },
+         {
+          "value": "Brightbox",
+          "percentage": 40
+         },
+         {
+          "value": "Wonderforge",
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Paperlane",
+          "percentage": 40
+         },
+         {
+          "value": "Inkwell House",
+          "percentage": 40
+         },
+         {
+          "value": "Folio Press",
+          "percentage": 20
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "brand_tier": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "if_else({brand} == 'Linden Row', 'Budget', if_else({brand} == 'Marlowe', 'Mid', if_else({brand} == 'Atelier Nove', 'Premium', if_else({brand} == 'Basecamp', 'Budget', if_else({brand} == 'Fairbank', 'Mid', if_else({brand} == 'Holloway', 'Premium', if_else({brand} == 'Stridely', 'Budget', if_else({brand} == 'Trailmark', 'Mid', if_else({brand} == 'Vellura', 'Premium', if_else({brand} == 'Knot & Clasp', 'Budget', if_else({brand} == 'Carryall', 'Mid', if_else({brand} == 'Maison Ardent', 'Premium', if_else({brand} == 'Voltaro', 'Budget', if_else({brand} == 'Sonique', 'Mid', if_else({brand} == 'Aurion', 'Premium', if_else({brand} == 'Homestead', 'Budget', if_else({brand} == 'Kettlewood', 'Mid', if_else({brand} == 'Copperleaf', 'Premium', if_else({brand} == 'Daybloom', 'Budget', if_else({brand} == 'Purelle', 'Mid', if_else({brand} == 'Lumiere Lab', 'Premium', if_else({brand} == 'Peakline', 'Budget', if_else({brand} == 'Fieldcraft', 'Mid', if_else({brand} == 'Summitra', 'Premium', if_else({brand} == 'Tumbletown', 'Budget', if_else({brand} == 'Brightbox', 'Mid', if_else({brand} == 'Wonderforge', 'Premium', if_else({brand} == 'Paperlane', 'Budget', if_else({brand} == 'Inkwell House', 'Mid', if_else({brand} == 'Folio Press', 'Premium', 'Mid'))))))))))))))))))))))))))))))"
+       }
+      }
+     ]
+    },
+    "product_name": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "concat({brand}, ' ', {product_type})"
+       }
+      }
+     ]
+    },
+    "product_rating": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(2.5, min(5.0, 4.25 + 0.3 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 1)"
+       }
+      }
+     ]
+    },
+    "product_review_count": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "range",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 0,
+          "max": 50,
+          "percentage": 35
+         },
+         {
+          "min": 51,
+          "max": 500,
+          "percentage": 45
+         },
+         {
+          "min": 501,
+          "max": 8000,
+          "percentage": 20
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "size": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} in ('Clothing - Women', 'Clothing - Men')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "XS",
+          "percentage": 7
+         },
+         {
+          "value": "S",
+          "percentage": 20
+         },
+         {
+          "value": "M",
+          "percentage": 30
+         },
+         {
+          "value": "L",
+          "percentage": 24
+         },
+         {
+          "value": "XL",
+          "percentage": 13
+         },
+         {
+          "value": "XXL",
+          "percentage": 6
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} == 'Shoes'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "5",
+          "percentage": 3
+         },
+         {
+          "value": "6",
+          "percentage": 7
+         },
+         {
+          "value": "7",
+          "percentage": 12
+         },
+         {
+          "value": "8",
+          "percentage": 15
+         },
+         {
+          "value": "9",
+          "percentage": 16
+         },
+         {
+          "value": "10",
+          "percentage": 16
+         },
+         {
+          "value": "11",
+          "percentage": 13
+         },
+         {
+          "value": "12",
+          "percentage": 11
+         },
+         {
+          "value": "13",
+          "percentage": 7
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": "M",
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "fit_feedback": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} in ('Clothing - Women', 'Clothing - Men', 'Shoes')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "True to size",
+          "percentage": 62
+         },
+         {
+          "value": "Runs small",
+          "percentage": 22
+         },
+         {
+          "value": "Runs large",
+          "percentage": 16
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": "x",
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "list_price": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Women' and {product_type} == 'Dress'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(25, 102.5), random_float(102.5, 180))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Women' and {product_type} == 'Blouse'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(18, 54.0), random_float(54.0, 90))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Women' and {product_type} == 'Jeans'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(29, 79.0), random_float(79.0, 129))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Women' and {product_type} == 'Jacket'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(45, 152.5), random_float(152.5, 260))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Women' and {product_type} == 'Sweater'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(25, 77.5), random_float(77.5, 130))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Women' and {product_type} == 'Leggings'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(15, 42.5), random_float(42.5, 70))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Women' and {product_type} == 'Skirt'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(20, 57.5), random_float(57.5, 95))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Men' and {product_type} == 'T-Shirt'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(12, 28.5), random_float(28.5, 45))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Men' and {product_type} == 'Shirt'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(22, 58.5), random_float(58.5, 95))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Men' and {product_type} == 'Jeans'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(29, 79.0), random_float(79.0, 129))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Men' and {product_type} == 'Jacket'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(49, 164.5), random_float(164.5, 280))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Men' and {product_type} == 'Hoodie'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(25, 57.5), random_float(57.5, 90))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Clothing - Men' and {product_type} == 'Chinos'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(25, 62.0), random_float(62.0, 99))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Shoes' and {product_type} == 'Sneakers'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(45, 117.5), random_float(117.5, 190))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Shoes' and {product_type} == 'Running Shoes'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(60, 130.0), random_float(130.0, 200))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Shoes' and {product_type} == 'Boots'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(60, 160.0), random_float(160.0, 260))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Shoes' and {product_type} == 'Sandals'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(20, 55.0), random_float(55.0, 90))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Shoes' and {product_type} == 'Heels'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(35, 107.5), random_float(107.5, 180))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Shoes' and {product_type} == 'Loafers'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(45, 107.5), random_float(107.5, 170))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Accessories' and {product_type} == 'Handbag'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(30, 190.0), random_float(190.0, 350))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Accessories' and {product_type} == 'Sunglasses'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(15, 117.5), random_float(117.5, 220))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Accessories' and {product_type} == 'Belt'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(15, 42.5), random_float(42.5, 70))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Accessories' and {product_type} == 'Watch'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(40, 220.0), random_float(220.0, 400))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Accessories' and {product_type} == 'Backpack'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(25, 87.5), random_float(87.5, 150))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Electronics' and {product_type} == 'Wireless Earbuds'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(29, 154.0), random_float(154.0, 279))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Electronics' and {product_type} == 'Smartphone'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(199, 699.0), random_float(699.0, 1199))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Electronics' and {product_type} == 'Laptop'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(399, 1199.0), random_float(1199.0, 1999))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Electronics' and {product_type} == 'Tablet'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(129, 564.0), random_float(564.0, 999))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Electronics' and {product_type} == 'Smartwatch'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(99, 274.0), random_float(274.0, 449))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Electronics' and {product_type} == 'Bluetooth Speaker'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(25, 137.0), random_float(137.0, 249))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Electronics' and {product_type} == 'Headphones'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(39, 219.0), random_float(219.0, 399))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Electronics' and {product_type} == 'Monitor'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(129, 414.0), random_float(414.0, 699))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Home & Kitchen' and {product_type} == 'Air Fryer'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(49, 124.0), random_float(124.0, 199))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Home & Kitchen' and {product_type} == 'Coffee Maker'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(29, 164.0), random_float(164.0, 299))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Home & Kitchen' and {product_type} == 'Cookware Set'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(49, 199.0), random_float(199.0, 349))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Home & Kitchen' and {product_type} == 'Bedding Set'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(35, 127.5), random_float(127.5, 220))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Home & Kitchen' and {product_type} == 'Vacuum Cleaner'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(79, 339.0), random_float(339.0, 599))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Home & Kitchen' and {product_type} == 'Blender'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(29, 114.0), random_float(114.0, 199))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Home & Kitchen' and {product_type} == 'Table Lamp'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(19, 74.0), random_float(74.0, 129))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Beauty & Personal Care' and {product_type} == 'Skincare Set'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(20, 85.0), random_float(85.0, 150))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Beauty & Personal Care' and {product_type} == 'Hair Dryer'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(29, 179.0), random_float(179.0, 329))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Beauty & Personal Care' and {product_type} == 'Perfume'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(29, 104.5), random_float(104.5, 180))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Beauty & Personal Care' and {product_type} == 'Makeup Palette'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(15, 45.0), random_float(45.0, 75))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Beauty & Personal Care' and {product_type} == 'Electric Shaver'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(39, 144.0), random_float(144.0, 249))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Sports & Outdoors' and {product_type} == 'Yoga Mat'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(15, 47.5), random_float(47.5, 80))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Sports & Outdoors' and {product_type} == 'Camping Tent'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(69, 259.5), random_float(259.5, 450))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Sports & Outdoors' and {product_type} == 'Fitness Tracker'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(39, 119.0), random_float(119.0, 199))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Sports & Outdoors' and {product_type} == 'Dumbbell Set'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(29, 139.0), random_float(139.0, 249))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Sports & Outdoors' and {product_type} == 'Cycling Helmet'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(29, 89.0), random_float(89.0, 149))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Toys & Games' and {product_type} == 'Building Set'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(19, 84.0), random_float(84.0, 149))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Toys & Games' and {product_type} == 'Board Game'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(15, 37.0), random_float(37.0, 59))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Toys & Games' and {product_type} == 'Remote Control Car'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(25, 77.0), random_float(77.0, 129))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Toys & Games' and {product_type} == 'Puzzle'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(10, 25.0), random_float(25.0, 40))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Toys & Games' and {product_type} == 'Plush Toy'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(9, 24.0), random_float(24.0, 39))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Books' and {product_type} == 'Paperback Novel'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(9, 15.5), random_float(15.5, 22))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Books' and {product_type} == 'Hardcover Novel'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(15, 25.0), random_float(25.0, 35))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{product_category} == 'Books' and {product_type} == 'Cookbook'",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(18, 31.5), random_float(31.5, 45))) - 0.01)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "max(4.99, round(if_else({brand_tier} == 'Budget', 0.85, if_else({brand_tier} == 'Mid', 1.0, if_else({brand_tier} == 'Premium', 1.35, 1.0))) * if_else(random_int(1, 100) <= 70, random_float(8, 16.5), random_float(16.5, 25))) - 0.01)"
+       }
+      }
+     ]
+    },
+    "discount_pct": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "if_else({promo_event} == 'No event' and random_int(1, 100) <= 55, 0, max(0, min(70, random_int(if_else({promo_event} == 'Black Friday - Cyber Monday', 20, if_else({promo_event} == 'Summer Sale', 15, if_else({promo_event} == 'After-Christmas Sale', 20, if_else({promo_event} == 'Holiday Season', 5, 0)))), if_else({promo_event} == 'Black Friday - Cyber Monday', 50, if_else({promo_event} == 'Summer Sale', 40, if_else({promo_event} == 'After-Christmas Sale', 45, if_else({promo_event} == 'Holiday Season', 30, 25))))) + if_else({product_category} == 'Clothing - Women', 4, if_else({product_category} == 'Clothing - Men', 4, if_else({product_category} == 'Shoes', 3, if_else({product_category} == 'Accessories', 2, if_else({product_category} == 'Electronics', 2, if_else({product_category} == 'Home & Kitchen', 0, if_else({product_category} == 'Beauty & Personal Care', 0, if_else({product_category} == 'Sports & Outdoors', 0, if_else({product_category} == 'Toys & Games', 3, if_else({product_category} == 'Books', -2, 0)))))))))))))"
+       }
+      }
+     ]
+    },
+    "unit_price": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round({list_price} * (100 - {discount_pct}) / 100, 2)"
+       }
+      }
+     ]
+    },
+    "quantity": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} in ('Clothing - Women', 'Clothing - Men', 'Shoes')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 1,
+          "percentage": 95
+         },
+         {
+          "value": 2,
+          "percentage": 5
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 1,
+          "percentage": 78
+         },
+         {
+          "value": 2,
+          "percentage": 15
+         },
+         {
+          "value": 3,
+          "percentage": 4
+         },
+         {
+          "value": 4,
+          "percentage": 2
+         },
+         {
+          "value": 5,
+          "percentage": 1
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "line_total": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round({unit_price} * {quantity}, 2)"
+       }
+      }
+     ]
+    },
+    "items_in_order": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 1,
+          "percentage": 38
+         },
+         {
+          "value": 2,
+          "percentage": 26
+         },
+         {
+          "value": 3,
+          "percentage": 15
+         },
+         {
+          "value": 4,
+          "percentage": 9
+         },
+         {
+          "value": 5,
+          "percentage": 6
+         },
+         {
+          "value": 6,
+          "percentage": 3
+         },
+         {
+          "value": 7,
+          "percentage": 2
+         },
+         {
+          "value": 8,
+          "percentage": 1
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "ordered_multiple_sizes": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} in ('Clothing - Women', 'Clothing - Men', 'Shoes') and {items_in_order} >= 2 and {fit_feedback} in ('Runs small', 'Runs large')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 15
+         },
+         {
+          "value": "false",
+          "percentage": 85
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} in ('Clothing - Women', 'Clothing - Men', 'Shoes') and {items_in_order} >= 2",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 8
+         },
+         {
+          "value": "false",
+          "percentage": 92
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "false",
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "gift_order": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{promo_event} in ('Holiday Season', 'Black Friday - Cyber Monday')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 26
+         },
+         {
+          "value": "false",
+          "percentage": 74
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 6
+         },
+         {
+          "value": "false",
+          "percentage": 94
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "payment_method": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{line_total} >= 200",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Credit card",
+          "percentage": 36
+         },
+         {
+          "value": "Buy now, pay later",
+          "percentage": 16
+         },
+         {
+          "value": "PayPal",
+          "percentage": 15
+         },
+         {
+          "value": "Debit card",
+          "percentage": 14
+         },
+         {
+          "value": "Apple Pay",
+          "percentage": 13
+         },
+         {
+          "value": "Gift card",
+          "percentage": 6
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Credit card",
+          "percentage": 38
+         },
+         {
+          "value": "Debit card",
+          "percentage": 18
+         },
+         {
+          "value": "PayPal",
+          "percentage": 16
+         },
+         {
+          "value": "Apple Pay",
+          "percentage": 12
+         },
+         {
+          "value": "Buy now, pay later",
+          "percentage": 10
+         },
+         {
+          "value": "Gift card",
+          "percentage": 6
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "shipping_method": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{customer_segment} == 'Loyalty member'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Two-day",
+          "percentage": 55
+         },
+         {
+          "value": "Standard",
+          "percentage": 25
+         },
+         {
+          "value": "Express",
+          "percentage": 8
+         },
+         {
+          "value": "Store pickup",
+          "percentage": 12
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Standard",
+          "percentage": 62
+         },
+         {
+          "value": "Express",
+          "percentage": 16
+         },
+         {
+          "value": "Two-day",
+          "percentage": 9
+         },
+         {
+          "value": "Store pickup",
+          "percentage": 13
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "promised_delivery_days": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "range",
+       "if": "{shipping_method} == 'Standard'",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 4,
+          "max": 7,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "{shipping_method} == 'Express'",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 1,
+          "max": 2,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{shipping_method} == 'Two-day'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 2,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 1,
+          "max": 2,
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "days_late": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{shipping_method} == 'Store pickup'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 86
+         },
+         {
+          "value": 1,
+          "percentage": 10
+         },
+         {
+          "value": 2,
+          "percentage": 3
+         },
+         {
+          "value": 3,
+          "percentage": 1
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "{promo_event} in ('Holiday Season', 'Black Friday - Cyber Monday')",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 0,
+          "max": 0,
+          "percentage": 55
+         },
+         {
+          "min": 1,
+          "max": 2,
+          "percentage": 30
+         },
+         {
+          "min": 3,
+          "max": 7,
+          "percentage": 15
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 0,
+          "max": 0,
+          "percentage": 80
+         },
+         {
+          "min": 1,
+          "max": 2,
+          "percentage": 15
+         },
+         {
+          "min": 3,
+          "max": 6,
+          "percentage": 5
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "actual_delivery_days": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "{promised_delivery_days} + {days_late}"
+       }
+      }
+     ]
+    },
+    "delivered_late": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "{days_late} > 0"
+       }
+      }
+     ]
+    },
+    "free_return_shipping": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{customer_segment} == 'Loyalty member'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 100
+         },
+         {
+          "value": "false",
+          "percentage": 0
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{product_category} in ('Clothing - Women', 'Clothing - Men', 'Shoes')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 72
+         },
+         {
+          "value": "false",
+          "percentage": 28
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 40
+         },
+         {
+          "value": "false",
+          "percentage": 60
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "is_returned": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "random_float(0, 1) < (if_else({product_category} == 'Clothing - Women', 0.21, if_else({product_category} == 'Clothing - Men', 0.14, if_else({product_category} == 'Shoes', 0.17, if_else({product_category} == 'Accessories', 0.07, if_else({product_category} == 'Electronics', 0.06, if_else({product_category} == 'Home & Kitchen', 0.045, if_else({product_category} == 'Beauty & Personal Care', 0.015, if_else({product_category} == 'Sports & Outdoors', 0.06, if_else({product_category} == 'Toys & Games', 0.035, if_else({product_category} == 'Books', 0.005, 0.05)))))))))) + if_else({ordered_multiple_sizes}, 0.45, 0) + if_else({fit_feedback} == 'Runs small' or {fit_feedback} == 'Runs large', 0.07, 0) + if_else({days_late} >= 3, 0.10, if_else({days_late} >= 1, 0.03, 0)) + 0.004 * max(0, {discount_pct} - 30) + if_else({customer_segment} == 'New', 0.05, if_else({customer_segment} == 'Loyalty member', -0.03, 0)) + 0.6 * (coalesce({prior_return_rate}, 0.14) - 0.14) + if_else({payment_method} == 'Buy now, pay later', 0.05, 0) + if_else({gift_order}, 0.04, 0) + if_else({free_return_shipping}, 0.03, -0.03) + if_else({product_rating} < 3.8, 0.05, if_else({product_rating} >= 4.6, -0.02, 0)) + if_else({channel} == 'Marketplace', 0.03, 0) + if_else({quantity} > 1, 0.02, 0) + if_else({brand_tier} == 'Budget', 0.02, 0))",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "false",
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "return_reason": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {ordered_multiple_sizes} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Ordered multiple sizes",
+          "percentage": 62
+         },
+         {
+          "value": "Too small",
+          "percentage": 14
+         },
+         {
+          "value": "Too large",
+          "percentage": 14
+         },
+         {
+          "value": "Changed mind",
+          "percentage": 10
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {days_late} >= 3",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Arrived too late",
+          "percentage": 45
+         },
+         {
+          "value": "Changed mind",
+          "percentage": 20
+         },
+         {
+          "value": "Damaged or defective",
+          "percentage": 13
+         },
+         {
+          "value": "Not as described",
+          "percentage": 12
+         },
+         {
+          "value": "Better price found",
+          "percentage": 10
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {fit_feedback} == 'Runs small'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Too small",
+          "percentage": 55
+         },
+         {
+          "value": "Too large",
+          "percentage": 5
+         },
+         {
+          "value": "Not as described",
+          "percentage": 10
+         },
+         {
+          "value": "Quality not as expected",
+          "percentage": 11
+         },
+         {
+          "value": "Changed mind",
+          "percentage": 12
+         },
+         {
+          "value": "Damaged or defective",
+          "percentage": 2
+         },
+         {
+          "value": "Wrong item sent",
+          "percentage": 3
+         },
+         {
+          "value": "Arrived too late",
+          "percentage": 2
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {fit_feedback} == 'Runs large'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Too large",
+          "percentage": 55
+         },
+         {
+          "value": "Too small",
+          "percentage": 5
+         },
+         {
+          "value": "Not as described",
+          "percentage": 10
+         },
+         {
+          "value": "Quality not as expected",
+          "percentage": 11
+         },
+         {
+          "value": "Changed mind",
+          "percentage": 12
+         },
+         {
+          "value": "Damaged or defective",
+          "percentage": 2
+         },
+         {
+          "value": "Wrong item sent",
+          "percentage": 3
+         },
+         {
+          "value": "Arrived too late",
+          "percentage": 2
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {product_category} in ('Clothing - Women', 'Clothing - Men', 'Shoes')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Too small",
+          "percentage": 24
+         },
+         {
+          "value": "Too large",
+          "percentage": 22
+         },
+         {
+          "value": "Not as described",
+          "percentage": 13
+         },
+         {
+          "value": "Quality not as expected",
+          "percentage": 14
+         },
+         {
+          "value": "Changed mind",
+          "percentage": 16
+         },
+         {
+          "value": "Damaged or defective",
+          "percentage": 4
+         },
+         {
+          "value": "Wrong item sent",
+          "percentage": 3
+         },
+         {
+          "value": "Arrived too late",
+          "percentage": 4
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {gift_order} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Unwanted gift",
+          "percentage": 48
+         },
+         {
+          "value": "Changed mind",
+          "percentage": 14
+         },
+         {
+          "value": "Damaged or defective",
+          "percentage": 12
+         },
+         {
+          "value": "Not as described",
+          "percentage": 10
+         },
+         {
+          "value": "Quality not as expected",
+          "percentage": 8
+         },
+         {
+          "value": "Better price found",
+          "percentage": 8
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {product_category} == 'Electronics'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Damaged or defective",
+          "percentage": 32
+         },
+         {
+          "value": "Changed mind",
+          "percentage": 18
+         },
+         {
+          "value": "Not as described",
+          "percentage": 14
+         },
+         {
+          "value": "Better price found",
+          "percentage": 14
+         },
+         {
+          "value": "Wrong item sent",
+          "percentage": 6
+         },
+         {
+          "value": "Quality not as expected",
+          "percentage": 10
+         },
+         {
+          "value": "Arrived too late",
+          "percentage": 6
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {product_rating} < 3.8",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Quality not as expected",
+          "percentage": 26
+         },
+         {
+          "value": "Not as described",
+          "percentage": 20
+         },
+         {
+          "value": "Changed mind",
+          "percentage": 16
+         },
+         {
+          "value": "Damaged or defective",
+          "percentage": 14
+         },
+         {
+          "value": "Better price found",
+          "percentage": 8
+         },
+         {
+          "value": "Wrong item sent",
+          "percentage": 6
+         },
+         {
+          "value": "Arrived too late",
+          "percentage": 6
+         },
+         {
+          "value": "No longer needed",
+          "percentage": 4
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Changed mind",
+          "percentage": 26
+         },
+         {
+          "value": "Not as described",
+          "percentage": 18
+         },
+         {
+          "value": "Quality not as expected",
+          "percentage": 16
+         },
+         {
+          "value": "Damaged or defective",
+          "percentage": 14
+         },
+         {
+          "value": "Better price found",
+          "percentage": 10
+         },
+         {
+          "value": "Wrong item sent",
+          "percentage": 6
+         },
+         {
+          "value": "Arrived too late",
+          "percentage": 5
+         },
+         {
+          "value": "No longer needed",
+          "percentage": 5
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": "x",
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "days_to_return": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "range",
+       "if": "{is_returned} == True and {return_reason} in ('Arrived too late', 'Damaged or defective', 'Wrong item sent')",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 1,
+          "max": 4,
+          "percentage": 70
+         },
+         {
+          "min": 5,
+          "max": 10,
+          "percentage": 30
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "{is_returned} == True and {return_reason} == 'Unwanted gift'",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 10,
+          "max": 40,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "{is_returned} == True and {return_reason} in ('Ordered multiple sizes', 'Too small', 'Too large')",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 1,
+          "max": 5,
+          "percentage": 55
+         },
+         {
+          "min": 6,
+          "max": 12,
+          "percentage": 30
+         },
+         {
+          "min": 13,
+          "max": 30,
+          "percentage": 15
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "range",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 2,
+          "max": 7,
+          "percentage": 50
+         },
+         {
+          "min": 8,
+          "max": 14,
+          "percentage": 32
+         },
+         {
+          "min": 15,
+          "max": 30,
+          "percentage": 18
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 0,
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "return_request_date": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "equation": "add_days({order_date}, {actual_delivery_days} + {days_to_return})"
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "calculated",
+        "base_parameters": {
+         "equation": "{order_date}"
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "return_method": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {shipping_method} == 'Store pickup'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "In store",
+          "percentage": 65
+         },
+         {
+          "value": "Drop-off point",
+          "percentage": 20
+         },
+         {
+          "value": "Mail-in",
+          "percentage": 15
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Mail-in",
+          "percentage": 52
+         },
+         {
+          "value": "Drop-off point",
+          "percentage": 30
+         },
+         {
+          "value": "In store",
+          "percentage": 12
+         },
+         {
+          "value": "Courier pickup",
+          "percentage": 6
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": "x",
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "item_condition": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {return_reason} == 'Damaged or defective'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Damaged",
+          "percentage": 85
+         },
+         {
+          "value": "Open box",
+          "percentage": 15
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {return_reason} in ('Ordered multiple sizes', 'Too small', 'Too large')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Resellable",
+          "percentage": 88
+         },
+         {
+          "value": "Open box",
+          "percentage": 10
+         },
+         {
+          "value": "Damaged",
+          "percentage": 2
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {product_category} == 'Electronics'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Open box",
+          "percentage": 55
+         },
+         {
+          "value": "Resellable",
+          "percentage": 35
+         },
+         {
+          "value": "Damaged",
+          "percentage": 10
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Resellable",
+          "percentage": 70
+         },
+         {
+          "value": "Open box",
+          "percentage": 22
+         },
+         {
+          "value": "Damaged",
+          "percentage": 8
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": "x",
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "refund_type": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {return_reason} in ('Too small', 'Too large')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Exchange",
+          "percentage": 35
+         },
+         {
+          "value": "Full refund",
+          "percentage": 55
+         },
+         {
+          "value": "Store credit",
+          "percentage": 10
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {return_reason} == 'Ordered multiple sizes'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Full refund",
+          "percentage": 95
+         },
+         {
+          "value": "Store credit",
+          "percentage": 5
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {return_reason} == 'Unwanted gift'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Store credit",
+          "percentage": 70
+         },
+         {
+          "value": "Exchange",
+          "percentage": 15
+         },
+         {
+          "value": "Full refund",
+          "percentage": 15
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {item_condition} == 'Damaged' and not ({return_reason} in ('Damaged or defective', 'Wrong item sent', 'Arrived too late', 'Not as described'))",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Partial refund",
+          "percentage": 70
+         },
+         {
+          "value": "Full refund",
+          "percentage": 30
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Full refund",
+          "percentage": 80
+         },
+         {
+          "value": "Store credit",
+          "percentage": 12
+         },
+         {
+          "value": "Exchange",
+          "percentage": 8
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": "x",
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "return_shipping_fee": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {free_return_shipping} == False and {return_method} in ('Mail-in', 'Courier pickup') and not ({return_reason} in ('Damaged or defective', 'Wrong item sent', 'Arrived too late', 'Not as described')) and {refund_type} != 'Exchange'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 7.99,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 0,
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "restocking_fee": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "{is_returned} == True and {product_category} == 'Electronics' and {item_condition} == 'Open box' and {return_reason} in ('Changed mind', 'Better price found', 'No longer needed') and {refund_type} == 'Full refund'",
+       "parameters": {
+        "equation": "round({line_total} * 0.15, 2)"
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 0,
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "refund_amount": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{is_returned} == True and {refund_type} == 'Exchange'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{is_returned} == True and {refund_type} == 'Store credit'",
+       "parameters": {
+        "equation": "{line_total}"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{is_returned} == True and {refund_type} == 'Partial refund'",
+       "parameters": {
+        "equation": "round({line_total} * random_float(0.3, 0.7), 2)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "equation": "max(0, round({line_total} - {return_shipping_fee} - {restocking_fee}, 2))"
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 0,
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "return_processing_cost": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "equation": "round(if_else({return_method} == 'Mail-in' or {return_method} == 'Courier pickup', 8.5, 0) + 4 + if_else({item_condition} == 'Damaged', 0.7 * {line_total}, if_else({item_condition} == 'Open box', 0.25 * {line_total}, 0)), 2)"
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 0,
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "customer_rating": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "null_injection",
+       "if": "{is_returned} == True",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 1,
+           "percentage": 30
+          },
+          {
+           "value": 2,
+           "percentage": 32
+          },
+          {
+           "value": 3,
+           "percentage": 25
+          },
+          {
+           "value": 4,
+           "percentage": 9
+          },
+          {
+           "value": 5,
+           "percentage": 4
+          }
+         ]
+        },
+        "null_rate": 0.55
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 1,
+           "percentage": 3
+          },
+          {
+           "value": 2,
+           "percentage": 5
+          },
+          {
+           "value": 3,
+           "percentage": 12
+          },
+          {
+           "value": 4,
+           "percentage": 32
+          },
+          {
+           "value": 5,
+           "percentage": 48
+          }
+         ]
+        },
+        "null_rate": 0.7
+       }
+      }
+     ],
+     "nullable": true
+    }
+   },
+   "total_rows": 500000
+  }
+ },
+ "total_rows": 500000,
+ "dataset_name": "E-commerce Product Returns 2024-2025"
+}

@@ -36,7 +36,12 @@ def main():
     plan = json.loads((folder / "plan.json").read_text(encoding="utf-8"))
     plan["_source_ddl"] = (folder / "schema.sql").read_text(encoding="utf-8")
 
-    body = {"mode": "schema", "schema": plan, "rows": settings["rows_requested"], "seed": settings["seed"],
+    rows, seed = settings["rows_requested"], settings["seed"]
+    if "parts" in settings:   # a large dataset made in several requests: plan.json is the plan of part 1
+        rows, seed = settings["parts"]["rows_each"], seed + 1
+        print(f"This dataset was made in {settings['parts']['requests']} requests. Making the first part: {rows:,} rows.")
+
+    body = {"mode": "schema", "schema": plan, "rows": rows, "seed": seed,
             "name": settings["title"], "format": "csv" if option == "csv" else "sql"}
     if body["format"] == "sql":
         body["dialect"] = "postgresql"

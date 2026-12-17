@@ -27,10 +27,6 @@
 
 ## Tables
 
-```mermaid
-erDiagram
-```
-
 | Table | Rows | What it holds |
 |---|---:|---|
 | `purchases` | 408,000 | One row per purchase: the only table. |

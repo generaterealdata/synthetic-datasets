@@ -27,10 +27,6 @@
 
 ## Tables
 
-```mermaid
-erDiagram
-```
-
 | Table | Rows | What it holds |
 |---|---:|---|
 | `students` | 102,000 | One row per student: the only table. |

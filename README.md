@@ -1,6 +1,6 @@
 # Synthetic datasets
 
-**15 free, realistic, fully synthetic databases (5.2 million rows) for SQL practice, software testing, analytics and teaching.** Each one is a set of related tables whose keys match, totals add up and dates are in order, and each comes with the queries that prove it: 401 rule checks in all, and every one returns 0 broken rows.
+**16 free, realistic, fully synthetic databases (10.2 million rows) for SQL practice, software testing, analytics and teaching.** Each one is a set of related tables whose keys match, totals add up and dates are in order, and each comes with the queries that prove it: 439 rule checks in all, and every one returns 0 broken rows.
 
 No real person, company or transaction appears in any file, so the data can be used and shared without privacy approval. Licence: [CC BY 4.0](LICENSE).
 
@@ -21,6 +21,7 @@ No real person, company or transaction appears in any file, so the data can be u
 | [Black Friday and Cyber Week Sales 2023-2025](black-friday-sales/) | 1 | 408,000 | Holiday sales analysis and return prediction | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/black-friday-and-cyber-week-sales) |
 | [Student Performance and Lifestyle](student-performance/) | 1 | 102,000 | Exam score prediction and teaching statistics | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/student-performance-and-lifestyle) |
 | [Screen Time, Sleep and Mental Health](screen-time-wellbeing/) | 2 | 474,300 | Sleep, stress and screen-time analysis on daily logs | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/screen-time-sleep-and-mental-health) |
+| [E-commerce Product Returns 2024-2025](ecommerce-returns/) | 1 | 5,000,000 | Return prediction, returns cost and refund analysis at 5M rows | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/ecommerce-product-returns-5m-items) |
 
 ## NoSQL and knowledge graph datasets
 
@@ -94,7 +95,7 @@ For the NoSQL and knowledge graph datasets, run `proof_queries.js` with mongosh 
 
 ## How the data is made
 
-The datasets are generated with [GenerateRealData](https://www.generaterealdata.com), a synthetic data generator for every kind of data (SQL databases, NoSQL, knowledge graphs, time series, documents, and AI/ML training data with known truth), with built-in generators for realistic values and rules, from a database schema plus rules in plain terms (for example: a payment equals its order total; a cancelled order has no shipment). Each run uses a fixed seed, so it can be repeated exactly: [`scripts/recreate.py`](scripts/recreate.py) rebuilds any of the SQL datasets above through the [API](https://www.generaterealdata.com/docs/api/). No value is edited after generation, and no field is written by AI.
+The datasets are generated with [GenerateRealData](https://www.generaterealdata.com), a synthetic data generator for every kind of data (SQL databases, NoSQL, knowledge graphs, time series, documents, and AI/ML training data with known truth), with built-in generators for realistic values and rules, from a database schema plus rules in plain terms (for example: a payment equals its order total; a cancelled order has no shipment). Each run uses a fixed seed, so it can be repeated exactly: [`scripts/recreate.py`](scripts/recreate.py) rebuilds any of the SQL datasets above through the [API](https://www.generaterealdata.com/docs/api/) (for the 5-million-row returns dataset, one part of 500,000 rows at a time). No value is edited after generation, and no field is written by AI.
 
 Each data card also has a *Good to know* section listing what the dataset does not model. Read it before drawing conclusions: these are teaching and testing datasets, not samples of a real population.
 
