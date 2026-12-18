@@ -1,0 +1,42 @@
+-- Heart Disease Risk from Health Check-ups
+-- Schema used to generate this dataset with GenerateRealData (https://www.generaterealdata.com).
+-- PostgreSQL syntax; structure only.
+
+CREATE TABLE checkups (
+    visit_id                  VARCHAR(12)  PRIMARY KEY,
+    visit_date                DATE         NOT NULL,
+    age                         INTEGER      NOT NULL,
+    sex                         VARCHAR(6)   NOT NULL,
+    height_cm                   NUMERIC(5,1) NOT NULL,
+    weight_kg                   NUMERIC(5,1) NOT NULL,
+    bmi                         NUMERIC(4,1) NOT NULL,
+    waist_cm                    NUMERIC(5,1) NOT NULL,
+    smoking_status              VARCHAR(8)   NOT NULL,
+    alcohol_drinks_per_week     INTEGER      NOT NULL,
+    physical_activity_min_week  INTEGER      NOT NULL,
+    diet_quality                VARCHAR(6)   NOT NULL,
+    sleep_hours                 NUMERIC(3,1) NOT NULL,
+    family_history_heart_disease BOOLEAN     NOT NULL,
+    diabetes                    BOOLEAN      NOT NULL,
+    systolic_bp                 INTEGER      NOT NULL,
+    diastolic_bp                INTEGER      NOT NULL,
+    hypertension                BOOLEAN      NOT NULL,
+    on_bp_medication            BOOLEAN      NOT NULL,
+    resting_heart_rate          INTEGER      NOT NULL,
+    total_cholesterol           INTEGER      NOT NULL,
+    hdl_cholesterol             INTEGER      NOT NULL,
+    triglycerides               INTEGER      NOT NULL,
+    ldl_cholesterol             INTEGER      NOT NULL,
+    on_statins                  BOOLEAN      NOT NULL,
+    fasting_glucose             INTEGER      NOT NULL,
+    hba1c_pct                   NUMERIC(3,1) NOT NULL,
+    crp_mg_l                    NUMERIC(4,1) NOT NULL,
+    chest_pain_type             VARCHAR(16)  NOT NULL,
+    exercise_induced_angina     BOOLEAN      NOT NULL,
+    max_heart_rate              INTEGER      NOT NULL,
+    st_depression               NUMERIC(3,1) NOT NULL,
+    ecg_result                  VARCHAR(18)  NOT NULL,
+    estimated_10y_risk_pct      NUMERIC(4,1) NOT NULL,
+    risk_category               VARCHAR(10)  NOT NULL,
+    heart_disease               BOOLEAN      NOT NULL
+);

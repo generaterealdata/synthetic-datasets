@@ -1,0 +1,809 @@
+{
+ "dataset_type": "relational",
+ "tables": {
+  "checkups": {
+   "dataset_type": "tabular",
+   "columns": {
+    "visit_id": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "sequence",
+       "if": "DEFAULT",
+       "parameters": {
+        "prefix": "HC-",
+        "start": 1,
+        "step": 1,
+        "padding": 7
+       }
+      }
+     ],
+     "unique": true
+    },
+    "visit_date": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 3400",
+       "parameters": {
+        "start_date": "2024-01-01",
+        "end_date": "2024-12-31",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 5455",
+       "parameters": {
+        "start_date": "2025-01-01",
+        "end_date": "2025-12-31",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "DEFAULT",
+       "parameters": {
+        "start_date": "2026-01-01",
+        "end_date": "2026-09-30",
+        "include_time": false
+       }
+      }
+     ]
+    },
+    "age": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 54,
+        "std_dev": 12,
+        "min_clip": 30,
+        "max_clip": 85
+       }
+      }
+     ]
+    },
+    "sex": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Female",
+          "percentage": 51
+         },
+         {
+          "value": "Male",
+          "percentage": 49
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "height_cm": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "{sex} == 'Male'",
+       "parameters": {
+        "mean": 176,
+        "std_dev": 7,
+        "min_clip": 150,
+        "max_clip": 205
+       }
+      },
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 163,
+        "std_dev": 6.5,
+        "min_clip": 140,
+        "max_clip": 190
+       }
+      }
+     ]
+    },
+    "weight_kg": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round({bmi} * {height_cm} * {height_cm} / 10000, 1)"
+       }
+      }
+     ]
+    },
+    "bmi": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 27.6,
+        "std_dev": 5,
+        "min_clip": 16,
+        "max_clip": 50
+       }
+      }
+     ]
+    },
+    "waist_cm": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(2.6 * {bmi} + if_else({sex} == 'Male', 18, 8) + random_float(-6, 6), 1)"
+       }
+      }
+     ]
+    },
+    "smoking_status": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Never",
+          "percentage": 55
+         },
+         {
+          "value": "Former",
+          "percentage": 26
+         },
+         {
+          "value": "Current",
+          "percentage": 19
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "alcohol_drinks_per_week": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 38
+         },
+         {
+          "value": 2,
+          "percentage": 22
+         },
+         {
+          "value": 5,
+          "percentage": 18
+         },
+         {
+          "value": 9,
+          "percentage": 12
+         },
+         {
+          "value": 14,
+          "percentage": 7
+         },
+         {
+          "value": 21,
+          "percentage": 3
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "physical_activity_min_week": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 150,
+        "std_dev": 100,
+        "min_clip": 0,
+        "max_clip": 600
+       }
+      }
+     ]
+    },
+    "diet_quality": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Poor",
+          "percentage": 25
+         },
+         {
+          "value": "Fair",
+          "percentage": 45
+         },
+         {
+          "value": "Good",
+          "percentage": 30
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "sleep_hours": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 7,
+        "std_dev": 1,
+        "min_clip": 4,
+        "max_clip": 10
+       }
+      }
+     ]
+    },
+    "family_history_heart_disease": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 24
+         },
+         {
+          "value": "false",
+          "percentage": 76
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "diabetes": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "random_float(0, 1) < (0.02 + 0.003 * max(0, {age} - 40) + 0.012 * max(0, {bmi} - 27))",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "false",
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "systolic_bp": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(min(210, max(90, 100 + 0.45 * {age} + 0.9 * max(0, {bmi} - 24) + if_else({smoking_status} == 'Current', 3, 0) + random_float(-15, 15))))"
+       }
+      }
+     ]
+    },
+    "diastolic_bp": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(0.55 * {systolic_bp} + random_float(4, 20))"
+       }
+      }
+     ]
+    },
+    "hypertension": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "{systolic_bp} >= 140 or {diastolic_bp} >= 90"
+       }
+      }
+     ]
+    },
+    "on_bp_medication": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{hypertension} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 62
+         },
+         {
+          "value": "false",
+          "percentage": 38
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 3
+         },
+         {
+          "value": "false",
+          "percentage": 97
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "resting_heart_rate": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(78 - 0.03 * {physical_activity_min_week} + if_else({smoking_status} == 'Current', 4, 0) + random_float(-10, 10))"
+       }
+      }
+     ]
+    },
+    "total_cholesterol": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(165 + 0.6 * {age} - if_else({on_statins}, 25, 0) + if_else({diet_quality} == 'Poor', 10, 0) + random_float(-40, 40))"
+       }
+      }
+     ]
+    },
+    "hdl_cholesterol": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(min(100, max(20, if_else({sex} == 'Male', 48, 60) - 0.6 * max(0, {bmi} - 25) + 0.02 * {physical_activity_min_week} + random_float(-10, 10))))"
+       }
+      }
+     ]
+    },
+    "triglycerides": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(40, 90 + 3 * max(0, {bmi} - 22) + if_else({diabetes}, 60, 0) + random_float(-40, 80)))"
+       }
+      }
+     ]
+    },
+    "ldl_cholesterol": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(30, {total_cholesterol} - {hdl_cholesterol} - {triglycerides} / 5))"
+       }
+      }
+     ]
+    },
+    "on_statins": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{age} >= 55",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 32
+         },
+         {
+          "value": "false",
+          "percentage": 68
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 8
+         },
+         {
+          "value": "false",
+          "percentage": 92
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "fasting_glucose": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(if_else({diabetes}, random_float(130, 230), random_float(78, 112) + 0.3 * max(0, {bmi} - 25)))"
+       }
+      }
+     ]
+    },
+    "hba1c_pct": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(({fasting_glucose} + 46.7) / 28.7, 1)"
+       }
+      }
+     ]
+    },
+    "crp_mg_l": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(0.4 + 0.12 * max(0, {bmi} - 22) + if_else({smoking_status} == 'Current', 1, 0) + random_float(0, 3), 1)"
+       }
+      }
+     ]
+    },
+    "chest_pain_type": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{estimated_10y_risk_pct} >= 20",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Typical angina",
+          "percentage": 22
+         },
+         {
+          "value": "Atypical angina",
+          "percentage": 22
+         },
+         {
+          "value": "Non-anginal",
+          "percentage": 16
+         },
+         {
+          "value": "Asymptomatic",
+          "percentage": 40
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{estimated_10y_risk_pct} >= 7.5",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Typical angina",
+          "percentage": 10
+         },
+         {
+          "value": "Atypical angina",
+          "percentage": 18
+         },
+         {
+          "value": "Non-anginal",
+          "percentage": 15
+         },
+         {
+          "value": "Asymptomatic",
+          "percentage": 57
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Typical angina",
+          "percentage": 3
+         },
+         {
+          "value": "Atypical angina",
+          "percentage": 12
+         },
+         {
+          "value": "Non-anginal",
+          "percentage": 14
+         },
+         {
+          "value": "Asymptomatic",
+          "percentage": 71
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "exercise_induced_angina": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{estimated_10y_risk_pct} >= 20",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 25
+         },
+         {
+          "value": "false",
+          "percentage": 75
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{estimated_10y_risk_pct} >= 7.5",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 12
+         },
+         {
+          "value": "false",
+          "percentage": 88
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 4
+         },
+         {
+          "value": "false",
+          "percentage": 96
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "max_heart_rate": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(220 - {age} - random_float(0, 35) - if_else({exercise_induced_angina}, 15, 0))"
+       }
+      }
+     ]
+    },
+    "st_depression": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "{estimated_10y_risk_pct} >= 20",
+       "parameters": {
+        "mean": 1.4,
+        "std_dev": 0.9,
+        "min_clip": 0,
+        "max_clip": 6
+       }
+      },
+      {
+       "generate_via": "gaussian",
+       "if": "{estimated_10y_risk_pct} >= 7.5",
+       "parameters": {
+        "mean": 0.8,
+        "std_dev": 0.7,
+        "min_clip": 0,
+        "max_clip": 5
+       }
+      },
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 0.3,
+        "std_dev": 0.4,
+        "min_clip": 0,
+        "max_clip": 4
+       }
+      }
+     ]
+    },
+    "ecg_result": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{hypertension} == True",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Normal",
+          "percentage": 62
+         },
+         {
+          "value": "ST-T abnormality",
+          "percentage": 22
+         },
+         {
+          "value": "LV hypertrophy",
+          "percentage": 16
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Normal",
+          "percentage": 84
+         },
+         {
+          "value": "ST-T abnormality",
+          "percentage": 13
+         },
+         {
+          "value": "LV hypertrophy",
+          "percentage": 3
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "estimated_10y_risk_pct": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(min(60, max(0.5, 0.5 + 0.35 * max(0, {age} - 35) + if_else({sex} == 'Male', 3, 0) + if_else({smoking_status} == 'Current', 4, if_else({smoking_status} == 'Former', 1, 0)) + 0.08 * max(0, {systolic_bp} - 120) + if_else({on_bp_medication}, 2, 0) + 0.03 * max(0, {total_cholesterol} - 180) - 0.08 * max(0, {hdl_cholesterol} - 50) + if_else({diabetes}, 5, 0) + if_else({family_history_heart_disease}, 2, 0))), 1)"
+       }
+      }
+     ]
+    },
+    "risk_category": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "if_else({estimated_10y_risk_pct} >= 20, 'High', if_else({estimated_10y_risk_pct} >= 7.5, 'Moderate', 'Low'))"
+       }
+      }
+     ]
+    },
+    "heart_disease": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "random_float(0, 1) < (min(0.95, (0.0015 + 0.00034 * {estimated_10y_risk_pct} * {estimated_10y_risk_pct}) * (1 + if_else({chest_pain_type} == 'Typical angina', 2.5, if_else({chest_pain_type} == 'Atypical angina', 0.8, if_else({chest_pain_type} == 'Non-anginal', 0.2, 0))) + if_else({exercise_induced_angina}, 2, 0) + 0.6 * {st_depression} + if_else({ecg_result} == 'Normal', 0, 0.5) + if_else({family_history_heart_disease}, 0.3, 0) + if_else({crp_mg_l} > 3, 0.2, 0))))",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "false",
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "total_rows": 10000
+  }
+ },
+ "total_rows": 10000,
+ "dataset_name": "Heart Disease Risk from Health Check-ups"
+}

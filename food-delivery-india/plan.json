@@ -1,0 +1,959 @@
+{
+ "dataset_type": "relational",
+ "tables": {
+  "deliveries": {
+   "dataset_type": "tabular",
+   "columns": {
+    "order_id": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "sequence",
+       "if": "DEFAULT",
+       "parameters": {
+        "prefix": "FD-",
+        "start": 1,
+        "step": 1,
+        "padding": 7
+       }
+      }
+     ],
+     "unique": true
+    },
+    "order_date": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "date_range",
+       "if": "random_int(1, 10000) <= 4500",
+       "parameters": {
+        "start_date": "2025-01-01",
+        "end_date": "2025-12-31",
+        "include_time": false
+       }
+      },
+      {
+       "generate_via": "date_range",
+       "if": "DEFAULT",
+       "parameters": {
+        "start_date": "2026-01-01",
+        "end_date": "2026-09-30",
+        "include_time": false
+       }
+      }
+     ]
+    },
+    "order_hour": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 0.6550218340611355
+         },
+         {
+          "value": 1,
+          "percentage": 0.3275109170305677
+         },
+         {
+          "value": 2,
+          "percentage": 0.1091703056768559
+         },
+         {
+          "value": 3,
+          "percentage": 0.1091703056768559
+         },
+         {
+          "value": 4,
+          "percentage": 0.1091703056768559
+         },
+         {
+          "value": 5,
+          "percentage": 0.2183406113537118
+         },
+         {
+          "value": 6,
+          "percentage": 0.5458515283842795
+         },
+         {
+          "value": 7,
+          "percentage": 1.310043668122271
+         },
+         {
+          "value": 8,
+          "percentage": 2.7292576419213974
+         },
+         {
+          "value": 9,
+          "percentage": 3.275109170305677
+         },
+         {
+          "value": 10,
+          "percentage": 3.275109170305677
+         },
+         {
+          "value": 11,
+          "percentage": 3.8209606986899565
+         },
+         {
+          "value": 12,
+          "percentage": 7.641921397379913
+         },
+         {
+          "value": 13,
+          "percentage": 9.825327510917031
+         },
+         {
+          "value": 14,
+          "percentage": 8.187772925764193
+         },
+         {
+          "value": 15,
+          "percentage": 4.366812227074236
+         },
+         {
+          "value": 16,
+          "percentage": 3.8209606986899565
+         },
+         {
+          "value": 17,
+          "percentage": 4.366812227074236
+         },
+         {
+          "value": 18,
+          "percentage": 6.004366812227075
+         },
+         {
+          "value": 19,
+          "percentage": 8.733624454148472
+         },
+         {
+          "value": 20,
+          "percentage": 10.91703056768559
+         },
+         {
+          "value": 21,
+          "percentage": 10.37117903930131
+         },
+         {
+          "value": 22,
+          "percentage": 6.550218340611354
+         },
+         {
+          "value": 23,
+          "percentage": 2.7292576419213974
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "day_of_week": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "if_else((date_diff_days({order_date}, '2024-01-01') % 7) == 0, 'Monday', if_else((date_diff_days({order_date}, '2024-01-01') % 7) == 1, 'Tuesday', if_else((date_diff_days({order_date}, '2024-01-01') % 7) == 2, 'Wednesday', if_else((date_diff_days({order_date}, '2024-01-01') % 7) == 3, 'Thursday', if_else((date_diff_days({order_date}, '2024-01-01') % 7) == 4, 'Friday', if_else((date_diff_days({order_date}, '2024-01-01') % 7) == 5, 'Saturday', if_else((date_diff_days({order_date}, '2024-01-01') % 7) == 6, 'Sunday', 'Sunday')))))))"
+       }
+      }
+     ]
+    },
+    "is_weekend": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "(date_diff_days({order_date}, '2024-01-01') % 7) >= 5"
+       }
+      }
+     ]
+    },
+    "is_festival": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{order_date} in ('2025-03-14', '2025-08-15', '2025-10-01', '2025-10-02', '2025-10-19', '2025-10-20', '2025-10-21', '2025-12-31', '2026-03-04', '2026-08-15', '2026-09-14')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 100
+         },
+         {
+          "value": "false",
+          "percentage": 0
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "false",
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "city": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Bengaluru",
+          "percentage": 18
+         },
+         {
+          "value": "Mumbai",
+          "percentage": 16
+         },
+         {
+          "value": "Delhi",
+          "percentage": 16
+         },
+         {
+          "value": "Hyderabad",
+          "percentage": 12
+         },
+         {
+          "value": "Chennai",
+          "percentage": 10
+         },
+         {
+          "value": "Pune",
+          "percentage": 9
+         },
+         {
+          "value": "Kolkata",
+          "percentage": 7
+         },
+         {
+          "value": "Ahmedabad",
+          "percentage": 5
+         },
+         {
+          "value": "Jaipur",
+          "percentage": 4
+         },
+         {
+          "value": "Lucknow",
+          "percentage": 3
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "city_tier": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "if_else({city} == 'Bengaluru', 'Metro', if_else({city} == 'Mumbai', 'Metro', if_else({city} == 'Delhi', 'Metro', if_else({city} == 'Hyderabad', 'Metro', if_else({city} == 'Chennai', 'Metro', if_else({city} == 'Pune', 'Tier 1', if_else({city} == 'Kolkata', 'Metro', if_else({city} == 'Ahmedabad', 'Tier 1', if_else({city} == 'Jaipur', 'Tier 2', if_else({city} == 'Lucknow', 'Tier 2', 'Metro'))))))))))"
+       }
+      }
+     ]
+    },
+    "zone": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Central",
+          "percentage": 35
+         },
+         {
+          "value": "Suburban",
+          "percentage": 45
+         },
+         {
+          "value": "Outskirts",
+          "percentage": 20
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "weather": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "substring({order_date}, 5, 2) in ('06', '07', '08', '09')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Rainy",
+          "percentage": 42
+         },
+         {
+          "value": "Stormy",
+          "percentage": 10
+         },
+         {
+          "value": "Cloudy",
+          "percentage": 30
+         },
+         {
+          "value": "Sunny",
+          "percentage": 18
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "substring({order_date}, 5, 2) in ('12', '01') and {city} in ('Delhi', 'Lucknow', 'Jaipur')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Foggy",
+          "percentage": 30
+         },
+         {
+          "value": "Cloudy",
+          "percentage": 25
+         },
+         {
+          "value": "Sunny",
+          "percentage": 40
+         },
+         {
+          "value": "Windy",
+          "percentage": 5
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Sunny",
+          "percentage": 62
+         },
+         {
+          "value": "Cloudy",
+          "percentage": 24
+         },
+         {
+          "value": "Windy",
+          "percentage": 8
+         },
+         {
+          "value": "Rainy",
+          "percentage": 6
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "traffic_level": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{order_hour} in (8, 9, 10, 18, 19, 20, 21) and {city_tier} == 'Metro'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Jam",
+          "percentage": 22
+         },
+         {
+          "value": "High",
+          "percentage": 42
+         },
+         {
+          "value": "Medium",
+          "percentage": 26
+         },
+         {
+          "value": "Low",
+          "percentage": 10
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{order_hour} in (8, 9, 10, 18, 19, 20, 21)",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Jam",
+          "percentage": 10
+         },
+         {
+          "value": "High",
+          "percentage": 40
+         },
+         {
+          "value": "Medium",
+          "percentage": 35
+         },
+         {
+          "value": "Low",
+          "percentage": 15
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{order_hour} in (12, 13, 14, 17)",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "High",
+          "percentage": 25
+         },
+         {
+          "value": "Medium",
+          "percentage": 50
+         },
+         {
+          "value": "Low",
+          "percentage": 25
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{order_hour} < 7 or {order_hour} == 23",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Low",
+          "percentage": 70
+         },
+         {
+          "value": "Medium",
+          "percentage": 25
+         },
+         {
+          "value": "High",
+          "percentage": 5
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Low",
+          "percentage": 35
+         },
+         {
+          "value": "Medium",
+          "percentage": 45
+         },
+         {
+          "value": "High",
+          "percentage": 18
+         },
+         {
+          "value": "Jam",
+          "percentage": 2
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "restaurant_id": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "range",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 1,
+          "max": 6000,
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "cuisine": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "North Indian",
+          "percentage": 22
+         },
+         {
+          "value": "South Indian",
+          "percentage": 16
+         },
+         {
+          "value": "Chinese",
+          "percentage": 14
+         },
+         {
+          "value": "Biryani",
+          "percentage": 12
+         },
+         {
+          "value": "Pizza",
+          "percentage": 9
+         },
+         {
+          "value": "Burgers",
+          "percentage": 7
+         },
+         {
+          "value": "Street Food",
+          "percentage": 7
+         },
+         {
+          "value": "Desserts",
+          "percentage": 5
+         },
+         {
+          "value": "Healthy",
+          "percentage": 4
+         },
+         {
+          "value": "Continental",
+          "percentage": 4
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "restaurant_rating": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 4.1,
+        "std_dev": 0.35,
+        "min_clip": 2.8,
+        "max_clip": 4.9
+       }
+      }
+     ]
+    },
+    "items_count": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 1,
+          "percentage": 30
+         },
+         {
+          "value": 2,
+          "percentage": 32
+         },
+         {
+          "value": 3,
+          "percentage": 18
+         },
+         {
+          "value": 4,
+          "percentage": 11
+         },
+         {
+          "value": 5,
+          "percentage": 6
+         },
+         {
+          "value": 6,
+          "percentage": 3
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "order_value_inr": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round({items_count} * random_float(if_else({cuisine} == 'North Indian', 160, if_else({cuisine} == 'South Indian', 80, if_else({cuisine} == 'Chinese', 140, if_else({cuisine} == 'Biryani', 220, if_else({cuisine} == 'Pizza', 180, if_else({cuisine} == 'Burgers', 120, if_else({cuisine} == 'Street Food', 50, if_else({cuisine} == 'Desserts', 90, if_else({cuisine} == 'Healthy', 200, if_else({cuisine} == 'Continental', 250, 150)))))))))), if_else({cuisine} == 'North Indian', 340, if_else({cuisine} == 'South Indian', 220, if_else({cuisine} == 'Chinese', 300, if_else({cuisine} == 'Biryani', 420, if_else({cuisine} == 'Pizza', 450, if_else({cuisine} == 'Burgers', 280, if_else({cuisine} == 'Street Food', 150, if_else({cuisine} == 'Desserts', 260, if_else({cuisine} == 'Healthy', 400, if_else({cuisine} == 'Continental', 520, 300))))))))))))"
+       }
+      }
+     ]
+    },
+    "delivery_fee_inr": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "if_else({order_value_inr} >= 499, 0, round(15 + 4 * round({distance_km}, 1)))"
+       }
+      }
+     ]
+    },
+    "payment_mode": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{city_tier} == 'Tier 2'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "UPI",
+          "percentage": 48
+         },
+         {
+          "value": "Cash on delivery",
+          "percentage": 28
+         },
+         {
+          "value": "Card",
+          "percentage": 10
+         },
+         {
+          "value": "Wallet",
+          "percentage": 14
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "UPI",
+          "percentage": 60
+         },
+         {
+          "value": "Cash on delivery",
+          "percentage": 13
+         },
+         {
+          "value": "Card",
+          "percentage": 15
+         },
+         {
+          "value": "Wallet",
+          "percentage": 12
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "prep_time_min": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(random_float(if_else({cuisine} == 'North Indian', 12, if_else({cuisine} == 'South Indian', 8, if_else({cuisine} == 'Chinese', 10, if_else({cuisine} == 'Biryani', 18, if_else({cuisine} == 'Pizza', 12, if_else({cuisine} == 'Burgers', 8, if_else({cuisine} == 'Street Food', 5, if_else({cuisine} == 'Desserts', 4, if_else({cuisine} == 'Healthy', 10, if_else({cuisine} == 'Continental', 14, 10)))))))))), if_else({cuisine} == 'North Indian', 24, if_else({cuisine} == 'South Indian', 18, if_else({cuisine} == 'Chinese', 20, if_else({cuisine} == 'Biryani', 32, if_else({cuisine} == 'Pizza', 22, if_else({cuisine} == 'Burgers', 15, if_else({cuisine} == 'Street Food', 14, if_else({cuisine} == 'Desserts', 12, if_else({cuisine} == 'Healthy', 18, if_else({cuisine} == 'Continental', 26, 20))))))))))) + if_else({is_festival}, random_float(3, 10), 0) + if_else({order_hour} == 13 or {order_hour} == 20 or {order_hour} == 21, random_float(0, 6), 0) + 0.8 * ({items_count} - 2))"
+       }
+      }
+     ]
+    },
+    "distance_km": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "{zone} == 'Outskirts'",
+       "parameters": {
+        "mean": 6.5,
+        "std_dev": 2.6,
+        "min_clip": 1,
+        "max_clip": 15
+       }
+      },
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 3.8,
+        "std_dev": 1.9,
+        "min_clip": 0.5,
+        "max_clip": 12
+       }
+      }
+     ]
+    },
+    "rider_id": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "range",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "min": 1,
+          "max": 20000,
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "rider_age": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 27,
+        "std_dev": 5,
+        "min_clip": 18,
+        "max_clip": 50
+       }
+      }
+     ]
+    },
+    "rider_rating": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "gaussian",
+       "if": "DEFAULT",
+       "parameters": {
+        "mean": 4.5,
+        "std_dev": 0.3,
+        "min_clip": 3.0,
+        "max_clip": 5.0
+       }
+      }
+     ]
+    },
+    "vehicle_type": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{distance_km} > 4",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Motorbike",
+          "percentage": 55
+         },
+         {
+          "value": "Scooter",
+          "percentage": 30
+         },
+         {
+          "value": "Electric scooter",
+          "percentage": 15
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Motorbike",
+          "percentage": 50
+         },
+         {
+          "value": "Scooter",
+          "percentage": 28
+         },
+         {
+          "value": "Electric scooter",
+          "percentage": 14
+         },
+         {
+          "value": "Bicycle",
+          "percentage": 8
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "multiple_deliveries": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 68
+         },
+         {
+          "value": 1,
+          "percentage": 24
+         },
+         {
+          "value": 2,
+          "percentage": 8
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "promised_minutes": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(18 + 4 * round({distance_km}, 1) + 0.5 * {prep_time_min} + 3 * {multiple_deliveries})"
+       }
+      }
+     ]
+    },
+    "delivery_minutes": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max({prep_time_min} + 3, {prep_time_min} + random_float(2, 8) + {distance_km} * if_else({vehicle_type} == 'Bicycle', 5.5, if_else({vehicle_type} == 'Electric scooter', 3.4, if_else({vehicle_type} == 'Scooter', 3.2, 2.9))) * if_else({traffic_level} == 'Low', 0.85, if_else({traffic_level} == 'Medium', 1.0, if_else({traffic_level} == 'High', 1.3, if_else({traffic_level} == 'Jam', 1.75, 1.0)))) * if_else({weather} == 'Rainy', 1.25, if_else({weather} == 'Stormy', 1.55, if_else({weather} == 'Foggy', 1.2, if_else({weather} == 'Windy', 1.05, 1.0)))) + 7 * {multiple_deliveries} + if_else({is_festival}, 5, 0) - 4 * ({rider_rating} - 4.5) + if_else({zone} == 'Outskirts', 3, 0) + random_float(-10, 10)))"
+       }
+      }
+     ]
+    },
+    "is_late": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "{delivery_minutes} > {promised_minutes}"
+       }
+      }
+     ]
+    },
+    "customer_rating": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "null_injection",
+       "if": "{is_late} == True",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 1,
+           "percentage": 18
+          },
+          {
+           "value": 2,
+           "percentage": 22
+          },
+          {
+           "value": 3,
+           "percentage": 30
+          },
+          {
+           "value": 4,
+           "percentage": 20
+          },
+          {
+           "value": 5,
+           "percentage": 10
+          }
+         ]
+        },
+        "null_rate": 0.35
+       }
+      },
+      {
+       "generate_via": "null_injection",
+       "if": "DEFAULT",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": 3,
+           "percentage": 8
+          },
+          {
+           "value": 4,
+           "percentage": 32
+          },
+          {
+           "value": 5,
+           "percentage": 60
+          }
+         ]
+        },
+        "null_rate": 0.45
+       }
+      }
+     ],
+     "nullable": true
+    }
+   },
+   "total_rows": 10000
+  }
+ },
+ "total_rows": 10000,
+ "dataset_name": "Food Delivery Orders and Delivery Times in Indian Cities"
+}

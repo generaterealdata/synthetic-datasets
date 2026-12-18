@@ -1,6 +1,6 @@
 # Synthetic datasets
 
-**17 free, realistic, fully synthetic databases (10.2 million rows) for SQL practice, software testing, analytics and teaching.** Each one is a set of related tables whose keys match, totals add up and dates are in order, and each comes with the queries that prove it: 457 rule checks in all, and every one returns 0 broken rows.
+**19 free, realistic, fully synthetic databases (10.2 million rows) for SQL practice, software testing, analytics and teaching.** Each one is a set of related tables whose keys match, totals add up and dates are in order, and each comes with the queries that prove it: 482 rule checks in all, and every one returns 0 broken rows.
 
 No real person, company or transaction appears in any file, so the data can be used and shared without privacy approval. Licence: [CC BY 4.0](LICENSE).
 
@@ -21,6 +21,8 @@ No real person, company or transaction appears in any file, so the data can be u
 | [Black Friday and Cyber Week Sales 2023-2025](black-friday-sales/) | 1 | 408,000 | Holiday sales analysis and return prediction | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/black-friday-and-cyber-week-sales) |
 | [Student Performance and Lifestyle](student-performance/) | 1 | 102,000 | Exam score prediction and teaching statistics | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/student-performance-and-lifestyle) |
 | [Screen Time, Sleep and Mental Health](screen-time-wellbeing/) | 2 | 474,300 | Sleep, stress and screen-time analysis on daily logs | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/screen-time-sleep-and-mental-health) |
+| [Food Delivery Orders and Delivery Times in Indian Cities](food-delivery-india/) | 1 | 10,000 | Delivery time prediction for Indian cities | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/food-delivery-times-in-indian-cities) |
+| [Heart Disease Risk from Health Check-ups](heart-disease-risk/) | 1 | 10,000 | Heart disease classification from check-ups | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/heart-disease-risk-from-health-checkups) |
 | [E-commerce Product Returns 2024-2025](ecommerce-returns/) | 1 | 5,000,000 | Return prediction, returns cost and refund analysis at 5M rows | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/ecommerce-product-returns-5m-items) |
 | [Student AI Use, Study Habits and Grades 2026](student-ai-use/) | 1 | 10,000 | Does AI use help or hurt grades? GPA and burnout prediction | [Kaggle](https://www.kaggle.com/datasets/generaterealdata/student-ai-use-study-habits-and-grades) |
 

@@ -1,0 +1,1001 @@
+order_id,order_date,order_hour,day_of_week,is_weekend,is_festival,city,city_tier,zone,weather,traffic_level,restaurant_id,cuisine,restaurant_rating,items_count,order_value_inr,delivery_fee_inr,payment_mode,prep_time_min,distance_km,rider_id,rider_age,rider_rating,vehicle_type,multiple_deliveries,promised_minutes,delivery_minutes,is_late,customer_rating
+FD-0000001,2025-04-05,10,Saturday,1,0,Kolkata,Metro,Central,Cloudy,High,1786,Chinese,3.7,3,657,0,Card,15,3.9,16932,25,4.2,Motorbike,1,44,47,1,3
+FD-0000002,2026-05-22,7,Friday,0,0,Chennai,Metro,Suburban,Cloudy,Medium,1398,North Indian,4,1,185,36,UPI,21,5.2,11161,23,4.7,Scooter,0,49,41,0,
+FD-0000003,2025-04-28,22,Monday,0,0,Hyderabad,Metro,Outskirts,Sunny,Medium,1573,South Indian,4.6,5,705,0,Wallet,12,10.8,3655,25,4.5,Motorbike,0,67,44,0,5
+FD-0000004,2026-01-25,21,Sunday,1,0,Hyderabad,Metro,Central,Sunny,High,5519,North Indian,4.3,4,743,0,Card,28,4.4,1953,28,4.4,Motorbike,0,50,45,0,5
+FD-0000005,2026-04-20,13,Monday,0,0,Mumbai,Metro,Outskirts,Sunny,Medium,2663,Chinese,4.3,1,244,44,UPI,11,7.3,14358,25,4.3,Electric scooter,0,53,49,0,
+FD-0000006,2025-05-31,20,Saturday,1,0,Pune,Tier 1,Central,Sunny,High,4026,Chinese,4.2,2,465,45,UPI,15,7.4,18169,29,4.7,Motorbike,0,55,37,0,5
+FD-0000007,2025-03-10,12,Monday,0,0,Bengaluru,Metro,Outskirts,Sunny,Low,2374,North Indian,3.8,4,914,0,Cash on delivery,20,8.7,9094,30,4,Scooter,0,63,52,0,
+FD-0000008,2026-07-27,11,Monday,0,0,Pune,Tier 1,Central,Rainy,High,3209,North Indian,4.1,1,173,26,UPI,18,2.7,8008,29,4.7,Scooter,0,38,31,0,5
+FD-0000009,2026-04-21,13,Tuesday,0,0,Hyderabad,Metro,Outskirts,Cloudy,High,5995,Continental,4.2,2,987,0,Wallet,22,5,16891,18,4.4,Scooter,0,49,46,0,
+FD-0000010,2025-02-01,16,Saturday,1,0,Jaipur,Tier 2,Outskirts,Sunny,High,5435,South Indian,4,1,164,56,Cash on delivery,13,10.2,4938,23,4.9,Electric scooter,2,71,77,1,
+FD-0000011,2026-02-14,13,Saturday,1,0,Jaipur,Tier 2,Suburban,Rainy,Medium,4243,Street Food,4.3,1,91,34,UPI,9,4.8,18799,24,4.7,Scooter,1,45,44,0,
+FD-0000012,2025-08-26,11,Tuesday,0,0,Bengaluru,Metro,Suburban,Rainy,Jam,5094,Desserts,4.9,4,818,0,UPI,11,3.7,19558,31,4.9,Motorbike,1,41,47,1,3
+FD-0000013,2026-06-29,21,Monday,0,0,Delhi,Metro,Outskirts,Sunny,Low,5199,Burgers,4,2,341,44,UPI,10,7.2,9376,40,4.2,Scooter,1,55,36,0,
+FD-0000014,2025-07-21,2,Monday,0,0,Mumbai,Metro,Suburban,Rainy,Low,1272,Street Food,4.7,2,215,29,Cash on delivery,10,3.4,16407,24,4.4,Motorbike,1,40,37,0,5
+FD-0000015,2026-02-20,19,Friday,0,0,Kolkata,Metro,Central,Sunny,High,361,North Indian,4.1,5,1608,0,Cash on delivery,21,3.1,6263,23,4.5,Motorbike,0,41,40,0,
+FD-0000016,2025-09-01,21,Monday,0,0,Kolkata,Metro,Central,Cloudy,Medium,2948,South Indian,4.2,1,88,28,Wallet,18,3.2,15500,30,4.9,Scooter,2,46,42,0,
+FD-0000017,2026-01-24,18,Saturday,1,0,Delhi,Metro,Suburban,Foggy,High,4093,South Indian,3.6,2,309,32,UPI,8,4.3,1732,29,4.3,Scooter,1,42,35,0,5
+FD-0000018,2025-05-21,21,Wednesday,0,0,Mumbai,Metro,Suburban,Sunny,Jam,337,Desserts,4.3,6,617,0,Card,11,2.2,11909,30,4.7,Scooter,0,32,31,0,5
+FD-0000019,2025-07-22,20,Tuesday,0,0,Pune,Tier 1,Suburban,Cloudy,Medium,2055,Pizza,3.9,3,1223,0,UPI,19,6.3,17409,22,4.7,Electric scooter,0,53,41,0,
+FD-0000020,2025-08-09,20,Saturday,1,0,Kolkata,Metro,Outskirts,Cloudy,Jam,5638,Biryani,4.3,6,1645,0,UPI,30,8.8,9614,33,4.2,Motorbike,0,68,74,1,1
+FD-0000021,2026-08-25,20,Tuesday,0,0,Delhi,Metro,Suburban,Rainy,Medium,242,South Indian,3.9,2,195,31,UPI,10,4.1,1768,21,4.5,Motorbike,0,39,36,0,
+FD-0000022,2025-03-31,21,Monday,0,0,Delhi,Metro,Suburban,Sunny,Jam,4523,Continental,4,1,285,22,UPI,22,1.7,7213,24,4.6,Motorbike,0,36,33,0,
+FD-0000023,2026-03-23,13,Monday,0,0,Hyderabad,Metro,Suburban,Windy,Medium,236,Burgers,4.1,1,209,26,Card,13,2.8,4931,27,4.5,Scooter,1,39,36,0,5
+FD-0000024,2026-07-22,12,Wednesday,0,0,Bengaluru,Metro,Suburban,Sunny,Medium,5578,Pizza,3.8,3,778,0,Card,16,2.1,7514,27,3.6,Scooter,2,40,42,1,2
+FD-0000025,2025-04-09,19,Wednesday,0,0,Delhi,Metro,Central,Cloudy,High,2922,North Indian,4.3,3,860,0,Card,13,4.6,5685,25,4,Scooter,2,49,49,0,
+FD-0000026,2025-08-17,20,Sunday,1,0,Pune,Tier 1,Suburban,Cloudy,Low,323,South Indian,4.1,2,421,29,Cash on delivery,9,3.5,13739,26,4.2,Scooter,0,36,17,0,5
+FD-0000027,2025-01-20,9,Monday,0,0,Jaipur,Tier 2,Outskirts,Foggy,High,335,Street Food,3.6,2,162,40,Wallet,13,6.3,13407,22,4.5,Motorbike,1,53,59,1,2
+FD-0000028,2025-07-08,11,Tuesday,0,0,Bengaluru,Metro,Central,Cloudy,Medium,2788,North Indian,4.5,1,246,45,UPI,14,7.4,19364,23,4,Motorbike,1,58,55,0,5
+FD-0000029,2026-02-10,13,Tuesday,0,0,Mumbai,Metro,Suburban,Cloudy,High,511,North Indian,3.8,4,1290,0,UPI,20,4.8,6865,19,4.5,Scooter,0,47,39,0,5
+FD-0000030,2026-07-30,20,Thursday,0,0,Chennai,Metro,Outskirts,Sunny,Low,2136,South Indian,4,1,137,55,UPI,17,10.1,781,32,4.7,Motorbike,0,67,57,0,
+FD-0000031,2026-03-19,11,Thursday,0,0,Mumbai,Metro,Outskirts,Sunny,Medium,4624,Pizza,3.8,2,688,0,UPI,16,9.6,10823,25,4,Motorbike,0,64,57,0,
+FD-0000032,2026-05-17,17,Sunday,1,0,Bengaluru,Metro,Suburban,Sunny,Medium,2964,North Indian,4.5,2,466,34,UPI,16,4.8,12533,27,4.7,Electric scooter,2,51,55,1,1
+FD-0000033,2026-05-24,18,Sunday,1,0,Chennai,Metro,Central,Cloudy,High,2838,Healthy,4,1,355,31,UPI,13,4.1,10085,26,4.1,Motorbike,1,44,40,0,4
+FD-0000034,2025-12-02,14,Tuesday,0,0,Delhi,Metro,Outskirts,Cloudy,High,3890,Chinese,3.9,3,895,0,UPI,19,6.4,17480,26,4.9,Motorbike,0,53,58,1,2
+FD-0000035,2025-10-07,22,Tuesday,0,0,Hyderabad,Metro,Suburban,Sunny,Medium,5431,South Indian,3.9,1,202,22,UPI,12,1.8,8486,23,4.8,Scooter,0,31,28,0,5
+FD-0000036,2026-02-14,13,Saturday,1,0,Delhi,Metro,Suburban,Rainy,Medium,1103,South Indian,4.8,1,164,18,Card,19,0.8,15745,21,4.7,Motorbike,0,31,26,0,5
+FD-0000037,2025-11-08,18,Saturday,1,0,Chennai,Metro,Suburban,Sunny,Medium,2030,Biryani,4,4,907,0,Wallet,32,2.6,1116,29,4.9,Bicycle,2,50,55,1,
+FD-0000038,2026-04-12,22,Sunday,1,0,Ahmedabad,Tier 1,Central,Sunny,Medium,2326,North Indian,3.8,3,559,0,UPI,24,4.5,14220,28,4.6,Electric scooter,0,48,40,0,
+FD-0000039,2025-02-09,20,Sunday,1,0,Mumbai,Metro,Central,Sunny,High,3015,South Indian,4.3,6,633,0,Card,14,3.8,16688,28,4.4,Electric scooter,0,40,42,1,
+FD-0000040,2025-07-30,13,Wednesday,0,0,Ahmedabad,Tier 1,Outskirts,Rainy,High,5605,Pizza,4.2,2,713,0,Cash on delivery,21,3.9,266,26,5,Bicycle,1,47,66,1,
+FD-0000041,2026-07-24,16,Friday,0,0,Ahmedabad,Tier 1,Central,Rainy,Medium,3208,South Indian,4.5,4,495,27,Cash on delivery,17,3,19638,24,4.8,Electric scooter,0,38,32,0,5
+FD-0000042,2025-11-13,22,Thursday,0,0,Mumbai,Metro,Central,Sunny,Medium,4330,North Indian,4,5,1534,0,Card,19,3.4,6352,34,4.7,Electric scooter,2,47,46,0,5
+FD-0000043,2026-03-18,13,Wednesday,0,0,Kolkata,Metro,Suburban,Sunny,High,1016,North Indian,3.8,2,337,33,UPI,13,4.4,14552,18,4.4,Motorbike,0,42,33,0,
+FD-0000044,2026-02-02,22,Monday,0,0,Delhi,Metro,Central,Rainy,High,4310,Desserts,3.7,2,223,45,UPI,7,7.5,1883,34,5,Motorbike,0,52,49,0,
+FD-0000045,2026-08-06,17,Thursday,0,0,Bengaluru,Metro,Outskirts,Stormy,Medium,4348,Biryani,3.6,2,542,0,UPI,28,5.1,9153,34,4.3,Scooter,0,52,67,1,3
+FD-0000046,2025-10-27,13,Monday,0,0,Bengaluru,Metro,Suburban,Sunny,Low,457,South Indian,3.4,2,267,33,Wallet,22,4.4,16916,25,4.5,Scooter,1,50,48,0,
+FD-0000047,2026-05-12,11,Tuesday,0,0,Chennai,Metro,Outskirts,Sunny,Jam,181,North Indian,4,2,388,49,UPI,22,8.4,15754,30,4.2,Scooter,0,63,80,1,1
+FD-0000048,2026-07-25,22,Saturday,1,0,Hyderabad,Metro,Suburban,Sunny,Medium,3624,North Indian,4.6,2,570,0,UPI,18,1.8,290,28,4.4,Scooter,1,37,39,1,4
+FD-0000049,2025-12-21,20,Sunday,1,0,Hyderabad,Metro,Suburban,Sunny,Low,1152,North Indian,4.2,1,194,32,UPI,22,4.2,17151,28,4.8,Scooter,0,46,38,0,5
+FD-0000050,2026-01-28,13,Wednesday,0,0,Delhi,Metro,Central,Foggy,Medium,2539,Healthy,4.7,4,855,0,UPI,16,5.3,12824,25,3.7,Motorbike,0,47,47,0,5
+FD-0000051,2025-09-10,18,Wednesday,0,0,Pune,Tier 1,Central,Cloudy,Medium,1321,Pizza,3.5,1,223,25,UPI,12,2.6,12282,32,4.6,Scooter,0,34,28,0,
+FD-0000052,2026-06-16,11,Tuesday,0,0,Lucknow,Tier 2,Central,Rainy,Low,5362,South Indian,4.5,2,267,43,UPI,10,7.1,48,25,3.8,Scooter,2,57,48,0,5
+FD-0000053,2025-02-26,18,Wednesday,0,0,Jaipur,Tier 2,Suburban,Cloudy,Medium,1158,Chinese,3.8,1,219,43,UPI,16,6.9,9342,26,4.8,Motorbike,1,57,38,0,4
+FD-0000054,2025-08-09,11,Saturday,1,0,Delhi,Metro,Suburban,Rainy,Medium,2100,Burgers,4,5,919,0,Wallet,16,6,16957,34,3.9,Electric scooter,0,50,42,0,4
+FD-0000055,2025-10-14,12,Tuesday,0,0,Mumbai,Metro,Suburban,Cloudy,Low,4715,Continental,3.8,1,291,31,UPI,16,3.9,9634,22,4.1,Bicycle,0,42,34,0,4
+FD-0000056,2026-08-28,20,Friday,0,0,Delhi,Metro,Central,Stormy,Jam,4652,Burgers,4.2,2,357,36,UPI,15,5.3,5689,23,4.8,Scooter,0,47,67,1,1
+FD-0000057,2025-03-21,13,Friday,0,0,Mumbai,Metro,Suburban,Rainy,Medium,4207,Desserts,4.2,1,187,38,UPI,4,5.8,11911,29,4.7,Electric scooter,1,46,39,0,
+FD-0000058,2026-08-12,21,Wednesday,0,0,Mumbai,Metro,Central,Cloudy,Medium,3585,North Indian,4.2,2,533,0,Cash on delivery,23,5.6,2637,26,4.3,Electric scooter,1,55,52,0,
+FD-0000059,2026-08-15,13,Saturday,1,1,Ahmedabad,Tier 1,Central,Rainy,Medium,2696,Pizza,3.9,1,323,37,UPI,32,5.5,1905,31,4.3,Motorbike,0,56,66,1,
+FD-0000060,2025-09-25,22,Thursday,0,0,Delhi,Metro,Suburban,Rainy,Medium,2383,North Indian,4.9,1,288,30,Card,18,3.7,16298,18,4.5,Motorbike,0,42,44,1,2
+FD-0000061,2026-09-22,18,Tuesday,0,0,Delhi,Metro,Central,Rainy,High,2624,Burgers,3.9,4,977,0,Cash on delivery,14,2.9,6196,30,4.5,Bicycle,0,37,43,1,2
+FD-0000062,2025-02-14,22,Friday,0,0,Mumbai,Metro,Central,Sunny,Low,3091,Biryani,4.3,2,732,0,UPI,28,5.2,10949,25,4.5,Scooter,0,53,38,0,
+FD-0000063,2025-02-24,11,Monday,0,0,Mumbai,Metro,Central,Sunny,Medium,739,Continental,4.2,3,869,0,UPI,17,2.7,10404,23,4.7,Motorbike,0,37,31,0,5
+FD-0000064,2026-06-30,12,Tuesday,0,0,Mumbai,Metro,Outskirts,Cloudy,Medium,4476,North Indian,4.3,6,1930,0,UPI,26,4.7,12960,29,4.6,Motorbike,2,56,55,0,
+FD-0000065,2025-01-28,16,Tuesday,0,0,Pune,Tier 1,Suburban,Cloudy,Low,4850,Pizza,4.2,4,1786,0,Wallet,18,1.3,19723,37,4.2,Electric scooter,0,32,38,1,3
+FD-0000066,2026-07-01,17,Wednesday,0,0,Delhi,Metro,Suburban,Cloudy,Medium,3807,Continental,4.1,2,532,0,UPI,15,3,5903,34,4.4,Scooter,0,38,24,0,
+FD-0000067,2025-07-31,13,Thursday,0,0,Delhi,Metro,Suburban,Sunny,High,5301,Chinese,4.7,4,1043,0,Card,21,2.6,17102,19,4.7,Motorbike,0,39,28,0,
+FD-0000068,2026-03-22,7,Sunday,1,0,Bengaluru,Metro,Central,Windy,High,4430,Pizza,3.3,1,325,18,Card,12,0.7,18829,23,4.3,Motorbike,0,27,19,0,5
+FD-0000069,2026-02-24,22,Tuesday,0,0,Chennai,Metro,Central,Sunny,Medium,2003,Pizza,4.6,3,1177,0,Card,20,1.9,17862,26,4.3,Motorbike,0,36,38,1,1
+FD-0000070,2025-07-04,21,Friday,0,0,Pune,Tier 1,Suburban,Cloudy,Jam,2862,Continental,4.3,3,1199,0,UPI,27,3.5,1850,37,4.5,Motorbike,0,46,60,1,
+FD-0000071,2025-12-13,9,Saturday,1,0,Bengaluru,Metro,Central,Sunny,Low,3620,Street Food,4.1,1,66,25,UPI,12,2.6,11556,23,4.7,Motorbike,0,34,21,0,
+FD-0000072,2026-09-20,21,Sunday,1,0,Kolkata,Metro,Suburban,Sunny,High,858,Pizza,4.3,2,871,0,UPI,20,5.1,7371,27,4,Electric scooter,0,48,41,0,
+FD-0000073,2026-03-24,22,Tuesday,0,0,Delhi,Metro,Central,Sunny,High,3707,Chinese,3.9,2,298,27,UPI,16,3,13880,30,4.3,Bicycle,2,44,51,1,2
+FD-0000074,2025-09-20,14,Saturday,1,0,Mumbai,Metro,Outskirts,Cloudy,High,5896,North Indian,4.6,1,283,52,UPI,12,9.2,19200,26,4.2,Electric scooter,0,61,63,1,4
+FD-0000075,2026-09-22,11,Tuesday,0,0,Chennai,Metro,Central,Sunny,Medium,693,Chinese,3.8,1,240,30,UPI,16,3.7,16694,30,4,Bicycle,0,41,47,1,1
+FD-0000076,2025-07-05,22,Saturday,1,0,Ahmedabad,Tier 1,Outskirts,Cloudy,Medium,2667,Chinese,4,1,244,35,UPI,17,4.9,11233,26,4.9,Motorbike,1,49,49,0,4
+FD-0000077,2026-04-12,13,Sunday,1,0,Delhi,Metro,Central,Sunny,Medium,2689,Biryani,4.2,2,515,0,Wallet,36,4.6,1068,30,4.8,Scooter,2,60,73,1,1
+FD-0000078,2025-02-27,22,Thursday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,4789,North Indian,4.2,2,583,0,UPI,13,2.8,10082,30,4.6,Bicycle,0,36,27,0,5
+FD-0000079,2026-06-02,12,Tuesday,0,0,Hyderabad,Metro,Central,Rainy,Medium,5287,Burgers,4.4,3,405,29,UPI,14,3.4,5258,29,4.4,Motorbike,2,45,35,0,
+FD-0000080,2026-03-29,14,Sunday,1,0,Chennai,Metro,Central,Sunny,Medium,3866,Desserts,4.4,2,202,30,UPI,5,3.8,14520,30,3.8,Motorbike,0,36,20,0,5
+FD-0000081,2026-09-17,12,Thursday,0,0,Bengaluru,Metro,Central,Cloudy,High,2462,Biryani,4.3,1,291,28,UPI,29,3.3,11339,24,4.5,Scooter,1,49,48,0,4
+FD-0000082,2026-02-25,12,Wednesday,0,0,Bengaluru,Metro,Outskirts,Cloudy,Low,4417,Chinese,4.4,4,934,0,UPI,18,2.4,8523,30,4.7,Electric scooter,1,40,43,1,
+FD-0000083,2026-01-12,18,Monday,0,0,Chennai,Metro,Suburban,Sunny,High,1555,Biryani,4.5,1,303,30,UPI,24,3.8,8327,28,4.7,Motorbike,0,45,44,0,4
+FD-0000084,2026-08-27,11,Thursday,0,0,Delhi,Metro,Outskirts,Sunny,High,2429,Pizza,4.4,2,861,0,UPI,19,7,10820,28,5,Motorbike,0,56,45,0,4
+FD-0000085,2026-09-28,12,Monday,0,0,Delhi,Metro,Outskirts,Rainy,Medium,5569,South Indian,4.2,1,176,31,Wallet,16,4.1,12350,18,5,Electric scooter,0,42,33,0,5
+FD-0000086,2025-12-16,7,Tuesday,0,0,Mumbai,Metro,Outskirts,Sunny,Medium,1351,South Indian,3.9,3,299,37,UPI,17,5.4,3034,27,4.3,Scooter,1,51,53,1,4
+FD-0000087,2026-08-16,20,Sunday,1,0,Bengaluru,Metro,Outskirts,Sunny,High,3103,South Indian,4.3,4,375,37,UPI,14,5.4,19626,29,4.4,Motorbike,0,47,44,0,
+FD-0000088,2025-09-01,8,Monday,0,0,Chennai,Metro,Suburban,Cloudy,Jam,3865,Continental,4,1,271,27,Cash on delivery,16,3,858,25,4.8,Bicycle,0,38,39,1,3
+FD-0000089,2026-08-31,22,Monday,0,0,Bengaluru,Metro,Outskirts,Rainy,Medium,3633,North Indian,3.8,1,206,56,UPI,12,10.3,19306,28,4.2,Electric scooter,0,65,58,0,
+FD-0000090,2025-12-20,10,Saturday,1,0,Bengaluru,Metro,Outskirts,Sunny,Jam,4407,Chinese,4,2,452,55,Cash on delivery,19,10,7604,24,4.3,Motorbike,0,68,87,1,1
+FD-0000091,2026-09-03,9,Thursday,0,0,Hyderabad,Metro,Suburban,Cloudy,Jam,3588,Biryani,3.9,1,293,17,Wallet,18,0.5,19202,27,4.7,Motorbike,1,32,32,0,5
+FD-0000092,2026-06-18,14,Thursday,0,0,Mumbai,Metro,Suburban,Rainy,Low,121,Desserts,4.2,2,317,17,UPI,11,0.6,1686,28,4.3,Scooter,0,26,29,1,
+FD-0000093,2026-02-10,14,Tuesday,0,0,Hyderabad,Metro,Suburban,Cloudy,Medium,2412,Continental,4.2,6,1875,0,UPI,23,2.7,6481,27,4.6,Motorbike,0,40,29,0,5
+FD-0000094,2025-07-18,10,Friday,0,0,Ahmedabad,Tier 1,Suburban,Rainy,High,5732,Street Food,3.7,1,86,37,Cash on delivery,10,5.5,9992,28,4.8,Motorbike,0,45,50,1,3
+FD-0000095,2026-03-28,20,Saturday,1,0,Delhi,Metro,Outskirts,Sunny,Medium,2243,Chinese,4,3,509,0,UPI,15,3.7,535,29,3.9,Bicycle,1,43,50,1,2
+FD-0000096,2026-09-18,17,Friday,0,0,Bengaluru,Metro,Central,Cloudy,Low,4581,South Indian,3.9,1,208,32,Wallet,10,4.2,3665,23,4.4,Motorbike,1,43,40,0,3
+FD-0000097,2026-07-14,13,Tuesday,0,0,Hyderabad,Metro,Suburban,Sunny,High,1856,Chinese,3.1,1,243,30,UPI,17,3.7,18803,23,4.8,Motorbike,0,41,30,0,5
+FD-0000098,2025-02-12,22,Wednesday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,5734,South Indian,4.5,2,239,33,UPI,14,4.5,7877,23,4.8,Motorbike,0,43,23,0,5
+FD-0000099,2026-05-11,15,Monday,0,0,Hyderabad,Metro,Suburban,Rainy,Low,5073,North Indian,3.8,3,519,0,UPI,19,1.4,4854,21,4.9,Motorbike,0,33,22,0,
+FD-0000100,2025-04-29,1,Tuesday,0,0,Mumbai,Metro,Central,Windy,Low,5260,South Indian,4,1,84,22,Card,9,1.8,11433,18,4.5,Electric scooter,1,33,25,0,
+FD-0000101,2025-11-12,12,Wednesday,0,0,Bengaluru,Metro,Central,Sunny,Medium,4726,Continental,4.2,4,1620,0,Card,24,2,6624,33,4.3,Electric scooter,0,38,43,1,
+FD-0000102,2026-06-05,14,Friday,0,0,Chennai,Metro,Suburban,Cloudy,Low,1587,South Indian,4.3,1,145,23,Card,16,1.9,10197,26,4.3,Electric scooter,1,37,42,1,4
+FD-0000103,2026-02-18,20,Wednesday,0,0,Delhi,Metro,Suburban,Sunny,Medium,267,South Indian,4,1,111,32,Card,13,4.3,921,33,4.2,Motorbike,0,42,21,0,5
+FD-0000104,2026-04-03,18,Friday,0,0,Hyderabad,Metro,Central,Rainy,High,5908,Chinese,3.5,1,285,24,Wallet,13,2.2,7307,26,4.9,Motorbike,0,33,31,0,4
+FD-0000105,2026-01-10,13,Saturday,1,0,Jaipur,Tier 2,Suburban,Sunny,High,4228,Chinese,4.2,4,698,0,UPI,13,2.2,7648,28,4.1,Motorbike,1,36,38,1,
+FD-0000106,2026-03-04,22,Wednesday,0,1,Lucknow,Tier 2,Suburban,Sunny,Medium,4666,Chinese,4.1,1,199,27,Cash on delivery,17,2.9,17846,28,4.8,Motorbike,0,38,41,1,3
+FD-0000107,2026-04-02,18,Thursday,0,0,Ahmedabad,Tier 1,Outskirts,Cloudy,Jam,3126,Street Food,4.5,3,286,36,UPI,12,5.2,2565,20,4.5,Scooter,2,51,54,1,2
+FD-0000108,2026-03-25,10,Wednesday,0,0,Delhi,Metro,Outskirts,Sunny,Low,3786,North Indian,4.7,1,278,42,Cash on delivery,23,6.7,8346,26,4.4,Motorbike,0,56,49,0,5
+FD-0000109,2026-05-10,11,Sunday,1,0,Pune,Tier 1,Suburban,Sunny,Medium,2542,Street Food,3.9,1,139,25,Wallet,12,2.6,17101,25,4.6,Motorbike,0,34,26,0,4
+FD-0000110,2025-10-21,10,Tuesday,0,1,Chennai,Metro,Central,Cloudy,Jam,229,Burgers,4,3,461,22,UPI,23,1.8,4930,32,4.3,Motorbike,1,40,54,1,2
+FD-0000111,2026-04-10,8,Friday,0,0,Mumbai,Metro,Central,Sunny,High,275,Chinese,4.5,5,1203,0,Cash on delivery,17,6,17228,26,4.1,Motorbike,0,50,55,1,
+FD-0000112,2026-02-10,9,Tuesday,0,0,Chennai,Metro,Suburban,Sunny,High,5269,South Indian,3.5,1,86,27,Wallet,15,2.9,3285,23,4.5,Electric scooter,0,37,33,0,5
+FD-0000113,2026-05-20,18,Wednesday,0,0,Chennai,Metro,Outskirts,Sunny,Low,2114,Street Food,4.3,2,212,45,Cash on delivery,13,7.4,2569,30,4.4,Scooter,0,54,39,0,4
+FD-0000114,2025-04-21,14,Monday,0,0,Lucknow,Tier 2,Central,Sunny,Low,859,South Indian,4,2,199,17,Wallet,18,0.5,5102,31,4.3,Motorbike,0,29,26,0,
+FD-0000115,2026-07-31,18,Friday,0,0,Hyderabad,Metro,Central,Rainy,High,6,South Indian,4,4,782,0,Wallet,10,1.4,1176,28,4.5,Scooter,1,32,35,1,1
+FD-0000116,2026-05-22,20,Friday,0,0,Delhi,Metro,Suburban,Sunny,High,5699,Chinese,4.3,2,519,0,Card,18,1.3,12018,36,4.4,Motorbike,1,35,37,1,
+FD-0000117,2025-02-03,8,Monday,0,0,Delhi,Metro,Central,Sunny,High,1376,Pizza,4.1,4,966,0,Wallet,22,4,4193,28,4.3,Motorbike,1,48,49,1,1
+FD-0000118,2025-10-20,21,Monday,0,1,Hyderabad,Metro,Suburban,Sunny,Medium,4186,Biryani,4.5,3,775,0,UPI,30,6.3,8600,28,3.8,Motorbike,0,58,65,1,1
+FD-0000119,2026-08-31,18,Monday,0,0,Pune,Tier 1,Central,Rainy,High,1427,North Indian,4.2,1,258,36,UPI,17,5.3,11130,23,4.8,Motorbike,0,48,54,1,
+FD-0000120,2025-05-03,22,Saturday,1,0,Mumbai,Metro,Central,Sunny,Low,3518,Chinese,4.3,1,297,40,UPI,17,6.3,14270,28,4.3,Scooter,0,52,34,0,5
+FD-0000121,2026-09-18,13,Friday,0,0,Pune,Tier 1,Suburban,Rainy,Medium,1110,Street Food,3.7,2,115,33,UPI,8,4.5,11339,23,4.5,Scooter,0,40,37,0,
+FD-0000122,2025-05-12,20,Monday,0,0,Delhi,Metro,Outskirts,Sunny,Low,1294,South Indian,3.7,5,946,0,UPI,16,1.8,8608,26,4.2,Motorbike,0,33,19,0,
+FD-0000123,2026-08-10,18,Monday,0,0,Mumbai,Metro,Suburban,Rainy,Jam,3263,North Indian,3.9,3,829,0,UPI,23,4.9,9150,36,4.8,Scooter,2,55,76,1,2
+FD-0000124,2026-03-25,13,Wednesday,0,0,Chennai,Metro,Suburban,Sunny,High,4177,Chinese,3.9,2,480,17,Card,15,0.6,17163,31,4.6,Motorbike,0,28,18,0,4
+FD-0000125,2025-09-30,15,Tuesday,0,0,Hyderabad,Metro,Central,Rainy,Medium,5197,South Indian,4.1,3,378,33,Card,18,4.4,4330,20,5,Motorbike,0,45,49,1,
+FD-0000126,2026-07-18,14,Saturday,1,0,Kolkata,Metro,Suburban,Rainy,Medium,5282,South Indian,4.3,2,408,46,Card,15,7.7,11784,28,3.9,Motorbike,1,59,56,0,5
+FD-0000127,2025-06-23,22,Monday,0,0,Bengaluru,Metro,Central,Rainy,Medium,692,South Indian,4.5,1,185,35,UPI,13,4.9,1886,30,4.4,Scooter,0,44,32,0,
+FD-0000128,2025-12-01,10,Monday,0,0,Bengaluru,Metro,Outskirts,Cloudy,High,4726,Desserts,4.4,1,112,43,UPI,5,7.1,11688,18,4.3,Scooter,2,55,64,1,1
+FD-0000129,2026-08-05,20,Wednesday,0,0,Delhi,Metro,Suburban,Rainy,High,1676,Street Food,4,1,134,37,UPI,6,5.6,18636,33,4.5,Scooter,1,46,37,0,
+FD-0000130,2026-03-03,18,Tuesday,0,0,Bengaluru,Metro,Outskirts,Sunny,High,3845,North Indian,4.2,2,672,0,UPI,22,4.9,18363,18,4.6,Motorbike,0,49,49,0,4
+FD-0000131,2026-08-09,20,Sunday,1,0,Chennai,Metro,Outskirts,Cloudy,High,5399,Biryani,4.6,4,1189,0,UPI,31,9.9,447,25,5,Motorbike,1,76,76,0,
+FD-0000132,2026-02-18,19,Wednesday,0,0,Lucknow,Tier 2,Suburban,Windy,Medium,2194,Biryani,3.9,4,1159,0,Card,29,3.1,10437,28,4.5,Motorbike,0,45,34,0,4
+FD-0000133,2026-02-22,21,Sunday,1,0,Delhi,Metro,Suburban,Windy,High,308,Burgers,4,3,566,0,Cash on delivery,11,5.3,5333,29,4.8,Motorbike,0,45,30,0,5
+FD-0000134,2025-08-15,19,Friday,0,1,Hyderabad,Metro,Suburban,Rainy,High,5509,South Indian,3.7,5,692,0,UPI,23,6.9,6642,29,4,Scooter,0,57,70,1,1
+FD-0000135,2026-09-02,20,Wednesday,0,0,Bengaluru,Metro,Central,Stormy,Medium,1439,Chinese,4.3,5,1440,0,UPI,25,0.5,2733,20,4.3,Motorbike,0,32,41,1,
+FD-0000136,2025-04-07,21,Monday,0,0,Bengaluru,Metro,Central,Sunny,High,1090,South Indian,4.1,1,101,34,Card,14,4.8,7156,35,4.7,Motorbike,0,44,39,0,
+FD-0000137,2026-05-22,19,Friday,0,0,Bengaluru,Metro,Suburban,Sunny,Medium,3179,Street Food,4,2,145,19,Wallet,6,1,4902,44,4.3,Scooter,0,25,9,0,
+FD-0000138,2025-04-30,17,Wednesday,0,0,Mumbai,Metro,Central,Cloudy,Medium,5641,Desserts,4.3,2,490,43,UPI,12,6.9,5113,26,5,Electric scooter,0,52,35,0,
+FD-0000139,2025-04-30,19,Wednesday,0,0,Delhi,Metro,Suburban,Sunny,Medium,3587,Biryani,3.7,1,379,22,UPI,25,1.7,19988,29,4.3,Motorbike,1,40,54,1,
+FD-0000140,2025-11-05,14,Wednesday,0,0,Ahmedabad,Tier 1,Central,Sunny,High,4098,Burgers,4.3,4,837,0,Card,12,2.1,4130,19,4.7,Motorbike,2,38,42,1,
+FD-0000141,2025-08-14,19,Thursday,0,0,Lucknow,Tier 2,Outskirts,Rainy,High,2091,North Indian,3.6,2,526,0,Cash on delivery,13,2,10446,26,4.2,Scooter,0,32,41,1,
+FD-0000142,2025-08-05,17,Tuesday,0,0,Mumbai,Metro,Suburban,Rainy,Medium,4396,South Indian,3.9,4,793,0,Card,18,5,15117,25,4,Motorbike,0,47,51,1,3
+FD-0000143,2025-09-08,14,Monday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,511,South Indian,3.8,2,418,37,UPI,16,5.5,16619,18,4.8,Scooter,0,48,46,0,
+FD-0000144,2026-01-23,12,Friday,0,0,Hyderabad,Metro,Outskirts,Sunny,High,491,Biryani,3.8,2,824,0,UPI,32,6.2,16212,28,3.8,Electric scooter,0,59,66,1,3
+FD-0000145,2026-06-16,18,Tuesday,0,0,Chennai,Metro,Suburban,Cloudy,High,2189,North Indian,4.3,3,706,0,UPI,15,4.1,5532,20,4.7,Motorbike,0,42,45,1,5
+FD-0000146,2025-01-13,16,Monday,0,0,Bengaluru,Metro,Suburban,Windy,Low,3425,Pizza,3.8,1,262,20,Wallet,18,1.2,17694,25,4.6,Motorbike,0,32,31,0,
+FD-0000147,2025-07-05,8,Saturday,1,0,Bengaluru,Metro,Suburban,Stormy,High,5313,Continental,3.9,1,385,27,UPI,22,2.9,14115,21,4,Motorbike,0,41,52,1,5
+FD-0000148,2025-01-25,7,Saturday,1,0,Bengaluru,Metro,Central,Cloudy,High,3452,Pizza,3.7,3,1079,0,UPI,16,2.2,11144,25,4.6,Scooter,0,35,22,0,
+FD-0000149,2026-01-26,15,Monday,0,0,Bengaluru,Metro,Outskirts,Sunny,High,1634,Healthy,4.2,2,612,0,UPI,10,10.9,16875,20,4.5,Motorbike,0,67,68,1,4
+FD-0000150,2025-09-23,20,Tuesday,0,0,Hyderabad,Metro,Central,Rainy,High,3124,Chinese,3.9,1,245,29,UPI,13,3.5,13341,31,5,Motorbike,0,38,36,0,
+FD-0000151,2025-08-02,10,Saturday,1,0,Mumbai,Metro,Central,Rainy,High,1973,Biryani,4,5,1696,0,UPI,24,5,12680,33,4.8,Electric scooter,0,50,60,1,3
+FD-0000152,2025-05-17,11,Saturday,1,0,Bengaluru,Metro,Suburban,Sunny,Medium,1817,Chinese,4.1,3,576,0,UPI,15,5.7,9662,26,4.7,Motorbike,0,48,45,0,4
+FD-0000153,2025-11-10,16,Monday,0,0,Chennai,Metro,Suburban,Rainy,Low,3364,Chinese,3.6,4,1090,0,UPI,18,4,2470,29,4.2,Motorbike,2,49,53,1,3
+FD-0000154,2025-07-13,15,Sunday,1,0,Delhi,Metro,Outskirts,Rainy,Medium,4930,North Indian,3.8,3,660,0,UPI,17,6.3,5079,27,4.7,Electric scooter,1,55,64,1,
+FD-0000155,2025-08-12,16,Tuesday,0,0,Kolkata,Metro,Central,Rainy,Low,3184,Healthy,4.2,2,584,0,UPI,13,4.3,4206,26,4.5,Motorbike,0,42,26,0,3
+FD-0000156,2026-03-23,15,Monday,0,0,Delhi,Metro,Central,Sunny,Medium,1646,Street Food,4.4,2,281,29,Cash on delivery,12,3.4,12305,36,4.5,Motorbike,1,41,36,0,
+FD-0000157,2026-09-05,14,Saturday,1,0,Hyderabad,Metro,Suburban,Sunny,Low,4901,North Indian,3.6,1,178,35,Wallet,23,5.1,2098,29,4.7,Motorbike,0,50,40,0,5
+FD-0000158,2026-04-25,21,Saturday,1,0,Delhi,Metro,Suburban,Sunny,Jam,4618,Chinese,3.7,4,1011,0,UPI,16,2.7,5493,32,4.2,Scooter,1,40,37,0,
+FD-0000159,2026-08-26,14,Wednesday,0,0,Mumbai,Metro,Suburban,Sunny,Low,1284,North Indian,4,4,1065,0,Card,16,4.5,11244,18,4.3,Electric scooter,0,44,27,0,
+FD-0000160,2025-08-21,13,Thursday,0,0,Pune,Tier 1,Central,Rainy,Low,4263,Pizza,3.6,3,1052,0,UPI,21,5.1,19080,28,4.3,Motorbike,1,52,51,0,
+FD-0000161,2026-08-24,11,Monday,0,0,Delhi,Metro,Central,Rainy,Medium,1278,South Indian,4.2,1,189,19,Wallet,15,1.1,5318,24,4.3,Motorbike,0,30,20,0,5
+FD-0000162,2025-03-18,19,Tuesday,0,0,Chennai,Metro,Suburban,Sunny,High,4040,North Indian,4,1,330,27,Wallet,17,3,920,26,4.5,Scooter,1,42,46,1,3
+FD-0000163,2025-12-03,8,Wednesday,0,0,Hyderabad,Metro,Suburban,Sunny,High,4123,North Indian,3.9,4,1168,0,UPI,18,2.9,17757,22,4.7,Scooter,0,39,32,0,4
+FD-0000164,2025-10-15,21,Wednesday,0,0,Hyderabad,Metro,Central,Cloudy,Jam,5741,Biryani,4.2,3,1102,0,Wallet,37,3.6,11795,26,4.7,Motorbike,0,51,68,1,
+FD-0000165,2025-05-01,18,Thursday,0,0,Delhi,Metro,Central,Cloudy,Jam,1625,North Indian,3.9,2,564,0,UPI,16,4.3,4475,25,4.5,Motorbike,1,46,51,1,1
+FD-0000166,2025-05-18,18,Sunday,1,0,Pune,Tier 1,Central,Sunny,High,1722,North Indian,4,3,790,0,UPI,17,3.4,12688,31,4.4,Scooter,0,40,29,0,
+FD-0000167,2026-06-06,6,Saturday,1,0,Chennai,Metro,Suburban,Cloudy,Low,1669,South Indian,3.8,2,169,32,Card,13,4.2,2449,18,4.2,Electric scooter,0,41,37,0,4
+FD-0000168,2026-03-04,15,Wednesday,0,1,Bengaluru,Metro,Suburban,Windy,Low,2962,Pizza,4.2,2,483,29,UPI,25,3.5,19049,32,4.8,Motorbike,0,44,40,0,
+FD-0000169,2026-01-02,18,Friday,0,0,Delhi,Metro,Central,Cloudy,Medium,718,Healthy,4.3,5,1914,0,Card,13,3.1,8582,35,4.2,Motorbike,2,43,41,0,3
+FD-0000170,2026-05-09,11,Saturday,1,0,Bengaluru,Metro,Outskirts,Sunny,Low,43,Street Food,3.8,3,415,60,Wallet,14,11.3,8455,31,4.8,Motorbike,1,73,53,0,5
+FD-0000171,2025-04-21,14,Monday,0,0,Mumbai,Metro,Suburban,Sunny,High,4649,North Indian,4.7,3,638,0,UPI,14,8.4,5515,24,4.9,Scooter,0,59,52,0,
+FD-0000172,2025-12-18,20,Thursday,0,0,Hyderabad,Metro,Outskirts,Sunny,High,1298,North Indian,4,1,204,33,Card,22,4.4,9354,28,4.9,Motorbike,1,50,49,0,4
+FD-0000173,2026-08-12,9,Wednesday,0,0,Lucknow,Tier 2,Central,Rainy,Medium,2065,South Indian,4.2,4,367,25,Wallet,10,2.4,16426,23,4.8,Motorbike,0,33,25,0,
+FD-0000174,2025-07-23,15,Wednesday,0,0,Bengaluru,Metro,Suburban,Rainy,Medium,3428,Street Food,4,4,550,0,Cash on delivery,7,2,1369,41,4.8,Scooter,0,30,18,0,
+FD-0000175,2026-05-08,14,Friday,0,0,Chennai,Metro,Central,Sunny,Medium,4805,Burgers,4.9,4,709,0,Wallet,14,5.5,10707,28,4.4,Motorbike,0,47,29,0,
+FD-0000176,2026-02-09,19,Monday,0,0,Mumbai,Metro,Central,Sunny,High,1659,South Indian,4.7,2,224,30,UPI,16,3.7,15804,21,4.7,Motorbike,0,41,31,0,5
+FD-0000177,2025-02-24,15,Monday,0,0,Pune,Tier 1,Outskirts,Sunny,Low,113,Chinese,3.6,1,280,54,UPI,18,9.7,17439,24,4.2,Scooter,1,69,59,0,5
+FD-0000178,2026-05-17,13,Sunday,1,0,Mumbai,Metro,Suburban,Windy,High,5109,Street Food,4.1,1,59,34,UPI,13,4.8,16059,19,4.6,Scooter,0,44,33,0,
+FD-0000179,2026-03-06,20,Friday,0,0,Lucknow,Tier 2,Central,Sunny,High,4826,South Indian,3.6,3,356,55,Cash on delivery,23,10,16183,35,4.5,Electric scooter,0,70,80,1,1
+FD-0000180,2025-01-24,8,Friday,0,0,Bengaluru,Metro,Central,Sunny,Medium,4667,North Indian,4.2,5,1235,0,UPI,24,2.1,9565,25,4.9,Motorbike,0,38,36,0,4
+FD-0000181,2025-04-23,18,Wednesday,0,0,Pune,Tier 1,Suburban,Sunny,High,3076,Biryani,3.6,4,1293,0,UPI,21,0.5,15213,32,4.2,Motorbike,0,30,24,0,5
+FD-0000182,2025-07-22,20,Tuesday,0,0,Chennai,Metro,Outskirts,Rainy,Jam,2871,North Indian,4.6,2,412,35,UPI,28,4.9,16252,21,4.8,Scooter,0,52,69,1,5
+FD-0000183,2026-07-23,22,Thursday,0,0,Mumbai,Metro,Suburban,Cloudy,Low,1759,North Indian,4,2,507,0,UPI,15,0.6,11734,21,4.8,Motorbike,2,34,36,1,1
+FD-0000184,2026-01-16,0,Friday,0,0,Ahmedabad,Tier 1,Central,Sunny,Medium,2229,North Indian,4,3,832,0,UPI,22,3.9,12601,22,4.7,Scooter,0,45,39,0,
+FD-0000185,2025-04-01,16,Tuesday,0,0,Delhi,Metro,Outskirts,Rainy,Medium,2197,North Indian,4.1,1,212,34,UPI,17,4.8,7696,29,4.3,Motorbike,0,46,50,1,1
+FD-0000186,2026-02-20,22,Friday,0,0,Hyderabad,Metro,Suburban,Sunny,Medium,858,Pizza,3.9,5,2137,0,Card,23,3.8,14609,32,4.7,Bicycle,0,45,59,1,
+FD-0000187,2026-01-13,16,Tuesday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,3429,South Indian,4.1,3,315,31,UPI,13,4.1,13247,24,4.6,Motorbike,0,41,39,0,4
+FD-0000188,2025-08-08,11,Friday,0,0,Bengaluru,Metro,Suburban,Rainy,Low,3158,North Indian,4.3,1,208,42,UPI,14,6.7,8934,24,4.4,Electric scooter,1,55,52,0,
+FD-0000189,2026-02-07,20,Saturday,1,0,Ahmedabad,Tier 1,Central,Sunny,Jam,2414,South Indian,3.5,2,194,31,Wallet,9,4,7385,25,4.3,Motorbike,0,38,38,0,3
+FD-0000190,2026-09-05,13,Saturday,1,0,Chennai,Metro,Suburban,Rainy,Medium,5158,Chinese,3.9,2,576,0,UPI,18,7,13757,28,3.9,Electric scooter,0,55,46,0,
+FD-0000191,2026-01-30,10,Friday,0,0,Mumbai,Metro,Suburban,Sunny,Low,1467,Biryani,3.9,2,801,0,Card,27,1.6,14396,27,4.3,Scooter,0,38,42,1,
+FD-0000192,2026-09-25,21,Friday,0,0,Hyderabad,Metro,Central,Rainy,Low,3908,Continental,3.9,1,463,20,UPI,21,1.2,7936,25,4.5,Motorbike,0,33,24,0,
+FD-0000193,2025-10-24,20,Friday,0,0,Delhi,Metro,Suburban,Sunny,High,3021,Street Food,3.9,6,725,0,Wallet,13,6,3871,25,4.4,Scooter,1,52,47,0,5
+FD-0000194,2026-09-15,13,Tuesday,0,0,Delhi,Metro,Suburban,Sunny,Medium,1146,Burgers,4.5,5,717,0,Card,20,3.9,17791,29,4.7,Scooter,0,44,35,0,
+FD-0000195,2025-06-12,13,Thursday,0,0,Chennai,Metro,Central,Sunny,Medium,676,Pizza,4.8,3,1056,0,Card,16,4.3,18486,23,4.1,Motorbike,0,43,42,0,5
+FD-0000196,2025-02-20,10,Thursday,0,0,Bengaluru,Metro,Outskirts,Windy,High,4785,Biryani,3.5,3,1156,0,UPI,24,4.1,8049,31,4.8,Scooter,0,46,49,1,5
+FD-0000197,2026-07-19,16,Sunday,1,0,Mumbai,Metro,Central,Cloudy,Medium,958,Street Food,4.4,1,109,29,UPI,11,3.6,4231,29,4.7,Bicycle,1,41,50,1,1
+FD-0000198,2026-09-14,15,Monday,0,1,Kolkata,Metro,Suburban,Sunny,Medium,2893,Desserts,3.7,4,547,0,UPI,14,5.4,8748,32,4.6,Motorbike,0,47,39,0,
+FD-0000199,2025-06-01,21,Sunday,1,0,Delhi,Metro,Central,Sunny,High,4012,North Indian,3.9,1,272,38,Cash on delivery,21,5.8,3515,29,4.6,Motorbike,2,58,73,1,2
+FD-0000200,2025-09-02,23,Tuesday,0,0,Pune,Tier 1,Central,Rainy,Medium,5276,North Indian,4.1,1,304,31,Cash on delivery,19,3.9,1660,23,4.8,Scooter,0,43,32,0,
+FD-0000201,2026-04-16,22,Thursday,0,0,Pune,Tier 1,Central,Sunny,Medium,293,North Indian,4.5,5,1160,0,UPI,14,6.3,7557,27,4.2,Motorbike,0,50,34,0,
+FD-0000202,2025-10-11,14,Saturday,1,0,Delhi,Metro,Suburban,Windy,Medium,3301,Biryani,4.1,1,260,31,Cash on delivery,25,3.9,1062,18,4.5,Motorbike,0,46,48,1,1
+FD-0000203,2026-07-09,17,Thursday,0,0,Delhi,Metro,Central,Rainy,Low,3197,South Indian,3.8,2,208,23,Cash on delivery,15,2,6826,23,4.2,Motorbike,0,34,23,0,5
+FD-0000204,2026-09-03,19,Thursday,0,0,Hyderabad,Metro,Suburban,Sunny,High,2749,Chinese,3.9,3,581,0,UPI,21,6,8331,22,4.8,Electric scooter,0,52,56,1,1
+FD-0000205,2026-09-10,22,Thursday,0,0,Chennai,Metro,Suburban,Cloudy,Low,4096,Biryani,4.5,1,390,30,UPI,23,3.7,4537,37,4.4,Scooter,1,47,39,0,
+FD-0000206,2025-12-04,10,Thursday,0,0,Bengaluru,Metro,Suburban,Cloudy,High,5371,North Indian,3.5,2,546,0,UPI,16,7.8,11446,28,4.5,Scooter,0,57,52,0,5
+FD-0000207,2025-02-26,20,Wednesday,0,0,Chennai,Metro,Central,Sunny,Low,4200,Biryani,4,1,406,37,Cash on delivery,32,5.5,8480,23,4.8,Electric scooter,0,56,57,1,2
+FD-0000208,2026-09-22,1,Tuesday,0,0,Bengaluru,Metro,Outskirts,Rainy,Medium,4794,Healthy,4.3,2,629,0,UPI,14,3.2,19611,29,4.5,Bicycle,0,38,51,1,2
+FD-0000209,2026-08-08,8,Saturday,1,0,Mumbai,Metro,Outskirts,Stormy,Medium,963,Pizza,3.5,4,764,0,Cash on delivery,18,8.2,19377,25,4,Motorbike,0,60,61,1,
+FD-0000210,2025-10-05,13,Sunday,1,0,Bengaluru,Metro,Suburban,Sunny,Medium,3015,Burgers,4.9,1,209,35,Card,14,4.9,12270,28,4.5,Motorbike,0,45,29,0,
+FD-0000211,2025-06-16,22,Monday,0,0,Jaipur,Tier 2,Suburban,Cloudy,Low,3824,South Indian,4.5,2,327,17,Cash on delivery,11,0.5,13945,24,4.6,Motorbike,0,26,14,0,3
+FD-0000212,2025-08-31,21,Sunday,1,0,Delhi,Metro,Central,Cloudy,Low,541,Pizza,4,2,783,0,UPI,18,3.2,10474,27,4.1,Scooter,0,40,24,0,
+FD-0000213,2026-01-19,6,Monday,0,0,Chennai,Metro,Central,Sunny,Medium,2235,Continental,4.5,1,485,39,UPI,20,5.9,1512,30,4.3,Scooter,2,58,51,0,5
+FD-0000214,2025-01-09,7,Thursday,0,0,Kolkata,Metro,Suburban,Sunny,Low,3009,Biryani,3.8,3,1231,0,Cash on delivery,26,3,7217,18,4.1,Motorbike,1,46,50,1,3
+FD-0000215,2026-01-11,19,Sunday,1,0,Bengaluru,Metro,Suburban,Sunny,High,3878,Biryani,4.9,4,1556,0,UPI,30,5.3,16977,28,5,Electric scooter,0,54,61,1,4
+FD-0000216,2026-09-29,12,Tuesday,0,0,Chennai,Metro,Outskirts,Rainy,Low,3007,Burgers,4.3,4,846,0,UPI,15,3.3,17494,27,4.4,Motorbike,1,42,40,0,
+FD-0000217,2026-02-11,21,Wednesday,0,0,Ahmedabad,Tier 1,Suburban,Cloudy,High,5160,North Indian,4,3,929,0,Card,19,0.8,12545,28,4.7,Motorbike,0,31,25,0,
+FD-0000218,2025-02-26,21,Wednesday,0,0,Pune,Tier 1,Central,Sunny,High,230,Healthy,4.1,5,1433,0,UPI,23,6.2,13129,35,4.5,Scooter,0,54,42,0,4
+FD-0000219,2026-08-14,9,Friday,0,0,Kolkata,Metro,Central,Rainy,High,720,North Indian,4.5,3,842,0,UPI,22,1.6,3430,29,4,Scooter,0,35,46,1,3
+FD-0000220,2025-05-29,16,Thursday,0,0,Hyderabad,Metro,Suburban,Sunny,Low,1442,Street Food,4.6,5,306,39,UPI,13,5.9,19754,30,4.5,Motorbike,1,51,34,0,4
+FD-0000221,2025-11-26,23,Wednesday,0,0,Pune,Tier 1,Central,Sunny,Medium,1707,Chinese,3.7,1,225,30,UPI,16,3.8,9032,19,4.1,Scooter,0,41,34,0,
+FD-0000222,2026-08-22,14,Saturday,1,0,Hyderabad,Metro,Central,Cloudy,Medium,4694,Healthy,4,1,338,25,Wallet,11,2.4,12134,20,4.8,Motorbike,0,33,14,0,4
+FD-0000223,2025-05-18,22,Sunday,1,0,Delhi,Metro,Central,Sunny,Low,5010,Pizza,4.6,1,365,35,Wallet,15,4.9,8029,26,4.8,Motorbike,0,45,32,0,5
+FD-0000224,2025-04-13,17,Sunday,1,0,Delhi,Metro,Outskirts,Sunny,Medium,2985,Street Food,4.5,1,125,34,Card,8,4.8,5170,24,3.8,Motorbike,1,44,32,0,
+FD-0000225,2026-06-10,21,Wednesday,0,0,Mumbai,Metro,Central,Rainy,Low,338,Biryani,3.8,5,1638,0,Cash on delivery,30,5,9390,27,4.6,Motorbike,0,53,40,0,
+FD-0000226,2026-08-30,15,Sunday,1,0,Bengaluru,Metro,Suburban,Sunny,High,2122,Biryani,4.4,4,1623,0,UPI,21,2.6,8294,25,4.3,Motorbike,0,39,26,0,
+FD-0000227,2025-02-11,21,Tuesday,0,0,Delhi,Metro,Suburban,Sunny,Low,471,South Indian,3.8,1,171,31,UPI,13,4.1,13754,22,4.6,Electric scooter,1,44,27,0,
+FD-0000228,2026-01-02,20,Friday,0,0,Delhi,Metro,Suburban,Cloudy,Jam,4765,Pizza,3.9,1,346,33,UPI,17,4.6,786,20,4.8,Scooter,1,48,45,0,5
+FD-0000229,2026-04-29,7,Wednesday,0,0,Bengaluru,Metro,Outskirts,Windy,Low,4118,South Indian,4.7,5,997,0,UPI,20,9.5,9757,24,5,Motorbike,1,69,59,0,3
+FD-0000230,2025-07-10,22,Thursday,0,0,Bengaluru,Metro,Outskirts,Rainy,Medium,234,Healthy,4.1,1,390,27,Card,11,3,10980,27,4,Motorbike,2,42,47,1,3
+FD-0000231,2025-03-04,8,Tuesday,0,0,Pune,Tier 1,Suburban,Sunny,High,5391,Chinese,4.2,4,1170,0,Wallet,18,3.6,10490,29,4.8,Electric scooter,0,41,37,0,3
+FD-0000232,2025-03-14,11,Friday,0,1,Delhi,Metro,Central,Sunny,Jam,891,Chinese,4.2,3,844,0,Wallet,22,0.7,11731,18,4.2,Motorbike,0,32,33,1,5
+FD-0000233,2025-12-29,15,Monday,0,0,Lucknow,Tier 2,Central,Foggy,Medium,2602,Biryani,4,3,925,0,Cash on delivery,26,2.7,15071,22,4.4,Motorbike,1,45,56,1,1
+FD-0000234,2025-09-15,21,Monday,0,0,Bengaluru,Metro,Central,Cloudy,Medium,2911,South Indian,4.1,2,361,35,Cash on delivery,12,5,16317,23,4.3,Motorbike,0,44,22,0,
+FD-0000235,2025-11-07,12,Friday,0,0,Hyderabad,Metro,Suburban,Sunny,Medium,4747,Pizza,4.7,1,198,26,Card,13,2.7,12733,26,4.3,Motorbike,1,38,42,1,
+FD-0000236,2026-06-07,11,Sunday,1,0,Ahmedabad,Tier 1,Outskirts,Stormy,Low,3481,North Indian,3.9,1,213,42,Card,21,6.8,18349,34,4.6,Electric scooter,0,56,63,1,
+FD-0000237,2026-04-05,12,Sunday,1,0,Lucknow,Tier 2,Central,Sunny,Low,104,Street Food,3.6,1,124,18,Wallet,7,0.7,11062,28,4.5,Motorbike,0,24,22,0,4
+FD-0000238,2025-11-12,14,Wednesday,0,0,Pune,Tier 1,Suburban,Cloudy,Medium,5357,Chinese,4.1,2,383,30,Card,10,3.7,8235,25,4.7,Motorbike,0,38,28,0,3
+FD-0000239,2025-05-28,13,Wednesday,0,0,Chennai,Metro,Suburban,Sunny,Low,4711,Chinese,4,1,200,25,UPI,16,2.4,7355,18,4.3,Motorbike,1,39,40,1,4
+FD-0000240,2026-03-08,21,Sunday,1,0,Chennai,Metro,Suburban,Sunny,Jam,696,Biryani,3.8,4,1041,0,Cash on delivery,24,3.5,18669,30,4,Motorbike,0,44,47,1,
+FD-0000241,2025-04-11,19,Friday,0,0,Delhi,Metro,Central,Sunny,Jam,2846,North Indian,4.2,1,258,39,UPI,18,6,5760,18,4.6,Motorbike,0,51,62,1,2
+FD-0000242,2026-07-27,23,Monday,0,0,Delhi,Metro,Outskirts,Cloudy,Low,189,Biryani,4.4,4,1409,0,UPI,22,2.5,3818,20,4.5,Motorbike,0,39,26,0,
+FD-0000243,2025-12-15,16,Monday,0,0,Mumbai,Metro,Suburban,Sunny,High,5887,Healthy,4.4,4,1477,0,UPI,15,4.8,2310,24,4.6,Motorbike,0,45,29,0,5
+FD-0000244,2025-09-22,21,Monday,0,0,Chennai,Metro,Suburban,Rainy,Low,4306,Biryani,4.6,1,226,35,UPI,33,5.1,17065,19,4.2,Scooter,0,55,52,0,5
+FD-0000245,2026-01-31,20,Saturday,1,0,Bengaluru,Metro,Suburban,Rainy,Jam,2605,Pizza,3.7,3,701,0,UPI,23,3.4,7217,32,4.3,Motorbike,0,43,47,1,4
+FD-0000246,2025-10-30,12,Thursday,0,0,Mumbai,Metro,Suburban,Sunny,Low,4538,Chinese,4.4,2,301,21,UPI,11,1.4,15663,18,4.8,Scooter,0,29,20,0,
+FD-0000247,2025-09-11,20,Thursday,0,0,Lucknow,Tier 2,Suburban,Rainy,High,2480,Biryani,4.2,1,255,39,Cash on delivery,32,5.9,5059,27,4.9,Motorbike,0,58,70,1,1
+FD-0000248,2025-05-16,19,Friday,0,0,Jaipur,Tier 2,Suburban,Cloudy,Medium,164,Biryani,4.4,1,336,33,Card,21,4.6,18642,25,4.8,Scooter,0,47,46,0,
+FD-0000249,2026-07-02,14,Thursday,0,0,Delhi,Metro,Outskirts,Sunny,Low,429,Chinese,4.5,2,455,33,Card,20,4.5,1290,24,4.6,Electric scooter,0,46,49,1,3
+FD-0000250,2025-09-28,22,Sunday,1,0,Delhi,Metro,Suburban,Stormy,Medium,1881,South Indian,3.8,3,444,29,UPI,12,3.4,19116,29,4.6,Motorbike,2,44,53,1,4
+FD-0000251,2026-03-06,11,Friday,0,0,Bengaluru,Metro,Suburban,Rainy,Medium,2821,North Indian,4.3,1,185,28,Wallet,12,3.3,9972,18,5,Scooter,0,37,20,0,
+FD-0000252,2026-08-05,17,Wednesday,0,0,Ahmedabad,Tier 1,Central,Stormy,Medium,767,Chinese,3.8,2,480,41,Cash on delivery,18,6.5,11764,33,4.2,Scooter,0,53,65,1,1
+FD-0000253,2025-05-28,14,Wednesday,0,0,Mumbai,Metro,Suburban,Cloudy,Low,1237,Chinese,3.9,6,1251,0,UPI,17,3.5,5179,25,4.6,Bicycle,0,40,43,1,3
+FD-0000254,2026-03-02,11,Monday,0,0,Chennai,Metro,Outskirts,Windy,Medium,3352,Burgers,3.6,1,135,49,UPI,9,8.5,19177,35,4.5,Electric scooter,1,60,50,0,5
+FD-0000255,2025-10-14,18,Tuesday,0,0,Mumbai,Metro,Suburban,Sunny,Jam,1396,Burgers,4.3,2,531,0,Wallet,14,4.1,1103,39,4.3,Electric scooter,2,47,52,1,4
+FD-0000256,2026-06-15,21,Monday,0,0,Delhi,Metro,Outskirts,Rainy,High,1277,South Indian,4.2,2,199,53,UPI,12,9.5,16091,26,4.3,Motorbike,0,62,75,1,
+FD-0000257,2025-10-20,11,Monday,0,1,Hyderabad,Metro,Central,Sunny,Medium,5306,South Indian,4.4,1,219,29,UPI,18,3.6,4331,32,4.7,Electric scooter,2,47,53,1,2
+FD-0000258,2026-06-03,15,Wednesday,0,0,Kolkata,Metro,Suburban,Cloudy,Medium,2378,North Indian,4.6,4,1255,0,UPI,23,1,1761,39,3.9,Motorbike,0,34,38,1,
+FD-0000259,2026-01-29,19,Thursday,0,0,Ahmedabad,Tier 1,Suburban,Sunny,Medium,4710,Chinese,3.5,3,602,0,UPI,14,3.7,8593,25,4.4,Scooter,1,43,44,1,4
+FD-0000260,2026-09-11,20,Friday,0,0,Delhi,Metro,Suburban,Stormy,High,5135,South Indian,4.4,4,365,32,Cash on delivery,15,4.3,19068,26,4.5,Motorbike,1,46,47,1,
+FD-0000261,2026-08-24,16,Monday,0,0,Bengaluru,Metro,Suburban,Cloudy,Low,549,Chinese,3.3,1,185,24,UPI,16,2.2,10548,28,4.3,Electric scooter,1,38,27,0,
+FD-0000262,2025-02-04,12,Tuesday,0,0,Ahmedabad,Tier 1,Suburban,Sunny,Low,5369,North Indian,4.1,2,362,31,UPI,13,4.1,1725,32,4.6,Motorbike,0,41,23,0,4
+FD-0000263,2026-04-29,21,Wednesday,0,0,Pune,Tier 1,Suburban,Cloudy,Jam,2709,Continental,4.1,1,330,33,UPI,20,4.5,8038,26,4.7,Scooter,2,52,68,1,2
+FD-0000264,2025-09-02,14,Tuesday,0,0,Mumbai,Metro,Central,Rainy,Medium,5012,Chinese,3.9,1,174,37,UPI,16,5.5,151,21,4,Motorbike,0,48,37,0,
+FD-0000265,2026-08-19,21,Wednesday,0,0,Mumbai,Metro,Suburban,Rainy,High,482,Pizza,3.8,2,549,0,UPI,24,4.2,10493,26,4.5,Motorbike,0,47,58,1,
+FD-0000266,2026-06-28,13,Sunday,1,0,Mumbai,Metro,Central,Rainy,High,185,North Indian,4.1,2,563,0,UPI,23,6.3,11014,22,4.1,Scooter,1,58,63,1,
+FD-0000267,2025-03-08,21,Saturday,1,0,Kolkata,Metro,Suburban,Cloudy,Low,1988,North Indian,4.1,2,645,0,Wallet,21,3.5,7791,22,5,Motorbike,0,42,43,1,2
+FD-0000268,2026-08-05,0,Wednesday,0,0,Bengaluru,Metro,Central,Rainy,Low,1290,Chinese,3.9,2,377,37,UPI,20,5.5,17554,18,4.5,Scooter,0,50,51,1,1
+FD-0000269,2025-08-14,21,Thursday,0,0,Delhi,Metro,Outskirts,Cloudy,Jam,336,North Indian,4.1,1,308,29,UPI,22,3.6,18040,26,4.7,Motorbike,0,43,50,1,3
+FD-0000270,2026-06-04,15,Thursday,0,0,Bengaluru,Metro,Outskirts,Sunny,Low,2649,Pizza,4,3,550,0,UPI,23,7.4,1060,21,4.5,Motorbike,0,59,44,0,
+FD-0000271,2025-01-20,8,Monday,0,0,Chennai,Metro,Central,Sunny,Medium,5518,North Indian,4,1,273,33,UPI,19,4.6,7740,23,4.3,Motorbike,0,46,39,0,
+FD-0000272,2025-05-29,15,Thursday,0,0,Delhi,Metro,Suburban,Sunny,Medium,433,Biryani,3.5,1,331,34,UPI,28,4.7,14066,21,4.7,Motorbike,0,51,47,0,4
+FD-0000273,2025-01-30,9,Thursday,0,0,Mumbai,Metro,Suburban,Windy,Medium,5968,North Indian,4,6,1806,0,UPI,19,3.1,5138,30,4.5,Scooter,0,40,23,0,
+FD-0000274,2026-07-07,21,Tuesday,0,0,Delhi,Metro,Suburban,Rainy,Medium,1714,North Indian,3.9,1,241,29,UPI,24,3.4,11317,31,4.2,Motorbike,0,44,43,0,5
+FD-0000275,2025-08-02,12,Saturday,1,0,Pune,Tier 1,Central,Sunny,Medium,3826,Street Food,4.4,1,51,27,UPI,11,3.1,15410,25,4.3,Scooter,0,36,22,0,
+FD-0000276,2026-01-20,11,Tuesday,0,0,Hyderabad,Metro,Central,Sunny,Low,3770,Chinese,4.4,1,204,33,UPI,13,4.5,10058,25,4.8,Motorbike,0,42,39,0,
+FD-0000277,2026-09-29,11,Tuesday,0,0,Mumbai,Metro,Central,Rainy,High,3533,North Indian,4,1,319,31,Wallet,13,4,537,28,4.2,Motorbike,0,40,44,1,
+FD-0000278,2025-06-14,18,Saturday,1,0,Hyderabad,Metro,Outskirts,Rainy,Low,2524,Desserts,4.3,3,505,0,UPI,12,6.4,10048,25,4.2,Scooter,0,50,44,0,
+FD-0000279,2025-01-05,6,Sunday,1,0,Delhi,Metro,Outskirts,Sunny,Medium,2525,Street Food,3.4,1,142,45,UPI,5,7.6,16650,25,5,Motorbike,0,51,28,0,
+FD-0000280,2026-04-27,16,Monday,0,0,Bengaluru,Metro,Suburban,Sunny,Medium,1447,North Indian,4,1,294,33,UPI,22,4.4,254,30,4.4,Motorbike,2,53,59,1,2
+FD-0000281,2026-03-25,23,Wednesday,0,0,Chennai,Metro,Central,Cloudy,Low,5306,Chinese,4.8,1,156,23,UPI,16,1.9,808,35,4.1,Motorbike,0,34,32,0,4
+FD-0000282,2026-01-18,18,Sunday,1,0,Hyderabad,Metro,Suburban,Sunny,Medium,5502,Desserts,4.2,3,350,19,UPI,7,1,15006,19,5,Electric scooter,0,26,15,0,4
+FD-0000283,2026-04-25,18,Saturday,1,0,Delhi,Metro,Outskirts,Cloudy,High,737,Burgers,3.8,2,428,40,Wallet,14,6.3,5451,21,4.3,Motorbike,0,50,40,0,5
+FD-0000284,2025-05-15,20,Thursday,0,0,Jaipur,Tier 2,Outskirts,Sunny,High,2103,South Indian,3.6,2,375,36,Cash on delivery,15,5.2,4378,31,4.1,Motorbike,2,52,61,1,
+FD-0000285,2026-03-02,14,Monday,0,0,Hyderabad,Metro,Suburban,Cloudy,Medium,512,North Indian,3.9,1,336,23,UPI,12,2,12968,32,4.6,Motorbike,1,35,32,0,
+FD-0000286,2026-09-24,17,Thursday,0,0,Lucknow,Tier 2,Outskirts,Rainy,Medium,3526,North Indian,3.9,2,368,21,UPI,13,1.4,17300,30,4.6,Motorbike,0,30,19,0,
+FD-0000287,2025-06-15,22,Sunday,1,0,Mumbai,Metro,Outskirts,Rainy,High,548,North Indian,4.5,2,446,38,Wallet,16,5.8,13902,26,4.6,Scooter,0,49,54,1,3
+FD-0000288,2026-07-23,10,Thursday,0,0,Bengaluru,Metro,Central,Cloudy,Low,4186,Chinese,3.5,1,224,24,UPI,14,2.2,3737,23,4.3,Motorbike,0,34,33,0,
+FD-0000289,2026-06-04,21,Thursday,0,0,Hyderabad,Metro,Central,Rainy,High,4369,Pizza,4.1,2,546,0,Card,22,2,19518,25,4.3,Bicycle,0,37,44,1,5
+FD-0000290,2026-05-11,12,Monday,0,0,Delhi,Metro,Suburban,Sunny,Medium,3361,Pizza,4.1,1,307,17,UPI,18,0.5,621,26,3.8,Motorbike,0,29,30,1,
+FD-0000291,2026-02-17,18,Tuesday,0,0,Chennai,Metro,Central,Sunny,High,4293,South Indian,4.1,4,812,0,Card,13,4.3,16296,31,4.6,Motorbike,0,42,41,0,
+FD-0000292,2026-02-11,12,Wednesday,0,0,Jaipur,Tier 2,Suburban,Sunny,Medium,5576,North Indian,4,1,218,31,Cash on delivery,15,3.9,10617,31,4,Motorbike,1,44,39,0,
+FD-0000293,2026-09-25,18,Friday,0,0,Delhi,Metro,Suburban,Rainy,High,4337,North Indian,3.8,1,179,19,Card,13,0.9,17943,27,5,Scooter,0,28,16,0,5
+FD-0000294,2026-08-30,22,Sunday,1,0,Bengaluru,Metro,Suburban,Cloudy,Medium,5284,South Indian,4.3,5,783,0,Cash on delivery,17,3.9,13444,40,4.5,Bicycle,0,42,44,1,4
+FD-0000295,2026-02-07,18,Saturday,1,0,Bengaluru,Metro,Suburban,Sunny,Jam,5889,North Indian,4.4,5,1155,0,Wallet,17,2.6,7677,22,4.1,Scooter,0,37,45,1,3
+FD-0000296,2026-01-15,20,Thursday,0,0,Delhi,Metro,Central,Sunny,Jam,4085,Chinese,4.1,3,771,0,Card,20,4.6,2024,22,4.2,Electric scooter,0,46,53,1,
+FD-0000297,2025-07-29,15,Tuesday,0,0,Pune,Tier 1,Central,Sunny,Medium,1235,Biryani,4.1,2,537,0,Card,19,5.3,8788,32,4.6,Motorbike,0,49,29,0,4
+FD-0000298,2025-09-07,11,Sunday,1,0,Chennai,Metro,Suburban,Sunny,Low,5218,Chinese,3.6,1,224,35,UPI,17,5,15113,25,4.5,Electric scooter,1,50,49,0,5
+FD-0000299,2026-06-19,18,Friday,0,0,Bengaluru,Metro,Outskirts,Rainy,High,4178,Chinese,4.7,2,317,38,UPI,19,5.7,3361,25,4.7,Scooter,2,56,73,1,4
+FD-0000300,2025-08-05,20,Tuesday,0,0,Delhi,Metro,Outskirts,Rainy,Medium,4894,Chinese,3.8,3,508,0,Cash on delivery,15,3.4,1212,22,4.5,Scooter,0,39,35,0,4
+FD-0000301,2025-08-02,11,Saturday,1,0,Bengaluru,Metro,Central,Sunny,High,725,Chinese,4,2,545,0,Card,15,5.3,18181,29,4.7,Motorbike,0,47,36,0,
+FD-0000302,2025-10-10,20,Friday,0,0,Bengaluru,Metro,Suburban,Rainy,High,5867,Biryani,3.9,2,632,0,UPI,20,2.9,7531,29,4.7,Motorbike,0,40,27,0,
+FD-0000303,2026-02-10,14,Tuesday,0,0,Delhi,Metro,Suburban,Windy,High,380,North Indian,4.2,1,260,37,Cash on delivery,21,5.5,3564,20,5,Motorbike,0,50,36,0,5
+FD-0000304,2025-05-19,18,Monday,0,0,Chennai,Metro,Suburban,Cloudy,Medium,3230,Continental,4.1,2,664,0,UPI,21,2.5,10950,29,5,Scooter,0,38,25,0,
+FD-0000305,2026-09-07,19,Monday,0,0,Pune,Tier 1,Central,Sunny,Low,2703,Biryani,3.7,1,406,37,UPI,30,5.6,16759,31,5,Motorbike,0,55,54,0,
+FD-0000306,2026-09-18,17,Friday,0,0,Bengaluru,Metro,Central,Cloudy,High,1322,Continental,3.8,3,1069,0,UPI,26,4.4,513,33,4.8,Motorbike,1,52,60,1,1
+FD-0000307,2025-08-24,10,Sunday,1,0,Chennai,Metro,Suburban,Cloudy,Jam,1396,Pizza,4.4,1,344,29,UPI,19,3.6,19946,36,4.4,Scooter,2,48,65,1,
+FD-0000308,2025-12-22,12,Monday,0,0,Chennai,Metro,Suburban,Sunny,Medium,4458,Desserts,4.2,2,194,34,Card,7,4.7,13700,26,4.6,Electric scooter,1,43,37,0,4
+FD-0000309,2026-07-11,19,Saturday,1,0,Pune,Tier 1,Suburban,Stormy,High,575,North Indian,4.5,3,989,0,UPI,20,4.1,3775,30,4.5,Electric scooter,1,47,52,1,4
+FD-0000310,2026-06-25,20,Thursday,0,0,Lucknow,Tier 2,Outskirts,Rainy,High,5264,Street Food,4,6,494,33,UPI,14,4.5,12204,18,4.4,Scooter,0,43,49,1,3
+FD-0000311,2026-06-24,13,Wednesday,0,0,Mumbai,Metro,Suburban,Rainy,Low,4554,Biryani,4.4,2,702,0,Wallet,31,2.3,17968,27,4.4,Motorbike,0,43,53,1,3
+FD-0000312,2026-07-19,22,Sunday,1,0,Bengaluru,Metro,Suburban,Rainy,Jam,1519,Chinese,4.3,2,471,18,UPI,19,0.7,6744,39,4.6,Motorbike,1,33,36,1,
+FD-0000313,2026-05-19,10,Tuesday,0,0,Lucknow,Tier 2,Suburban,Sunny,High,3527,Biryani,4.5,1,400,27,UPI,25,2.9,15703,27,4.9,Bicycle,1,45,65,1,4
+FD-0000314,2026-01-30,15,Friday,0,0,Kolkata,Metro,Central,Sunny,Medium,2374,South Indian,4.4,2,322,33,UPI,11,4.5,18258,32,4.6,Scooter,1,44,38,0,
+FD-0000315,2025-05-31,20,Saturday,1,0,Pune,Tier 1,Suburban,Sunny,High,4216,Biryani,4.3,3,736,0,UPI,33,5.1,18724,18,4.5,Motorbike,0,55,50,0,
+FD-0000316,2026-02-16,20,Monday,0,0,Delhi,Metro,Suburban,Sunny,Jam,913,Biryani,4.1,3,970,0,UPI,28,4.4,2866,29,4.7,Motorbike,0,50,44,0,4
+FD-0000317,2026-05-23,15,Saturday,1,0,Delhi,Metro,Suburban,Sunny,Medium,776,South Indian,4.1,3,288,24,Wallet,13,2.3,8055,23,4.5,Motorbike,1,37,38,1,2
+FD-0000318,2025-12-07,8,Sunday,1,0,Pune,Tier 1,Central,Sunny,High,4908,South Indian,4.4,1,105,26,UPI,7,2.7,7930,21,4.7,Scooter,0,32,21,0,
+FD-0000319,2026-05-04,13,Monday,0,0,Chennai,Metro,Central,Sunny,Medium,853,South Indian,3.7,1,128,28,Wallet,9,3.2,2269,21,4.6,Motorbike,2,41,40,0,5
+FD-0000320,2025-05-16,12,Friday,0,0,Bengaluru,Metro,Central,Sunny,High,877,Chinese,3.9,3,561,0,Card,14,5.4,4554,29,4.6,Motorbike,0,47,43,0,
+FD-0000321,2026-05-13,20,Wednesday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,4749,South Indian,4.9,4,511,0,UPI,18,2.7,3439,29,4.7,Motorbike,1,41,36,0,
+FD-0000322,2025-12-08,13,Monday,0,0,Mumbai,Metro,Suburban,Windy,High,3162,North Indian,3.8,3,973,0,UPI,21,0.7,14495,26,4.4,Scooter,2,37,36,0,
+FD-0000323,2026-05-05,19,Tuesday,0,0,Hyderabad,Metro,Suburban,Cloudy,High,453,Street Food,4.3,3,446,31,UPI,6,3.9,2498,32,4.4,Scooter,0,37,19,0,5
+FD-0000324,2025-11-21,23,Friday,0,0,Hyderabad,Metro,Outskirts,Cloudy,Medium,3591,Pizza,4.5,1,335,38,UPI,12,5.8,2661,24,4.5,Electric scooter,0,47,40,0,4
+FD-0000325,2026-03-07,21,Saturday,1,0,Bengaluru,Metro,Suburban,Cloudy,High,369,Desserts,4,2,490,17,Card,14,0.5,7895,28,4.2,Electric scooter,0,27,18,0,4
+FD-0000326,2025-01-30,23,Thursday,0,0,Bengaluru,Metro,Central,Sunny,Medium,3062,Chinese,4.2,2,312,41,UPI,15,6.5,13736,23,4.3,Motorbike,0,52,33,0,5
+FD-0000327,2026-01-06,12,Tuesday,0,0,Pune,Tier 1,Suburban,Sunny,Medium,1164,Biryani,3.6,2,682,0,UPI,26,2.3,11257,26,4.6,Scooter,1,43,49,1,
+FD-0000328,2026-01-19,21,Monday,0,0,Hyderabad,Metro,Outskirts,Rainy,Jam,5649,South Indian,4.3,2,367,44,UPI,10,7.2,19300,23,5,Electric scooter,0,52,63,1,
+FD-0000329,2025-01-06,19,Monday,0,0,Kolkata,Metro,Central,Sunny,Medium,3609,Biryani,3.6,2,671,0,UPI,20,6.5,9226,33,4.6,Scooter,0,54,42,0,
+FD-0000330,2025-05-26,16,Monday,0,0,Bengaluru,Metro,Central,Sunny,Low,1444,North Indian,4.2,2,408,31,Wallet,20,3.9,11754,26,4.8,Scooter,0,44,24,0,
+FD-0000331,2026-04-15,19,Wednesday,0,0,Ahmedabad,Tier 1,Suburban,Sunny,High,1193,Continental,4.5,1,283,21,UPI,21,1.5,7075,27,4.7,Scooter,0,34,36,1,4
+FD-0000332,2026-05-26,19,Tuesday,0,0,Delhi,Metro,Central,Windy,High,2074,Healthy,4,2,413,28,UPI,14,3.3,7949,26,4.8,Motorbike,0,38,23,0,5
+FD-0000333,2025-04-05,14,Saturday,1,0,Delhi,Metro,Central,Sunny,Medium,54,Biryani,4.5,3,922,0,UPI,32,3.4,10612,33,5,Scooter,0,48,51,1,5
+FD-0000334,2025-07-09,14,Wednesday,0,0,Bengaluru,Metro,Suburban,Rainy,Medium,1895,South Indian,4.6,1,210,25,Wallet,17,2.6,10933,23,4.3,Scooter,1,40,51,1,2
+FD-0000335,2025-12-17,15,Wednesday,0,0,Bengaluru,Metro,Central,Sunny,Low,723,Desserts,4.2,3,359,24,Cash on delivery,7,2.3,8433,28,4.7,Motorbike,1,34,27,0,5
+FD-0000336,2026-03-01,15,Sunday,1,0,Chennai,Metro,Central,Cloudy,Jam,3840,Pizza,4.2,2,706,0,UPI,19,2.9,19,28,4.8,Bicycle,1,42,59,1,
+FD-0000337,2025-04-15,12,Tuesday,0,0,Mumbai,Metro,Central,Sunny,Low,822,Biryani,3.8,6,1922,0,Cash on delivery,32,1.6,5731,37,4.8,Motorbike,1,43,45,1,4
+FD-0000338,2025-04-11,19,Friday,0,0,Mumbai,Metro,Suburban,Cloudy,Low,5486,South Indian,3.7,1,184,26,Card,11,2.7,2825,33,4.4,Bicycle,1,37,35,0,5
+FD-0000339,2026-07-22,18,Wednesday,0,0,Bengaluru,Metro,Outskirts,Rainy,Jam,5021,Pizza,4,1,187,46,UPI,16,7.8,3279,30,4.7,Electric scooter,0,57,80,1,2
+FD-0000340,2025-03-06,4,Thursday,0,0,Hyderabad,Metro,Central,Sunny,Low,3014,Biryani,4.1,4,993,0,UPI,20,4.6,16175,26,4.5,Motorbike,1,49,34,0,4
+FD-0000341,2026-07-02,20,Thursday,0,0,Lucknow,Tier 2,Suburban,Rainy,High,197,Burgers,4.5,1,137,30,Cash on delivery,13,3.7,3468,26,4.1,Motorbike,0,39,37,0,5
+FD-0000342,2026-05-03,21,Sunday,1,0,Mumbai,Metro,Central,Cloudy,High,1997,Biryani,3.9,1,323,25,UPI,32,2.5,4483,31,4.6,Bicycle,0,44,63,1,5
+FD-0000343,2026-06-24,18,Wednesday,0,0,Pune,Tier 1,Outskirts,Cloudy,Medium,309,Pizza,4.5,2,599,0,Wallet,13,6.1,459,27,4.8,Motorbike,1,52,54,1,1
+FD-0000344,2025-06-25,13,Wednesday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,2245,North Indian,4.2,2,524,0,UPI,15,5.4,15736,27,4.8,Electric scooter,0,47,29,0,5
+FD-0000345,2026-04-11,22,Saturday,1,0,Delhi,Metro,Central,Windy,Medium,2615,North Indian,4.5,1,174,30,Card,20,3.8,10455,32,4.7,Motorbike,0,43,41,0,5
+FD-0000346,2025-06-19,14,Thursday,0,0,Kolkata,Metro,Suburban,Sunny,High,3403,Continental,4.5,3,896,0,UPI,25,4,10262,37,4.6,Motorbike,0,46,40,0,5
+FD-0000347,2025-07-19,13,Saturday,1,0,Hyderabad,Metro,Outskirts,Rainy,Medium,5719,Chinese,3.8,1,230,41,Card,21,6.6,13829,24,4.8,Electric scooter,0,55,61,1,4
+FD-0000348,2025-10-02,20,Thursday,0,1,Mumbai,Metro,Central,Sunny,Jam,4024,North Indian,4.3,2,608,0,UPI,25,1.9,19130,29,4.3,Motorbike,0,38,53,1,5
+FD-0000349,2026-06-24,18,Wednesday,0,0,Pune,Tier 1,Central,Rainy,Medium,1407,Healthy,4,1,392,35,Wallet,14,5.1,2300,36,4.7,Scooter,0,45,33,0,4
+FD-0000350,2026-08-12,13,Wednesday,0,0,Mumbai,Metro,Central,Rainy,Low,1021,Chinese,3.6,2,486,27,UPI,16,3.1,12432,24,4.5,Motorbike,2,44,42,0,5
+FD-0000351,2026-01-02,17,Friday,0,0,Mumbai,Metro,Suburban,Cloudy,Low,4489,Pizza,3.9,2,629,0,UPI,19,4.8,8803,24,4.6,Motorbike,0,47,31,0,
+FD-0000352,2026-06-20,21,Saturday,1,0,Chennai,Metro,Central,Rainy,Jam,5863,Biryani,4.5,2,791,0,Card,22,2.2,2480,30,4.7,Scooter,0,38,32,0,
+FD-0000353,2026-09-14,13,Monday,0,1,Hyderabad,Metro,Outskirts,Rainy,Low,5218,North Indian,4.1,2,667,0,UPI,34,1,18362,28,4.7,Scooter,1,42,57,1,4
+FD-0000354,2026-07-01,14,Wednesday,0,0,Bengaluru,Metro,Central,Sunny,Low,1759,North Indian,3.8,2,412,32,UPI,24,4.3,19955,26,4,Electric scooter,0,47,50,1,1
+FD-0000355,2026-01-21,19,Wednesday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,1338,Pizza,3.4,2,587,0,Card,15,5.1,14220,32,4.3,Motorbike,1,49,44,0,
+FD-0000356,2025-12-12,8,Friday,0,0,Delhi,Metro,Central,Sunny,Low,3164,North Indian,3.8,3,878,0,Cash on delivery,15,4.8,12841,21,4.5,Motorbike,1,48,39,0,
+FD-0000357,2025-01-19,19,Sunday,1,0,Bengaluru,Metro,Suburban,Sunny,High,1652,Healthy,4.6,2,557,0,UPI,12,5,8149,25,4.6,Scooter,1,47,44,0,4
+FD-0000358,2026-03-06,9,Friday,0,0,Delhi,Metro,Suburban,Cloudy,Jam,4559,Pizza,3.7,1,386,33,Wallet,17,4.4,6871,28,4.1,Motorbike,1,47,60,1,4
+FD-0000359,2026-07-26,23,Sunday,1,0,Mumbai,Metro,Suburban,Cloudy,Low,4481,North Indian,4.2,1,268,23,Cash on delivery,13,1.9,1301,31,4.4,Scooter,0,32,24,0,5
+FD-0000360,2026-07-25,6,Saturday,1,0,Bengaluru,Metro,Central,Rainy,Medium,2389,South Indian,4.2,4,623,0,Wallet,13,2.3,12216,29,4.5,Electric scooter,0,34,31,0,5
+FD-0000361,2025-12-26,22,Friday,0,0,Hyderabad,Metro,Central,Rainy,Low,465,Burgers,4.2,3,587,0,UPI,13,5.2,2858,28,4.6,Motorbike,0,45,23,0,4
+FD-0000362,2025-06-05,14,Thursday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,5481,Burgers,3.5,1,150,39,UPI,8,5.9,4456,36,4.8,Scooter,0,46,41,0,4
+FD-0000363,2026-06-18,22,Thursday,0,0,Bengaluru,Metro,Central,Sunny,High,151,Chinese,4.2,3,601,0,UPI,20,5.9,1697,33,4.8,Electric scooter,1,55,69,1,1
+FD-0000364,2025-09-20,15,Saturday,1,0,Lucknow,Tier 2,Central,Rainy,Medium,4207,Desserts,4.4,1,133,33,Card,6,4.4,1106,28,4.1,Motorbike,0,39,23,0,
+FD-0000365,2025-08-06,14,Wednesday,0,0,Mumbai,Metro,Central,Rainy,Low,5967,North Indian,4.3,2,611,0,UPI,23,4.6,14524,23,4.5,Electric scooter,0,48,49,1,3
+FD-0000366,2025-03-26,15,Wednesday,0,0,Delhi,Metro,Suburban,Sunny,Medium,1735,North Indian,3.3,2,406,33,Wallet,18,4.4,12088,28,4.2,Motorbike,0,45,32,0,
+FD-0000367,2025-01-17,19,Friday,0,0,Mumbai,Metro,Central,Windy,High,717,South Indian,4.2,5,441,17,UPI,18,0.5,1979,24,4.7,Scooter,0,29,24,0,
+FD-0000368,2025-05-07,20,Wednesday,0,0,Chennai,Metro,Outskirts,Windy,Medium,515,Burgers,3.7,1,226,50,Wallet,15,8.8,13337,19,5,Motorbike,0,61,51,0,
+FD-0000369,2026-06-29,12,Monday,0,0,Delhi,Metro,Outskirts,Stormy,High,2770,Chinese,4.2,2,423,30,UPI,19,3.8,5567,20,4,Scooter,0,43,62,1,1
+FD-0000370,2025-09-14,13,Sunday,1,0,Delhi,Metro,Suburban,Rainy,High,4995,Burgers,4.2,2,485,32,UPI,12,4.3,9003,30,4.5,Motorbike,1,44,48,1,
+FD-0000371,2025-02-19,17,Wednesday,0,0,Pune,Tier 1,Central,Sunny,Medium,89,North Indian,4.7,3,761,0,UPI,14,3.5,14851,31,4.6,Bicycle,0,39,36,0,5
+FD-0000372,2025-11-30,0,Sunday,1,0,Mumbai,Metro,Central,Sunny,Low,2966,Burgers,4.7,2,459,33,UPI,10,4.6,17708,28,4.4,Electric scooter,0,41,20,0,
+FD-0000373,2025-08-19,11,Tuesday,0,0,Jaipur,Tier 2,Suburban,Rainy,Medium,1437,Continental,3.9,2,805,0,Cash on delivery,25,5.4,522,36,4.6,Motorbike,0,52,53,1,
+FD-0000374,2025-05-16,11,Friday,0,0,Bengaluru,Metro,Central,Sunny,Low,4804,Desserts,3.3,1,192,27,UPI,4,2.9,18670,23,5,Scooter,1,35,14,0,5
+FD-0000375,2025-06-11,4,Wednesday,0,0,Pune,Tier 1,Suburban,Stormy,Medium,758,Healthy,4.2,2,741,0,UPI,16,3.5,16131,23,5,Motorbike,2,46,45,0,5
+FD-0000376,2026-05-30,14,Saturday,1,0,Lucknow,Tier 2,Suburban,Sunny,High,56,Pizza,4.2,4,1281,0,UPI,16,4.4,11697,28,4.4,Motorbike,0,44,35,0,5
+FD-0000377,2025-04-15,19,Tuesday,0,0,Kolkata,Metro,Central,Cloudy,High,256,Biryani,4.3,4,909,0,Card,28,5.9,5098,31,4.3,Motorbike,0,56,66,1,
+FD-0000378,2025-12-30,19,Tuesday,0,0,Ahmedabad,Tier 1,Suburban,Cloudy,High,3834,Healthy,3.7,2,626,0,Wallet,16,5.6,3107,28,4.3,Motorbike,1,51,45,0,
+FD-0000379,2026-03-08,13,Sunday,1,0,Chennai,Metro,Suburban,Sunny,Medium,1326,South Indian,3.8,2,249,34,Cash on delivery,14,4.7,5374,34,5,Electric scooter,0,44,27,0,
+FD-0000380,2025-04-16,20,Wednesday,0,0,Chennai,Metro,Central,Windy,Jam,417,Pizza,4.6,1,269,31,UPI,20,4,18008,19,5,Scooter,2,50,57,1,2
+FD-0000381,2025-02-25,22,Tuesday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,496,Healthy,3.8,1,263,30,Card,14,3.8,2051,26,4.3,Scooter,1,43,46,1,1
+FD-0000382,2025-09-16,13,Tuesday,0,0,Kolkata,Metro,Suburban,Stormy,Medium,4457,Continental,3.6,2,908,0,Cash on delivery,29,3.8,8895,40,4.2,Motorbike,0,48,52,1,
+FD-0000383,2025-04-28,16,Monday,0,0,Delhi,Metro,Outskirts,Cloudy,Medium,332,Healthy,4.6,3,977,0,Card,18,4.3,14957,31,4.8,Scooter,0,44,42,0,
+FD-0000384,2026-01-15,9,Thursday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,5429,Pizza,4.3,2,605,0,Wallet,12,8.8,13679,30,5,Motorbike,0,59,40,0,
+FD-0000385,2025-10-28,20,Tuesday,0,0,Mumbai,Metro,Central,Windy,Jam,4417,North Indian,4.2,1,252,29,UPI,14,3.5,8995,23,5,Motorbike,1,42,43,1,2
+FD-0000386,2026-04-27,11,Monday,0,0,Bengaluru,Metro,Outskirts,Cloudy,Medium,3312,Biryani,4.3,2,443,27,UPI,19,2.9,10055,23,4.6,Motorbike,1,42,40,0,
+FD-0000387,2026-04-05,21,Sunday,1,0,Hyderabad,Metro,Suburban,Sunny,High,2017,Street Food,4.4,4,330,21,UPI,15,1.6,3482,30,4.5,Bicycle,0,32,32,0,
+FD-0000388,2025-04-02,20,Wednesday,0,0,Bengaluru,Metro,Central,Sunny,Jam,3065,Pizza,3.8,3,732,0,UPI,19,4.3,9301,18,4.2,Electric scooter,0,45,61,1,
+FD-0000389,2026-02-05,7,Thursday,0,0,Kolkata,Metro,Suburban,Sunny,Low,2203,South Indian,4.3,2,326,28,Card,9,3.2,3769,29,4.7,Scooter,0,35,31,0,
+FD-0000390,2025-11-20,13,Thursday,0,0,Hyderabad,Metro,Suburban,Cloudy,Medium,2597,North Indian,4.1,1,301,24,UPI,20,2.3,18071,24,4.6,Electric scooter,1,40,40,0,
+FD-0000391,2026-04-04,14,Saturday,1,0,Lucknow,Tier 2,Central,Sunny,High,2496,Chinese,3.9,6,900,0,UPI,16,1.1,18412,24,4.4,Electric scooter,1,33,31,0,
+FD-0000392,2026-01-17,10,Saturday,1,0,Hyderabad,Metro,Outskirts,Sunny,Low,61,South Indian,3.6,4,420,38,UPI,16,5.7,9090,38,4.7,Scooter,0,49,29,0,5
+FD-0000393,2025-06-16,8,Monday,0,0,Ahmedabad,Tier 1,Suburban,Stormy,High,3987,Street Food,3.9,3,355,43,UPI,12,7,10829,29,4.7,Motorbike,1,55,63,1,
+FD-0000394,2026-02-20,14,Friday,0,0,Delhi,Metro,Central,Sunny,Low,3032,North Indian,3.6,2,474,27,UPI,23,3,18821,31,4.2,Bicycle,0,42,38,0,
+FD-0000395,2025-03-07,20,Friday,0,0,Mumbai,Metro,Suburban,Sunny,Jam,3128,North Indian,4.6,1,164,28,UPI,28,3.2,2841,25,4.9,Scooter,0,45,45,0,5
+FD-0000396,2026-04-26,7,Sunday,1,0,Ahmedabad,Tier 1,Outskirts,Windy,High,2029,North Indian,4,2,520,0,Wallet,17,11.3,239,25,4.1,Electric scooter,2,78,92,1,
+FD-0000397,2026-01-17,15,Saturday,1,0,Delhi,Metro,Suburban,Cloudy,Low,2597,Healthy,4.2,3,647,0,UPI,15,6.1,16178,21,4.5,Scooter,0,50,42,0,
+FD-0000398,2026-05-14,12,Thursday,0,0,Mumbai,Metro,Central,Cloudy,High,1519,Biryani,4.5,2,509,0,Cash on delivery,32,4.2,690,25,4.4,Motorbike,0,51,48,0,
+FD-0000399,2025-06-01,22,Sunday,1,0,Delhi,Metro,Suburban,Rainy,Medium,1603,Chinese,4.1,1,146,30,UPI,11,3.7,8793,24,3.9,Motorbike,0,38,34,0,3
+FD-0000400,2026-06-29,19,Monday,0,0,Mumbai,Metro,Central,Cloudy,Jam,4648,Street Food,4.1,1,61,29,UPI,10,3.5,19118,30,4.6,Motorbike,0,37,35,0,
+FD-0000401,2026-06-01,17,Monday,0,0,Delhi,Metro,Suburban,Cloudy,High,2447,Chinese,3.9,1,250,32,Cash on delivery,10,4.3,2710,21,4.7,Electric scooter,0,40,35,0,
+FD-0000402,2025-10-05,13,Sunday,1,0,Mumbai,Metro,Central,Sunny,Medium,2498,Healthy,4.2,1,212,17,Cash on delivery,15,0.5,195,25,4.4,Motorbike,0,28,18,0,
+FD-0000403,2026-02-06,21,Friday,0,0,Mumbai,Metro,Outskirts,Sunny,High,1313,Chinese,4.1,2,473,26,Card,18,2.8,12570,25,4.9,Bicycle,0,38,50,1,
+FD-0000404,2025-08-17,8,Sunday,1,0,Mumbai,Metro,Central,Cloudy,High,32,Desserts,4.2,2,383,25,Card,10,2.4,14220,30,4.6,Bicycle,0,33,39,1,
+FD-0000405,2026-02-16,8,Monday,0,0,Bengaluru,Metro,Central,Sunny,Jam,1132,Burgers,3.8,2,510,0,UPI,13,3,19897,30,4,Motorbike,0,36,40,1,3
+FD-0000406,2025-05-06,20,Tuesday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,2854,North Indian,4.2,1,304,23,Card,22,2.1,7792,29,3.9,Motorbike,1,40,46,1,
+FD-0000407,2025-02-27,21,Thursday,0,0,Hyderabad,Metro,Suburban,Cloudy,High,532,Street Food,4.1,1,52,30,UPI,16,3.8,6538,24,4.8,Scooter,2,47,57,1,3
+FD-0000408,2025-02-18,14,Tuesday,0,0,Delhi,Metro,Central,Sunny,Medium,3120,Chinese,4.4,2,432,47,UPI,12,8.1,2956,31,4.6,Motorbike,0,56,43,0,
+FD-0000409,2026-04-19,20,Sunday,1,0,Pune,Tier 1,Suburban,Sunny,High,2135,North Indian,4.5,1,186,29,Card,23,3.5,13146,26,5,Scooter,0,44,39,0,5
+FD-0000410,2025-07-24,20,Thursday,0,0,Mumbai,Metro,Suburban,Rainy,Jam,4837,Street Food,4.7,1,122,42,UPI,8,6.7,6561,33,4.4,Electric scooter,0,49,71,1,
+FD-0000411,2026-08-20,21,Thursday,0,0,Mumbai,Metro,Central,Cloudy,High,37,North Indian,4,2,616,0,Cash on delivery,20,5.1,18112,18,4.3,Motorbike,2,54,54,0,4
+FD-0000412,2025-09-30,12,Tuesday,0,0,Mumbai,Metro,Central,Sunny,Low,3679,Biryani,4.3,3,1114,0,UPI,33,2.8,13582,24,4.7,Scooter,0,46,36,0,
+FD-0000413,2026-05-10,10,Sunday,1,0,Kolkata,Metro,Suburban,Sunny,Medium,5369,Chinese,4.2,2,386,23,UPI,12,1.9,6191,30,4.6,Motorbike,0,32,15,0,
+FD-0000414,2025-09-05,18,Friday,0,0,Ahmedabad,Tier 1,Suburban,Rainy,High,4204,Chinese,3.8,5,1161,0,UPI,21,3.4,6611,34,4.6,Scooter,0,42,33,0,5
+FD-0000415,2025-02-21,8,Friday,0,0,Chennai,Metro,Suburban,Cloudy,Jam,4322,North Indian,4.1,1,337,35,UPI,23,5.1,13510,24,4.3,Motorbike,0,50,56,1,3
+FD-0000416,2025-03-07,19,Friday,0,0,Kolkata,Metro,Central,Cloudy,High,2306,South Indian,3.5,1,189,19,UPI,17,0.9,19839,26,5,Motorbike,0,30,24,0,
+FD-0000417,2025-07-08,23,Tuesday,0,0,Delhi,Metro,Outskirts,Rainy,Low,3762,Continental,4.3,3,795,0,UPI,25,7.8,12612,27,4.8,Motorbike,2,68,72,1,1
+FD-0000418,2025-10-12,14,Sunday,1,0,Bengaluru,Metro,Central,Cloudy,Low,1025,Street Food,4.3,3,327,18,UPI,9,0.8,9155,26,4.4,Motorbike,1,29,29,0,
+FD-0000419,2026-01-24,11,Saturday,1,0,Mumbai,Metro,Outskirts,Sunny,Low,483,North Indian,4.1,5,1661,0,UPI,17,5.7,15893,24,4.5,Motorbike,1,52,41,0,5
+FD-0000420,2026-01-08,9,Thursday,0,0,Delhi,Metro,Central,Sunny,High,2892,Healthy,4.6,2,462,34,Card,12,4.8,5295,23,4.1,Scooter,0,43,50,1,5
+FD-0000421,2026-07-18,21,Saturday,1,0,Mumbai,Metro,Outskirts,Cloudy,Jam,3147,Burgers,3.5,2,390,35,UPI,20,4.9,6685,28,5,Motorbike,1,51,51,0,4
+FD-0000422,2025-12-10,17,Wednesday,0,0,Pune,Tier 1,Outskirts,Rainy,Medium,4254,Street Food,4.6,1,63,47,UPI,6,8.1,7893,21,4.5,Motorbike,0,53,45,0,5
+FD-0000423,2026-01-30,11,Friday,0,0,Bengaluru,Metro,Suburban,Sunny,High,4612,South Indian,4.3,5,1075,0,UPI,13,5.7,13920,19,4.1,Motorbike,0,47,32,0,
+FD-0000424,2026-01-26,14,Monday,0,0,Pune,Tier 1,Central,Sunny,Medium,94,North Indian,4.6,1,300,25,Card,12,2.4,2335,26,4.1,Scooter,1,37,38,1,
+FD-0000425,2025-04-27,13,Sunday,1,0,Bengaluru,Metro,Outskirts,Sunny,Medium,234,South Indian,4.4,4,435,40,UPI,16,6.3,9704,29,4.4,Scooter,0,51,46,0,4
+FD-0000426,2026-04-24,15,Friday,0,0,Lucknow,Tier 2,Outskirts,Cloudy,Medium,1123,North Indian,4.1,1,282,34,Cash on delivery,21,4.8,14004,25,4.5,Electric scooter,0,48,40,0,5
+FD-0000427,2026-05-20,10,Wednesday,0,0,Bengaluru,Metro,Central,Windy,Low,2065,Burgers,4,3,662,0,UPI,11,3.1,9539,27,4.4,Motorbike,0,36,17,0,
+FD-0000428,2026-02-28,22,Saturday,1,0,Chennai,Metro,Suburban,Windy,Medium,4459,Chinese,3.4,3,428,25,UPI,14,2.6,17533,34,4.5,Motorbike,1,38,35,0,5
+FD-0000429,2026-08-18,13,Tuesday,0,0,Chennai,Metro,Outskirts,Rainy,Medium,2024,Pizza,3.7,2,385,35,Cash on delivery,20,5.1,5139,20,4.4,Motorbike,0,48,58,1,1
+FD-0000430,2025-01-04,14,Saturday,1,0,Pune,Tier 1,Central,Sunny,Low,2683,Pizza,4.2,1,447,37,UPI,20,5.6,16497,19,4.1,Motorbike,0,50,50,0,5
+FD-0000431,2025-04-23,11,Wednesday,0,0,Hyderabad,Metro,Suburban,Cloudy,High,5070,Street Food,4.1,5,679,0,Wallet,16,0.7,12521,24,5,Electric scooter,0,29,20,0,4
+FD-0000432,2026-03-12,12,Thursday,0,0,Kolkata,Metro,Outskirts,Cloudy,Low,1645,South Indian,4.1,1,101,37,Cash on delivery,15,5.5,6855,32,4.7,Motorbike,2,54,56,1,2
+FD-0000433,2025-05-13,20,Tuesday,0,0,Chennai,Metro,Suburban,Sunny,High,5481,South Indian,3.7,2,356,43,UPI,19,7,13329,32,4.9,Motorbike,0,56,57,1,
+FD-0000434,2026-01-02,23,Friday,0,0,Jaipur,Tier 2,Suburban,Foggy,Low,59,South Indian,4.3,2,235,31,Card,13,4.1,2373,31,4.4,Scooter,1,44,34,0,
+FD-0000435,2025-02-25,20,Tuesday,0,0,Bengaluru,Metro,Suburban,Cloudy,Jam,102,North Indian,4.2,1,299,25,UPI,25,2.5,16725,26,4.6,Bicycle,0,40,60,1,
+FD-0000436,2026-05-09,21,Saturday,1,0,Bengaluru,Metro,Suburban,Rainy,Medium,62,Pizza,3.9,2,601,0,Wallet,23,7.8,13132,26,4.2,Motorbike,0,61,51,0,
+FD-0000437,2026-04-11,21,Saturday,1,0,Mumbai,Metro,Suburban,Sunny,Medium,1497,Healthy,3.7,1,324,17,Cash on delivery,15,0.5,10443,24,4.9,Scooter,1,30,36,1,
+FD-0000438,2026-02-25,19,Wednesday,0,0,Delhi,Metro,Outskirts,Sunny,Medium,278,South Indian,4.7,4,515,0,Card,18,7.7,15339,23,5,Scooter,0,58,55,0,
+FD-0000439,2026-02-24,20,Tuesday,0,0,Kolkata,Metro,Suburban,Sunny,Medium,278,Desserts,4.2,3,433,21,Wallet,13,1.5,4030,27,4.4,Motorbike,0,30,32,1,1
+FD-0000440,2025-05-06,16,Tuesday,0,0,Mumbai,Metro,Outskirts,Sunny,Low,3683,South Indian,4.6,4,377,31,UPI,19,4,550,18,4.7,Motorbike,0,44,47,1,3
+FD-0000441,2026-05-13,13,Wednesday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,1401,Chinese,3.9,4,731,0,UPI,21,4.9,7173,29,4.8,Scooter,2,54,67,1,3
+FD-0000442,2025-03-30,13,Sunday,1,0,Delhi,Metro,Suburban,Sunny,Medium,4560,South Indian,4.1,2,314,21,UPI,21,1.5,9625,30,4.4,Scooter,1,38,36,0,4
+FD-0000443,2026-03-08,20,Sunday,1,0,Delhi,Metro,Central,Cloudy,High,2012,North Indian,4.5,5,914,0,Cash on delivery,20,2.2,12982,26,4.7,Motorbike,1,40,42,1,3
+FD-0000444,2026-09-16,10,Wednesday,0,0,Lucknow,Tier 2,Suburban,Sunny,Medium,4706,North Indian,3.3,1,251,42,Wallet,14,6.7,19352,24,4.5,Motorbike,0,52,31,0,4
+FD-0000445,2026-01-08,15,Thursday,0,0,Lucknow,Tier 2,Suburban,Foggy,Medium,1811,Chinese,3.8,2,542,0,Cash on delivery,18,6.4,3804,25,4.8,Motorbike,0,53,41,0,
+FD-0000446,2026-03-01,13,Sunday,1,0,Kolkata,Metro,Outskirts,Sunny,Medium,873,Biryani,4.3,1,342,49,UPI,33,8.6,16768,26,4.4,Scooter,2,75,89,1,4
+FD-0000447,2026-07-04,4,Saturday,1,0,Bengaluru,Metro,Central,Rainy,Low,4715,South Indian,4.5,2,294,33,Card,13,4.6,12622,36,4.4,Scooter,1,46,47,1,
+FD-0000448,2025-04-04,21,Friday,0,0,Bengaluru,Metro,Central,Sunny,Medium,5339,Healthy,3.8,2,730,0,UPI,18,4.1,7989,38,4.3,Motorbike,1,46,44,0,
+FD-0000449,2026-03-24,14,Tuesday,0,0,Mumbai,Metro,Central,Windy,High,3895,Pizza,3.8,2,441,33,Card,19,4.5,17997,20,4.8,Scooter,1,48,40,0,5
+FD-0000450,2025-09-13,21,Saturday,1,0,Jaipur,Tier 2,Central,Rainy,Low,818,Continental,4.2,2,570,0,Cash on delivery,25,3.4,10192,25,4.8,Electric scooter,1,47,44,0,3
+FD-0000451,2026-06-08,8,Monday,0,0,Ahmedabad,Tier 1,Central,Rainy,Medium,1379,Pizza,4.7,2,752,0,UPI,21,6,14034,29,4.6,Electric scooter,0,52,49,0,5
+FD-0000452,2026-01-17,18,Saturday,1,0,Delhi,Metro,Central,Windy,High,781,Desserts,3.5,5,471,39,UPI,7,6,6011,27,4.5,Electric scooter,1,48,49,1,2
+FD-0000453,2025-10-10,22,Friday,0,0,Chennai,Metro,Suburban,Sunny,Medium,477,Desserts,4.5,2,460,26,Card,10,2.8,10517,29,4.5,Scooter,1,37,27,0,
+FD-0000454,2025-07-28,19,Monday,0,0,Bengaluru,Metro,Outskirts,Sunny,Jam,2473,Burgers,4.3,2,371,38,Wallet,10,5.7,1586,32,4.3,Scooter,1,49,63,1,3
+FD-0000455,2026-05-28,20,Thursday,0,0,Delhi,Metro,Central,Sunny,High,4294,Biryani,4.1,3,1133,0,UPI,29,1.3,6494,31,4.5,Motorbike,1,41,38,0,
+FD-0000456,2026-08-23,14,Sunday,1,0,Bengaluru,Metro,Suburban,Rainy,Low,2444,Biryani,4,2,672,0,UPI,20,4.5,19130,31,4.3,Motorbike,0,46,46,0,5
+FD-0000457,2025-08-30,20,Saturday,1,0,Hyderabad,Metro,Suburban,Sunny,High,3239,Desserts,4.5,1,131,43,Wallet,12,7.1,16276,26,4.8,Motorbike,0,52,52,0,3
+FD-0000458,2025-08-21,21,Thursday,0,0,Kolkata,Metro,Central,Rainy,High,4366,Chinese,3.9,3,471,28,Card,16,3.3,2381,34,4.6,Scooter,1,42,37,0,
+FD-0000459,2025-07-20,19,Sunday,1,0,Chennai,Metro,Suburban,Cloudy,Medium,5626,South Indian,3.5,5,637,0,UPI,18,3.9,833,37,4.8,Motorbike,0,43,41,0,5
+FD-0000460,2025-05-20,18,Tuesday,0,0,Delhi,Metro,Central,Sunny,Medium,1825,Desserts,3.7,1,249,27,Wallet,5,2.9,4426,29,5,Bicycle,1,35,40,1,3
+FD-0000461,2025-03-09,14,Sunday,1,0,Mumbai,Metro,Suburban,Sunny,High,140,Burgers,4.8,4,532,0,UPI,16,3.8,9951,21,4,Electric scooter,0,41,44,1,1
+FD-0000462,2025-11-07,10,Friday,0,0,Lucknow,Tier 2,Central,Windy,Medium,3904,Biryani,3.7,6,1606,0,Card,26,1.4,2773,29,4.6,Scooter,2,43,59,1,5
+FD-0000463,2026-01-20,17,Tuesday,0,0,Mumbai,Metro,Central,Sunny,High,4598,North Indian,4.3,4,1119,0,Cash on delivery,22,4.4,18978,24,4.4,Scooter,0,47,45,0,
+FD-0000464,2026-09-27,20,Sunday,1,0,Lucknow,Tier 2,Suburban,Rainy,High,5874,Street Food,4.2,1,121,36,UPI,9,5.2,4392,18,4.5,Electric scooter,0,43,42,0,
+FD-0000465,2025-10-03,7,Friday,0,0,Chennai,Metro,Suburban,Windy,High,5988,Desserts,4.5,2,219,34,UPI,4,4.8,18994,33,4.4,Motorbike,0,39,20,0,
+FD-0000466,2026-06-15,20,Monday,0,0,Hyderabad,Metro,Suburban,Sunny,Medium,3346,North Indian,3.6,1,279,32,UPI,27,4.2,9598,27,4.7,Motorbike,1,51,47,0,4
+FD-0000467,2025-12-11,18,Thursday,0,0,Bengaluru,Metro,Central,Sunny,Jam,1360,Street Food,4.4,5,412,35,Cash on delivery,16,4.9,13661,32,4.1,Scooter,0,46,52,1,
+FD-0000468,2025-09-28,15,Sunday,1,0,Chennai,Metro,Suburban,Rainy,Low,167,Biryani,4.3,2,577,0,UPI,26,1.4,11136,20,4.7,Motorbike,0,37,45,1,4
+FD-0000469,2025-09-24,8,Wednesday,0,0,Ahmedabad,Tier 1,Suburban,Cloudy,High,930,Biryani,3.5,2,766,0,UPI,26,4.3,19550,25,4.7,Scooter,0,48,44,0,4
+FD-0000470,2025-01-11,9,Saturday,1,0,Chennai,Metro,Suburban,Sunny,Jam,2941,Pizza,4.3,2,603,0,UPI,19,4.6,11129,20,4.3,Scooter,0,46,39,0,5
+FD-0000471,2026-04-03,15,Friday,0,0,Ahmedabad,Tier 1,Outskirts,Sunny,Low,2029,South Indian,4,1,99,41,Card,8,6.5,15749,28,4.3,Electric scooter,0,48,30,0,5
+FD-0000472,2026-04-14,16,Tuesday,0,0,Chennai,Metro,Central,Cloudy,Medium,2567,Street Food,4.5,1,100,29,UPI,5,3.5,15336,24,4.6,Motorbike,2,40,45,1,
+FD-0000473,2025-04-14,12,Monday,0,0,Pune,Tier 1,Suburban,Cloudy,High,1665,South Indian,4.6,3,345,17,UPI,17,0.5,13240,29,4.7,Electric scooter,0,28,21,0,5
+FD-0000474,2026-08-08,18,Saturday,1,0,Mumbai,Metro,Outskirts,Rainy,Jam,1953,North Indian,3.8,2,345,52,Wallet,23,9.3,1601,22,4.5,Motorbike,0,67,87,1,
+FD-0000475,2026-09-12,10,Saturday,1,0,Chennai,Metro,Outskirts,Cloudy,Jam,570,Chinese,4.3,2,511,0,Wallet,14,1.5,13506,23,4.9,Electric scooter,0,31,33,1,4
+FD-0000476,2025-05-23,15,Friday,0,0,Delhi,Metro,Central,Sunny,Medium,3447,Chinese,3.5,2,556,0,UPI,12,5.9,3482,26,4.4,Motorbike,1,51,33,0,5
+FD-0000477,2026-03-06,7,Friday,0,0,Delhi,Metro,Suburban,Cloudy,Low,413,Desserts,3.8,2,512,0,UPI,9,4.5,2864,24,4.7,Scooter,0,40,29,0,
+FD-0000478,2026-02-26,8,Thursday,0,0,Kolkata,Metro,Central,Sunny,Medium,2378,South Indian,4.2,3,595,0,Wallet,19,1.8,12824,21,4.8,Scooter,1,38,44,1,3
+FD-0000479,2025-02-05,22,Wednesday,0,0,Kolkata,Metro,Central,Windy,Low,507,Continental,3.8,1,284,24,Wallet,21,2.3,14636,28,4.5,Scooter,1,41,33,0,
+FD-0000480,2026-09-26,2,Saturday,1,0,Hyderabad,Metro,Suburban,Stormy,Medium,2882,Burgers,4.8,4,728,0,Card,15,1.2,3911,26,4.4,Scooter,0,30,33,1,
+FD-0000481,2025-04-07,18,Monday,0,0,Delhi,Metro,Suburban,Sunny,High,4951,South Indian,4.4,2,364,17,Card,17,0.5,5122,22,4,Electric scooter,1,32,34,1,2
+FD-0000482,2025-02-18,12,Tuesday,0,0,Pune,Tier 1,Suburban,Windy,Low,5806,Chinese,4.6,3,421,35,UPI,14,4.9,5675,24,4.8,Motorbike,1,48,30,0,4
+FD-0000483,2025-08-07,16,Thursday,0,0,Pune,Tier 1,Central,Cloudy,Medium,2025,North Indian,3.9,3,557,0,UPI,17,3,5964,28,4.2,Motorbike,0,38,33,0,5
+FD-0000484,2026-04-10,10,Friday,0,0,Bengaluru,Metro,Suburban,Sunny,Low,4006,Pizza,3.6,2,464,17,UPI,17,0.5,3397,22,4.8,Motorbike,1,32,32,0,5
+FD-0000485,2026-07-11,21,Saturday,1,0,Kolkata,Metro,Central,Rainy,Medium,2407,Chinese,4.1,3,441,21,UPI,14,1.4,8594,26,4.9,Electric scooter,1,34,25,0,5
+FD-0000486,2025-08-18,11,Monday,0,0,Chennai,Metro,Central,Rainy,Low,147,Biryani,4.5,2,840,0,UPI,29,5.4,2288,24,4.3,Motorbike,0,54,54,0,
+FD-0000487,2025-06-29,17,Sunday,1,0,Ahmedabad,Tier 1,Central,Rainy,High,1705,Burgers,3.7,1,262,27,UPI,8,3.1,10204,28,3.9,Motorbike,0,34,20,0,5
+FD-0000488,2026-02-11,20,Wednesday,0,0,Hyderabad,Metro,Central,Sunny,High,3649,North Indian,3.7,2,478,20,UPI,19,1.2,18192,26,4.3,Scooter,1,35,33,0,5
+FD-0000489,2025-09-25,12,Thursday,0,0,Chennai,Metro,Suburban,Stormy,High,4357,North Indian,3.7,1,228,33,UPI,23,4.4,7016,25,4.6,Motorbike,0,47,61,1,
+FD-0000490,2025-08-01,20,Friday,0,0,Pune,Tier 1,Central,Rainy,Medium,5907,Street Food,4.2,2,281,33,Card,12,4.4,13663,20,4.4,Scooter,0,42,34,0,5
+FD-0000491,2026-04-05,12,Sunday,1,0,Pune,Tier 1,Central,Sunny,High,4253,South Indian,4.1,2,209,41,UPI,12,6.4,14129,28,4.5,Scooter,0,50,46,0,
+FD-0000492,2026-07-31,21,Friday,0,0,Mumbai,Metro,Suburban,Rainy,High,1068,North Indian,3.6,1,194,25,Wallet,16,2.5,19153,22,4.5,Motorbike,0,36,39,1,
+FD-0000493,2025-08-27,16,Wednesday,0,0,Bengaluru,Metro,Central,Cloudy,Low,5965,Pizza,4.5,1,394,29,Cash on delivery,20,3.6,4437,28,5,Motorbike,1,45,34,0,5
+FD-0000494,2026-06-02,20,Tuesday,0,0,Mumbai,Metro,Suburban,Stormy,Jam,2902,Burgers,3.9,2,519,0,Wallet,18,7.3,5503,24,4.5,Scooter,0,56,80,1,
+FD-0000495,2025-01-29,10,Wednesday,0,0,Delhi,Metro,Suburban,Sunny,Medium,2323,North Indian,3.9,1,177,21,Wallet,12,1.6,19992,33,4.4,Scooter,0,30,19,0,
+FD-0000496,2025-01-26,13,Sunday,1,0,Hyderabad,Metro,Suburban,Sunny,Medium,4296,South Indian,4.6,1,139,29,UPI,13,3.6,17086,25,4.2,Scooter,1,42,45,1,
+FD-0000497,2025-08-11,9,Monday,0,0,Mumbai,Metro,Suburban,Cloudy,Jam,5298,South Indian,4.4,3,660,0,UPI,10,4.9,6248,28,4.6,Motorbike,0,43,37,0,4
+FD-0000498,2025-08-09,9,Saturday,1,0,Ahmedabad,Tier 1,Suburban,Cloudy,High,4389,North Indian,3.8,1,285,35,Card,12,4.9,13602,27,4.2,Motorbike,0,44,44,0,4
+FD-0000499,2026-05-01,20,Friday,0,0,Bengaluru,Metro,Central,Cloudy,Medium,286,Street Food,3.7,3,154,27,UPI,13,3,8192,32,3.9,Scooter,0,36,35,0,5
+FD-0000500,2026-01-07,15,Wednesday,0,0,Kolkata,Metro,Central,Sunny,Medium,5957,Biryani,4.1,1,298,32,UPI,29,4.2,11784,29,4.5,Motorbike,0,49,51,1,2
+FD-0000501,2025-02-12,21,Wednesday,0,0,Ahmedabad,Tier 1,Suburban,Sunny,High,4715,South Indian,4.5,1,190,36,UPI,15,5.3,10116,34,4.4,Scooter,0,47,45,0,
+FD-0000502,2026-07-24,12,Friday,0,0,Delhi,Metro,Suburban,Cloudy,Low,5366,South Indian,4.2,1,131,20,UPI,15,1.2,7870,18,4.3,Motorbike,1,33,36,1,
+FD-0000503,2025-05-07,19,Wednesday,0,0,Ahmedabad,Tier 1,Suburban,Cloudy,Medium,30,Chinese,4.2,2,476,38,UPI,11,5.7,13984,22,5,Electric scooter,1,49,44,0,4
+FD-0000504,2026-05-31,17,Sunday,1,0,Ahmedabad,Tier 1,Outskirts,Sunny,Medium,1619,North Indian,3.7,6,1589,0,Wallet,21,3.5,15923,24,4.4,Motorbike,0,42,37,0,
+FD-0000505,2026-03-07,19,Saturday,1,0,Ahmedabad,Tier 1,Suburban,Cloudy,High,1580,Desserts,3.1,3,723,0,Wallet,10,5.5,18845,26,4.5,Motorbike,1,48,33,0,
+FD-0000506,2025-03-11,17,Tuesday,0,0,Chennai,Metro,Suburban,Cloudy,Medium,1465,South Indian,3.5,1,187,25,Cash on delivery,12,2.5,8087,33,4.5,Scooter,0,34,20,0,5
+FD-0000507,2025-05-16,11,Friday,0,0,Delhi,Metro,Central,Cloudy,Low,3336,Healthy,4.1,1,324,29,UPI,14,3.5,1742,32,4.5,Bicycle,0,39,24,0,4
+FD-0000508,2026-04-30,13,Thursday,0,0,Chennai,Metro,Suburban,Rainy,Low,5153,Pizza,4.5,4,855,0,Cash on delivery,23,2.7,8327,28,4.6,Motorbike,0,40,40,0,
+FD-0000509,2026-04-12,12,Sunday,1,0,Hyderabad,Metro,Central,Sunny,High,3580,South Indian,4.2,1,207,33,UPI,14,4.5,13344,31,4.1,Motorbike,0,43,31,0,
+FD-0000510,2025-12-02,12,Tuesday,0,0,Kolkata,Metro,Suburban,Sunny,Medium,1177,Continental,4.3,4,1774,0,Card,24,1.4,10769,21,4,Electric scooter,1,39,45,1,2
+FD-0000511,2026-02-07,21,Saturday,1,0,Chennai,Metro,Outskirts,Cloudy,High,3548,North Indian,3.5,2,636,0,Card,19,5,12603,18,4.3,Electric scooter,0,48,54,1,1
+FD-0000512,2025-07-11,9,Friday,0,0,Chennai,Metro,Suburban,Cloudy,High,4387,North Indian,4.4,1,277,32,Card,16,4.2,18027,31,4.6,Electric scooter,0,43,42,0,4
+FD-0000513,2025-01-07,23,Tuesday,0,0,Kolkata,Metro,Central,Sunny,Medium,4639,Street Food,3.8,1,118,31,UPI,10,4,2383,36,4.5,Motorbike,1,42,40,0,
+FD-0000514,2025-03-09,13,Sunday,1,0,Delhi,Metro,Central,Cloudy,Low,5957,Biryani,4.3,1,323,47,UPI,28,7.9,10857,34,4.9,Motorbike,0,64,45,0,3
+FD-0000515,2026-06-17,12,Wednesday,0,0,Chennai,Metro,Central,Stormy,High,5254,Biryani,4.2,3,826,0,UPI,25,6.9,15727,24,4.2,Motorbike,0,58,66,1,3
+FD-0000516,2026-01-22,12,Thursday,0,0,Lucknow,Tier 2,Outskirts,Sunny,Low,5473,Biryani,3.4,4,1292,0,UPI,27,3.1,2729,24,4.9,Electric scooter,0,44,36,0,5
+FD-0000517,2026-02-18,19,Wednesday,0,0,Bengaluru,Metro,Suburban,Sunny,High,1601,North Indian,4.1,1,217,19,Cash on delivery,21,0.9,6633,28,4.6,Bicycle,0,32,28,0,
+FD-0000518,2025-02-23,13,Sunday,1,0,Mumbai,Metro,Outskirts,Sunny,Medium,4243,Biryani,4.2,5,1251,0,UPI,32,2.9,14258,21,4.3,Motorbike,0,46,45,0,5
+FD-0000519,2025-08-22,17,Friday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,444,South Indian,3.9,1,117,21,Card,17,1.6,16879,24,4.9,Electric scooter,1,36,30,0,
+FD-0000520,2026-07-24,7,Friday,0,0,Mumbai,Metro,Suburban,Rainy,Low,5580,South Indian,4.3,1,155,38,UPI,13,5.7,574,28,4.6,Motorbike,0,47,37,0,5
+FD-0000521,2025-08-04,14,Monday,0,0,Jaipur,Tier 2,Central,Stormy,High,3175,Pizza,3.9,2,766,0,Cash on delivery,21,1.8,11769,28,3.9,Scooter,1,39,39,0,5
+FD-0000522,2026-07-26,14,Sunday,1,0,Hyderabad,Metro,Suburban,Stormy,Low,1368,Chinese,3.8,3,534,0,UPI,19,4.5,19965,18,3.9,Motorbike,0,46,39,0,
+FD-0000523,2026-07-05,11,Sunday,1,0,Hyderabad,Metro,Outskirts,Rainy,Medium,5503,Biryani,4.6,4,1303,0,UPI,20,4.9,17981,19,4.3,Scooter,0,48,52,1,5
+FD-0000524,2025-06-15,18,Sunday,1,0,Jaipur,Tier 2,Suburban,Rainy,Medium,653,North Indian,4.3,2,393,19,Wallet,18,1,18437,35,4.4,Scooter,0,31,29,0,5
+FD-0000525,2025-08-18,11,Monday,0,0,Mumbai,Metro,Central,Sunny,Medium,1794,Pizza,4.6,1,187,35,Cash on delivery,15,5.1,6378,32,4.2,Motorbike,0,46,47,1,2
+FD-0000526,2025-10-10,22,Friday,0,0,Delhi,Metro,Suburban,Windy,Medium,3454,Chinese,3.9,2,306,40,UPI,18,6.3,7077,26,4.2,Scooter,0,52,38,0,5
+FD-0000527,2025-08-03,13,Sunday,1,0,Bengaluru,Metro,Central,Rainy,Medium,3111,South Indian,4.1,2,288,23,Wallet,13,2.1,7198,22,4.5,Motorbike,0,33,24,0,
+FD-0000528,2026-04-15,17,Wednesday,0,0,Pune,Tier 1,Suburban,Sunny,High,1820,Healthy,3.9,1,300,17,Card,17,0.5,19978,26,4.7,Scooter,1,32,25,0,
+FD-0000529,2026-03-08,12,Sunday,1,0,Pune,Tier 1,Suburban,Sunny,Low,2919,Continental,4.8,5,1890,0,UPI,18,3.2,16291,19,4.5,Motorbike,1,43,48,1,2
+FD-0000530,2025-05-21,15,Wednesday,0,0,Bengaluru,Metro,Suburban,Sunny,Low,1935,Biryani,3.2,2,495,31,UPI,20,4.1,6128,33,4.6,Motorbike,0,44,31,0,
+FD-0000531,2025-04-30,13,Wednesday,0,0,Hyderabad,Metro,Suburban,Cloudy,Medium,2022,North Indian,4.6,1,170,23,Cash on delivery,27,1.9,11185,29,4.6,Motorbike,1,42,53,1,3
+FD-0000532,2026-06-10,17,Wednesday,0,0,Chennai,Metro,Central,Rainy,Medium,5090,Pizza,4.1,3,1287,0,Cash on delivery,16,4.4,16891,26,4.4,Motorbike,0,44,48,1,2
+FD-0000533,2025-06-26,13,Thursday,0,0,Bengaluru,Metro,Suburban,Sunny,Medium,5004,Healthy,3.8,1,373,27,UPI,14,3.1,19293,23,4.4,Motorbike,0,37,32,0,
+FD-0000534,2025-12-28,20,Sunday,1,0,Bengaluru,Metro,Suburban,Windy,High,3371,North Indian,4,1,290,36,Cash on delivery,22,5.2,2836,34,4.4,Scooter,0,50,57,1,
+FD-0000535,2025-06-01,21,Sunday,1,0,Kolkata,Metro,Central,Cloudy,Jam,357,Pizza,4.9,1,221,25,UPI,18,2.5,4153,33,4.4,Motorbike,1,40,38,0,
+FD-0000536,2026-05-02,13,Saturday,1,0,Chennai,Metro,Suburban,Rainy,High,3806,Biryani,3.8,3,824,0,Wallet,30,6.3,14565,25,4.5,Electric scooter,0,58,74,1,2
+FD-0000537,2026-05-05,16,Tuesday,0,0,Mumbai,Metro,Outskirts,Sunny,Medium,4836,Continental,4.2,5,2063,0,Cash on delivery,22,6.6,1095,31,4.8,Motorbike,1,58,54,0,4
+FD-0000538,2025-10-01,22,Wednesday,0,1,Pune,Tier 1,Central,Cloudy,Medium,3392,Street Food,4.1,2,293,31,UPI,20,4.1,5025,30,4.2,Motorbike,1,47,57,1,
+FD-0000539,2026-05-19,19,Tuesday,0,0,Mumbai,Metro,Central,Rainy,High,3360,Chinese,4.5,1,195,41,Cash on delivery,17,6.5,14347,22,5,Scooter,0,52,60,1,2
+FD-0000540,2026-09-27,13,Sunday,1,0,Bengaluru,Metro,Outskirts,Sunny,Medium,1103,Burgers,4.4,3,661,0,Cash on delivery,16,5.2,6553,23,4.2,Scooter,2,53,67,1,
+FD-0000541,2025-07-30,14,Wednesday,0,0,Bengaluru,Metro,Outskirts,Stormy,Medium,3741,Pizza,3.9,2,663,0,UPI,17,8.3,7037,25,4.8,Motorbike,0,60,56,0,5
+FD-0000542,2025-07-04,22,Friday,0,0,Bengaluru,Metro,Central,Rainy,High,3138,Biryani,4.2,1,333,50,Card,30,8.8,7074,37,4.1,Scooter,2,74,107,1,2
+FD-0000543,2025-03-22,13,Saturday,1,0,Chennai,Metro,Central,Sunny,Medium,5008,Burgers,3.6,3,430,26,UPI,17,2.8,13991,31,4.6,Scooter,0,38,31,0,
+FD-0000544,2026-02-27,13,Friday,0,0,Bengaluru,Metro,Suburban,Cloudy,Medium,4211,Chinese,4,3,539,0,UPI,15,6.5,3994,26,4.5,Motorbike,1,54,53,0,5
+FD-0000545,2026-06-02,14,Tuesday,0,0,Lucknow,Tier 2,Suburban,Rainy,Medium,5357,North Indian,3.8,5,1375,0,UPI,21,5.7,1072,34,4.7,Scooter,0,51,47,0,5
+FD-0000546,2026-03-21,18,Saturday,1,0,Delhi,Metro,Suburban,Rainy,High,3016,South Indian,3.8,2,305,31,Wallet,9,4.1,6525,24,4.8,Motorbike,2,45,38,0,4
+FD-0000547,2026-04-05,16,Sunday,1,0,Bengaluru,Metro,Central,Sunny,High,1165,South Indian,4.7,2,198,29,Wallet,11,3.6,1394,27,4.8,Motorbike,0,38,28,0,4
+FD-0000548,2025-11-20,18,Thursday,0,0,Bengaluru,Metro,Suburban,Sunny,High,5805,North Indian,4.5,1,335,32,UPI,22,4.3,13114,32,4.6,Motorbike,0,46,49,1,2
+FD-0000549,2026-04-06,12,Monday,0,0,Chennai,Metro,Central,Sunny,Low,1991,Desserts,4.3,4,535,0,Wallet,13,2.9,3533,20,4,Electric scooter,1,39,35,0,
+FD-0000550,2025-10-09,20,Thursday,0,0,Chennai,Metro,Suburban,Sunny,High,4227,North Indian,3.9,2,421,30,Card,23,3.8,17872,32,4.1,Motorbike,0,45,42,0,5
+FD-0000551,2026-01-16,10,Friday,0,0,Mumbai,Metro,Outskirts,Sunny,Jam,4388,South Indian,4.6,3,350,59,Card,13,11.1,2951,24,4.3,Scooter,0,69,93,1,
+FD-0000552,2025-10-17,15,Friday,0,0,Delhi,Metro,Outskirts,Sunny,Medium,5062,Continental,4,2,948,0,Wallet,14,3.8,9665,18,5,Electric scooter,0,40,40,0,
+FD-0000553,2025-05-27,23,Tuesday,0,0,Hyderabad,Metro,Suburban,Sunny,Low,3336,South Indian,3.9,3,637,0,UPI,18,5.6,7423,29,4.4,Motorbike,1,52,39,0,
+FD-0000554,2026-01-13,13,Tuesday,0,0,Ahmedabad,Tier 1,Central,Sunny,Medium,5863,Healthy,3.5,1,352,31,UPI,17,4,18404,35,4.2,Motorbike,1,46,38,0,4
+FD-0000555,2026-04-16,8,Thursday,0,0,Bengaluru,Metro,Central,Sunny,Medium,1471,Biryani,4.2,2,820,0,Card,31,3.5,19805,22,4.3,Electric scooter,0,48,54,1,3
+FD-0000556,2026-08-09,19,Sunday,1,0,Bengaluru,Metro,Central,Stormy,High,3279,Burgers,4.5,2,507,0,UPI,14,4.1,10488,23,4.8,Motorbike,0,41,44,1,3
+FD-0000557,2025-09-19,12,Friday,0,0,Bengaluru,Metro,Central,Rainy,High,887,Healthy,4.8,1,313,31,UPI,10,4.1,1338,27,4.2,Motorbike,0,39,43,1,3
+FD-0000558,2026-07-20,13,Monday,0,0,Kolkata,Metro,Outskirts,Stormy,Medium,5557,Pizza,4.6,5,1281,0,Wallet,17,8.7,17126,32,4.6,Motorbike,0,61,68,1,4
+FD-0000559,2025-06-17,19,Tuesday,0,0,Bengaluru,Metro,Outskirts,Rainy,High,5972,Street Food,4,4,503,0,UPI,12,1.3,2213,30,4,Motorbike,0,29,30,1,3
+FD-0000560,2026-07-29,22,Wednesday,0,0,Bengaluru,Metro,Central,Rainy,Low,791,Biryani,4,2,512,0,UPI,19,1.4,2331,31,4.1,Motorbike,0,33,22,0,
+FD-0000561,2026-07-28,18,Tuesday,0,0,Hyderabad,Metro,Central,Rainy,High,1491,South Indian,4,2,346,18,UPI,12,0.8,14238,25,4.9,Scooter,0,27,15,0,5
+FD-0000562,2026-01-24,21,Saturday,1,0,Hyderabad,Metro,Suburban,Sunny,High,2097,Chinese,4.4,1,282,26,Wallet,20,2.7,19572,27,4.7,Electric scooter,0,39,35,0,5
+FD-0000563,2026-01-14,13,Wednesday,0,0,Jaipur,Tier 2,Suburban,Cloudy,High,4310,South Indian,4,1,219,28,UPI,19,3.3,7531,26,4.7,Motorbike,1,44,41,0,5
+FD-0000564,2025-04-18,19,Friday,0,0,Lucknow,Tier 2,Suburban,Sunny,Low,3704,Chinese,4.3,1,263,19,Wallet,11,1,13045,33,4.8,Electric scooter,0,28,25,0,4
+FD-0000565,2025-06-03,16,Tuesday,0,0,Pune,Tier 1,Suburban,Sunny,Medium,3754,Burgers,4.7,4,569,0,Card,13,3.6,18406,19,4.7,Motorbike,0,39,35,0,
+FD-0000566,2025-10-01,22,Wednesday,0,1,Bengaluru,Metro,Central,Sunny,Medium,2196,Pizza,4.9,2,732,0,Card,21,4.3,16175,31,4.6,Electric scooter,0,46,37,0,5
+FD-0000567,2026-09-26,13,Saturday,1,0,Delhi,Metro,Suburban,Rainy,High,2013,North Indian,4,2,604,0,Wallet,24,3.4,11440,34,4.2,Electric scooter,0,44,57,1,3
+FD-0000568,2025-12-27,21,Saturday,1,0,Kolkata,Metro,Central,Sunny,Medium,5064,North Indian,3.6,2,461,26,Cash on delivery,25,2.7,9087,30,4.4,Electric scooter,0,41,43,1,2
+FD-0000569,2026-04-23,14,Thursday,0,0,Chennai,Metro,Suburban,Sunny,Low,4838,Healthy,4,3,1143,0,Cash on delivery,13,5.4,4797,28,4.6,Electric scooter,0,46,30,0,
+FD-0000570,2025-10-08,22,Wednesday,0,0,Ahmedabad,Tier 1,Suburban,Sunny,High,5793,Pizza,4,5,1287,0,Card,15,2.3,1813,20,4.6,Electric scooter,2,41,47,1,
+FD-0000571,2026-07-31,11,Friday,0,0,Delhi,Metro,Suburban,Cloudy,Medium,1743,Continental,3.8,3,1308,0,UPI,25,0.5,3773,23,4.7,Motorbike,0,32,36,1,
+FD-0000572,2025-01-26,20,Sunday,1,0,Pune,Tier 1,Suburban,Rainy,High,4258,Continental,4.6,4,1326,0,Cash on delivery,17,6.2,13955,32,4.8,Scooter,1,54,66,1,1
+FD-0000573,2026-06-04,21,Thursday,0,0,Delhi,Metro,Suburban,Cloudy,Medium,944,North Indian,4,1,226,24,UPI,28,2.2,7725,27,4.4,Motorbike,0,41,31,0,5
+FD-0000574,2026-01-20,19,Tuesday,0,0,Mumbai,Metro,Suburban,Sunny,High,2749,North Indian,4,1,243,22,UPI,22,1.8,8285,25,4.8,Motorbike,1,39,39,0,5
+FD-0000575,2025-10-28,13,Tuesday,0,0,Mumbai,Metro,Outskirts,Sunny,High,5238,Chinese,3.9,2,493,52,Wallet,22,9.3,4390,23,4.4,Scooter,1,69,75,1,1
+FD-0000576,2026-03-20,18,Friday,0,0,Hyderabad,Metro,Outskirts,Sunny,High,122,South Indian,3.8,1,90,35,UPI,13,5.1,2333,29,4.5,Scooter,1,48,51,1,5
+FD-0000577,2025-05-29,19,Thursday,0,0,Mumbai,Metro,Central,Rainy,Medium,5708,Pizza,4.1,2,417,24,UPI,15,2.3,6521,18,4.7,Motorbike,1,38,45,1,2
+FD-0000578,2026-08-22,16,Saturday,1,0,Jaipur,Tier 2,Suburban,Rainy,Low,3600,South Indian,4.4,4,776,0,UPI,15,5.8,1527,24,4.3,Motorbike,2,55,52,0,4
+FD-0000579,2026-04-05,13,Sunday,1,0,Delhi,Metro,Suburban,Sunny,Medium,5716,Pizza,3.6,1,346,26,Card,18,2.7,8496,28,4.7,Electric scooter,1,41,34,0,
+FD-0000580,2026-03-10,19,Tuesday,0,0,Lucknow,Tier 2,Suburban,Sunny,High,660,North Indian,4,6,1166,0,UPI,21,3.9,67,25,4.2,Bicycle,0,44,49,1,5
+FD-0000581,2026-07-20,14,Monday,0,0,Bengaluru,Metro,Suburban,Cloudy,Low,750,Biryani,4.9,1,337,17,UPI,18,0.5,15495,36,4.8,Motorbike,0,29,28,0,4
+FD-0000582,2026-08-20,20,Thursday,0,0,Bengaluru,Metro,Suburban,Sunny,Medium,422,Chinese,4.2,6,1506,0,Wallet,19,4.4,6550,24,5,Motorbike,1,48,50,1,4
+FD-0000583,2026-06-05,13,Friday,0,0,Hyderabad,Metro,Central,Rainy,Medium,4158,Biryani,3.6,2,543,0,Card,30,6.3,1817,33,4.7,Motorbike,0,58,54,0,
+FD-0000584,2025-10-01,20,Wednesday,0,1,Chennai,Metro,Suburban,Cloudy,High,3938,Biryani,4.3,2,659,0,UPI,40,6,7686,26,4.3,Motorbike,0,62,74,1,4
+FD-0000585,2025-04-08,20,Tuesday,0,0,Mumbai,Metro,Central,Windy,Jam,1303,Street Food,4.4,2,233,21,Cash on delivery,9,1.5,8442,21,4.9,Motorbike,0,28,20,0,4
+FD-0000586,2026-08-18,22,Tuesday,0,0,Kolkata,Metro,Suburban,Sunny,Medium,1114,Pizza,3.5,2,494,21,UPI,12,1.4,8421,23,4.5,Bicycle,1,33,39,1,4
+FD-0000587,2025-02-01,13,Saturday,1,0,Chennai,Metro,Central,Sunny,Low,3781,North Indian,4.9,1,254,40,Wallet,17,6.3,19674,25,5,Electric scooter,0,52,29,0,4
+FD-0000588,2025-12-15,19,Monday,0,0,Delhi,Metro,Outskirts,Sunny,Jam,5844,North Indian,3.9,5,1268,0,UPI,26,1.2,15616,26,4,Electric scooter,1,39,57,1,5
+FD-0000589,2025-10-26,14,Sunday,1,0,Pune,Tier 1,Suburban,Rainy,Medium,5974,North Indian,4.3,2,564,0,Wallet,21,4.5,8949,27,4.4,Electric scooter,2,52,69,1,2
+FD-0000590,2025-11-16,23,Sunday,1,0,Delhi,Metro,Outskirts,Sunny,Medium,2610,Pizza,4,2,661,0,UPI,14,4.8,18919,23,4.5,Motorbike,0,44,30,0,5
+FD-0000591,2026-05-20,9,Wednesday,0,0,Hyderabad,Metro,Outskirts,Sunny,Medium,3176,North Indian,3.6,2,470,37,Wallet,14,5.4,1353,30,4.6,Motorbike,1,50,53,1,
+FD-0000592,2026-03-18,22,Wednesday,0,0,Pune,Tier 1,Suburban,Sunny,Medium,4639,South Indian,3.8,2,267,29,UPI,18,3.5,7746,30,4.2,Motorbike,0,41,33,0,4
+FD-0000593,2025-05-26,6,Monday,0,0,Delhi,Metro,Suburban,Cloudy,Low,2143,Desserts,4.4,4,662,0,Wallet,7,4.1,16313,32,4.5,Scooter,1,41,18,0,5
+FD-0000594,2026-07-04,15,Saturday,1,0,Hyderabad,Metro,Suburban,Rainy,Medium,2508,North Indian,3.6,1,295,30,UPI,19,3.8,4862,28,4.4,Scooter,0,43,49,1,
+FD-0000595,2025-04-27,21,Sunday,1,0,Kolkata,Metro,Suburban,Sunny,High,5470,Chinese,4.3,1,278,31,UPI,18,4,931,28,4.7,Motorbike,0,43,38,0,
+FD-0000596,2025-11-29,22,Saturday,1,0,Ahmedabad,Tier 1,Outskirts,Windy,Low,81,Street Food,4.1,1,112,49,UPI,9,8.6,12597,30,4.6,Motorbike,0,57,34,0,5
+FD-0000597,2026-09-15,23,Tuesday,0,0,Bengaluru,Metro,Outskirts,Stormy,Low,2179,Continental,4.5,5,1786,0,UPI,16,5.1,4856,23,4.2,Motorbike,1,49,47,0,5
+FD-0000598,2026-04-27,13,Monday,0,0,Hyderabad,Metro,Suburban,Rainy,High,1297,Continental,3.5,2,1011,0,Card,21,0.6,12454,27,4.5,Electric scooter,1,34,32,0,5
+FD-0000599,2025-02-07,17,Friday,0,0,Mumbai,Metro,Outskirts,Sunny,Low,4594,North Indian,3.6,4,742,0,UPI,25,4.1,1810,25,4.8,Motorbike,0,47,47,0,
+FD-0000600,2025-08-14,13,Thursday,0,0,Chennai,Metro,Outskirts,Rainy,High,4290,North Indian,4.2,3,754,0,UPI,29,4.5,721,44,4.2,Motorbike,2,56,74,1,2
+FD-0000601,2025-05-22,18,Thursday,0,0,Kolkata,Metro,Outskirts,Sunny,Low,455,North Indian,4,3,578,0,Card,15,7.2,5087,33,4.6,Scooter,1,57,53,0,4
+FD-0000602,2025-07-24,11,Thursday,0,0,Mumbai,Metro,Outskirts,Cloudy,Medium,4335,North Indian,4.3,1,303,36,UPI,15,5.3,6443,29,4.2,Electric scooter,0,47,43,0,
+FD-0000603,2025-09-04,19,Thursday,0,0,Ahmedabad,Tier 1,Central,Rainy,Jam,786,North Indian,4.9,1,324,45,UPI,12,7.5,5468,24,4.4,Motorbike,0,54,62,1,3
+FD-0000604,2025-02-23,11,Sunday,1,0,Ahmedabad,Tier 1,Central,Sunny,Medium,4116,Street Food,4.1,3,440,28,Cash on delivery,13,3.2,5359,21,4.5,Motorbike,0,37,34,0,4
+FD-0000605,2026-04-02,19,Thursday,0,0,Bengaluru,Metro,Outskirts,Sunny,High,3692,Continental,4,2,695,0,Card,22,11.6,592,23,4.3,Scooter,1,78,94,1,3
+FD-0000606,2025-11-04,9,Tuesday,0,0,Pune,Tier 1,Suburban,Windy,High,4793,Biryani,4.1,2,696,0,Cash on delivery,20,1.1,12528,29,4.8,Motorbike,0,32,25,0,5
+FD-0000607,2026-06-23,18,Tuesday,0,0,Kolkata,Metro,Suburban,Cloudy,Low,2276,South Indian,4.6,1,92,27,Card,12,3.1,8892,30,4.4,Motorbike,2,42,28,0,4
+FD-0000608,2025-08-07,17,Thursday,0,0,Chennai,Metro,Suburban,Stormy,Low,2829,Street Food,4.2,3,171,21,Cash on delivery,9,1.6,19739,37,4.7,Motorbike,1,32,33,1,5
+FD-0000609,2025-06-28,8,Saturday,1,0,Lucknow,Tier 2,Central,Rainy,Low,4297,North Indian,4.4,4,1347,0,Cash on delivery,21,2.9,10477,23,4.7,Scooter,0,40,43,1,1
+FD-0000610,2025-05-03,10,Saturday,1,0,Hyderabad,Metro,Suburban,Sunny,Jam,4570,Pizza,4.9,3,948,0,UPI,13,4.2,7762,27,4.3,Electric scooter,0,41,35,0,
+FD-0000611,2025-09-13,3,Saturday,1,0,Hyderabad,Metro,Central,Cloudy,Low,4055,Chinese,4.5,1,165,20,UPI,14,1.3,41,28,4.7,Motorbike,0,30,21,0,4
+FD-0000612,2026-03-27,21,Friday,0,0,Chennai,Metro,Suburban,Sunny,Jam,5330,South Indian,4.5,2,320,30,Wallet,22,3.7,19458,32,4.6,Scooter,0,44,44,0,5
+FD-0000613,2026-05-18,20,Monday,0,0,Bengaluru,Metro,Central,Rainy,Low,1084,Chinese,4.7,1,293,37,Wallet,20,5.5,12513,30,4.4,Electric scooter,2,56,53,0,
+FD-0000614,2026-03-06,15,Friday,0,0,Mumbai,Metro,Suburban,Sunny,Low,1736,Burgers,3.2,1,253,35,Cash on delivery,9,4.9,14576,26,4.9,Motorbike,0,42,21,0,
+FD-0000615,2026-08-03,20,Monday,0,0,Chennai,Metro,Central,Rainy,Medium,2852,Biryani,3.6,2,682,0,UPI,23,6.1,7428,27,4.2,Motorbike,0,54,42,0,
+FD-0000616,2025-04-19,17,Saturday,1,0,Kolkata,Metro,Central,Cloudy,Medium,1156,North Indian,3.7,1,259,39,UPI,21,6,9332,24,4.3,Electric scooter,0,52,49,0,5
+FD-0000617,2026-09-22,10,Tuesday,0,0,Hyderabad,Metro,Suburban,Rainy,High,2252,North Indian,4.9,4,1229,0,Card,15,0.5,17224,30,5,Scooter,0,28,18,0,3
+FD-0000618,2026-06-02,18,Tuesday,0,0,Bengaluru,Metro,Suburban,Rainy,High,5498,Biryani,4.4,2,565,0,Wallet,28,3.2,13697,28,4.7,Motorbike,1,48,58,1,5
+FD-0000619,2026-06-13,1,Saturday,1,0,Mumbai,Metro,Central,Rainy,Low,1003,South Indian,3.6,2,417,18,UPI,14,0.8,16120,32,4.2,Motorbike,1,31,35,1,1
+FD-0000620,2026-03-27,12,Friday,0,0,Bengaluru,Metro,Suburban,Cloudy,Low,465,Pizza,4.5,1,329,18,UPI,19,0.8,16790,37,4.4,Motorbike,0,31,28,0,5
+FD-0000621,2025-09-09,13,Tuesday,0,0,Pune,Tier 1,Central,Sunny,Medium,3613,Chinese,4.4,1,168,31,UPI,21,3.9,3147,32,4.8,Motorbike,0,44,27,0,3
+FD-0000622,2025-11-28,13,Friday,0,0,Bengaluru,Metro,Suburban,Sunny,Medium,1623,South Indian,3.5,2,227,29,UPI,17,3.6,12163,27,4.7,Bicycle,0,41,46,1,
+FD-0000623,2026-09-28,19,Monday,0,0,Mumbai,Metro,Outskirts,Rainy,Medium,2802,Healthy,4,1,255,43,Cash on delivery,10,7,9426,28,4.3,Scooter,0,51,57,1,4
+FD-0000624,2026-05-07,14,Thursday,0,0,Bengaluru,Metro,Suburban,Rainy,High,1321,North Indian,4,2,338,31,Wallet,19,4,3020,27,4.3,Bicycle,1,46,56,1,2
+FD-0000625,2025-02-03,15,Monday,0,0,Mumbai,Metro,Suburban,Cloudy,Medium,5423,Chinese,3.7,4,849,0,Card,15,5,9904,26,4.4,Motorbike,1,48,39,0,
+FD-0000626,2026-08-24,10,Monday,0,0,Hyderabad,Metro,Outskirts,Cloudy,Jam,3369,North Indian,4.9,3,576,0,UPI,19,9,3371,22,4.2,Scooter,0,64,80,1,4
+FD-0000627,2026-07-05,22,Sunday,1,0,Mumbai,Metro,Central,Stormy,Medium,4011,Chinese,4,2,537,0,Card,14,8.9,16507,31,4,Motorbike,1,64,68,1,
+FD-0000628,2026-09-11,16,Friday,0,0,Delhi,Metro,Outskirts,Cloudy,Jam,2570,North Indian,3.8,2,597,0,Card,14,8.2,15044,25,4.7,Motorbike,0,58,56,0,4
+FD-0000629,2025-07-28,23,Monday,0,0,Hyderabad,Metro,Suburban,Sunny,Low,1061,Desserts,4.5,1,117,21,UPI,10,1.4,19866,32,4.4,Electric scooter,2,35,22,0,5
+FD-0000630,2026-08-05,20,Wednesday,0,0,Lucknow,Tier 2,Suburban,Rainy,Medium,5931,Street Food,4.2,6,424,29,Cash on delivery,13,3.5,11155,23,4.6,Bicycle,1,42,41,0,5
+FD-0000631,2025-04-07,13,Monday,0,0,Bengaluru,Metro,Suburban,Cloudy,Low,4883,Street Food,4.9,4,586,0,Wallet,15,6.7,623,32,4.8,Motorbike,1,55,35,0,4
+FD-0000632,2025-08-22,13,Friday,0,0,Jaipur,Tier 2,Outskirts,Cloudy,High,2292,Burgers,4.3,1,196,43,UPI,13,6.9,7056,36,4.8,Motorbike,0,52,51,0,
+FD-0000633,2026-02-13,19,Friday,0,0,Mumbai,Metro,Suburban,Sunny,High,3455,Biryani,3.8,1,225,27,Cash on delivery,22,2.9,16445,28,4.7,Motorbike,1,44,49,1,
+FD-0000634,2026-03-30,21,Monday,0,0,Hyderabad,Metro,Suburban,Windy,High,2046,South Indian,3.8,2,249,29,UPI,21,3.6,11922,36,4.5,Electric scooter,0,43,47,1,5
+FD-0000635,2026-08-29,20,Saturday,1,0,Kolkata,Metro,Outskirts,Rainy,High,5396,Healthy,4.8,2,627,0,UPI,20,7.6,9573,34,4.1,Motorbike,0,58,62,1,3
+FD-0000636,2026-01-06,21,Tuesday,0,0,Hyderabad,Metro,Suburban,Sunny,High,4884,North Indian,4.4,1,207,22,Wallet,21,1.7,2659,28,4.1,Motorbike,0,35,30,0,
+FD-0000637,2026-03-19,14,Thursday,0,0,Ahmedabad,Tier 1,Suburban,Sunny,Medium,1000,Healthy,4.2,4,1001,0,UPI,13,3.5,3157,30,4.7,Bicycle,0,38,28,0,
+FD-0000638,2026-03-01,11,Sunday,1,0,Chennai,Metro,Suburban,Cloudy,Low,5465,South Indian,3.9,4,531,0,Card,16,4,68,37,5,Scooter,0,42,23,0,4
+FD-0000639,2026-09-17,21,Thursday,0,0,Hyderabad,Metro,Suburban,Rainy,Low,3322,North Indian,3.8,1,304,35,UPI,20,4.9,2835,22,4.6,Scooter,0,48,51,1,4
+FD-0000640,2026-08-31,10,Monday,0,0,Delhi,Metro,Suburban,Sunny,Jam,5420,Biryani,4,2,799,0,UPI,18,2.2,4101,34,4.8,Motorbike,0,36,37,1,
+FD-0000641,2025-06-09,22,Monday,0,0,Delhi,Metro,Outskirts,Rainy,Jam,4468,South Indian,3.9,3,462,50,Card,19,8.7,18563,34,4.3,Scooter,0,62,99,1,5
+FD-0000642,2025-10-19,23,Sunday,1,1,Delhi,Metro,Suburban,Sunny,Medium,2741,Pizza,4.1,1,249,25,Wallet,21,2.6,2956,31,4.5,Bicycle,0,39,48,1,5
+FD-0000643,2025-01-06,14,Monday,0,0,Kolkata,Metro,Outskirts,Cloudy,Low,3606,North Indian,4.1,1,199,45,UPI,20,7.4,11785,25,4.3,Motorbike,0,58,38,0,5
+FD-0000644,2025-02-13,14,Thursday,0,0,Pune,Tier 1,Outskirts,Rainy,High,627,Desserts,4,1,193,50,UPI,4,8.7,8384,41,4.7,Motorbike,0,55,57,1,
+FD-0000645,2026-08-19,19,Wednesday,0,0,Chennai,Metro,Central,Rainy,High,5999,Healthy,4.7,1,306,34,UPI,14,4.8,1647,27,4.5,Motorbike,0,44,35,0,5
+FD-0000646,2026-09-01,16,Tuesday,0,0,Hyderabad,Metro,Outskirts,Cloudy,Low,1789,South Indian,4.1,2,253,26,UPI,9,2.7,5626,24,4.8,Motorbike,0,33,27,0,
+FD-0000647,2025-05-21,10,Wednesday,0,0,Delhi,Metro,Central,Sunny,High,5611,Chinese,4.9,1,220,28,UPI,11,3.2,3640,21,4.7,Motorbike,2,42,43,1,
+FD-0000648,2025-04-18,20,Friday,0,0,Kolkata,Metro,Outskirts,Cloudy,High,3907,North Indian,3.5,3,737,0,UPI,27,10.4,690,26,4.6,Motorbike,1,76,76,0,4
+FD-0000649,2026-08-25,15,Tuesday,0,0,Delhi,Metro,Outskirts,Rainy,Medium,3850,Pizza,4.5,1,409,68,UPI,13,13.2,13753,25,5,Scooter,0,77,74,0,4
+FD-0000650,2026-02-05,19,Thursday,0,0,Bengaluru,Metro,Central,Cloudy,High,2867,Continental,4,1,411,29,UPI,16,3.6,13212,30,4.9,Scooter,0,40,28,0,5
+FD-0000651,2026-02-15,21,Sunday,1,0,Jaipur,Tier 2,Outskirts,Sunny,High,3715,North Indian,4.1,3,608,0,UPI,17,3.6,11574,30,3.8,Scooter,2,47,55,1,3
+FD-0000652,2026-04-03,17,Friday,0,0,Ahmedabad,Tier 1,Central,Sunny,Low,3479,Biryani,4.5,3,843,0,UPI,22,4.8,12643,29,4.7,Scooter,0,48,45,0,
+FD-0000653,2025-04-15,20,Tuesday,0,0,Kolkata,Metro,Central,Sunny,Jam,3765,Healthy,4.2,2,628,0,Wallet,19,4.9,5151,28,4.7,Motorbike,2,53,51,0,5
+FD-0000654,2026-03-17,9,Tuesday,0,0,Hyderabad,Metro,Central,Windy,Medium,5101,North Indian,4.3,1,299,25,Cash on delivery,12,2.6,14444,32,4.4,Electric scooter,1,37,30,0,5
+FD-0000655,2026-06-18,18,Thursday,0,0,Bengaluru,Metro,Suburban,Cloudy,Medium,4372,North Indian,4.2,3,988,0,Cash on delivery,24,2.1,4948,30,4.8,Motorbike,1,41,45,1,1
+FD-0000656,2025-07-31,8,Thursday,0,0,Lucknow,Tier 2,Central,Sunny,High,505,Chinese,4.2,1,201,20,UPI,10,1.2,438,23,4.7,Scooter,0,28,29,1,3
+FD-0000657,2025-06-16,22,Monday,0,0,Lucknow,Tier 2,Outskirts,Sunny,Medium,3584,Chinese,3.6,1,269,37,UPI,15,5.6,907,28,4.4,Motorbike,0,48,36,0,4
+FD-0000658,2025-10-19,21,Sunday,1,1,Jaipur,Tier 2,Suburban,Windy,Jam,3843,Desserts,4.3,2,431,39,Wallet,18,6,19742,25,4.7,Electric scooter,0,51,61,1,3
+FD-0000659,2026-05-07,14,Thursday,0,0,Ahmedabad,Tier 1,Outskirts,Sunny,Low,4945,Chinese,4.6,4,738,0,Wallet,17,3.2,2604,34,4.2,Electric scooter,0,39,29,0,
+FD-0000660,2025-10-25,14,Saturday,1,0,Jaipur,Tier 2,Outskirts,Sunny,Medium,2856,Biryani,4.1,2,445,35,UPI,31,4.9,14090,31,4.7,Electric scooter,0,53,50,0,
+FD-0000661,2026-03-04,12,Wednesday,0,1,Mumbai,Metro,Central,Sunny,Medium,1673,Chinese,4.3,1,214,28,UPI,17,3.2,12327,25,5,Scooter,0,39,43,1,3
+FD-0000662,2026-03-19,22,Thursday,0,0,Mumbai,Metro,Suburban,Cloudy,Medium,2464,Chinese,4.2,1,167,31,UPI,17,3.9,17109,23,4.9,Motorbike,0,42,37,0,
+FD-0000663,2025-05-23,16,Friday,0,0,Bengaluru,Metro,Suburban,Sunny,Medium,4848,Chinese,4.1,5,739,0,UPI,16,3.2,8977,18,4.4,Motorbike,0,39,24,0,5
+FD-0000664,2025-02-04,21,Tuesday,0,0,Hyderabad,Metro,Suburban,Cloudy,High,4388,Biryani,4.3,4,1342,0,Cash on delivery,24,5.5,4861,35,4.5,Scooter,0,52,51,0,
+FD-0000665,2025-12-19,7,Friday,0,0,Ahmedabad,Tier 1,Suburban,Rainy,Low,689,Burgers,3.9,1,143,25,UPI,14,2.5,459,23,4.1,Motorbike,0,35,31,0,5
+FD-0000666,2025-01-17,22,Friday,0,0,Jaipur,Tier 2,Suburban,Sunny,Medium,4240,Desserts,4.6,1,124,25,Cash on delivery,5,2.5,2917,30,4.5,Motorbike,1,34,21,0,3
+FD-0000667,2025-07-21,22,Monday,0,0,Hyderabad,Metro,Central,Rainy,Low,1033,Continental,3.5,3,1084,0,UPI,16,4.8,16053,31,4.4,Motorbike,1,48,41,0,
+FD-0000668,2026-03-12,20,Thursday,0,0,Bengaluru,Metro,Central,Sunny,Low,3090,Burgers,3.9,3,731,0,UPI,15,2.7,12901,27,4.3,Motorbike,0,36,23,0,
+FD-0000669,2026-09-27,21,Sunday,1,0,Lucknow,Tier 2,Central,Cloudy,Jam,4722,North Indian,4.3,1,321,35,Wallet,21,5,7920,21,4.8,Motorbike,0,48,48,0,5
+FD-0000670,2026-01-03,22,Saturday,1,0,Chennai,Metro,Outskirts,Cloudy,High,3585,South Indian,3.8,3,305,22,UPI,12,1.8,5503,36,4.5,Bicycle,1,34,46,1,
+FD-0000671,2025-10-13,11,Monday,0,0,Mumbai,Metro,Central,Sunny,Medium,2940,Burgers,4,1,145,32,UPI,11,4.3,3924,24,4.5,Motorbike,1,44,34,0,
+FD-0000672,2026-07-05,20,Sunday,1,0,Ahmedabad,Tier 1,Suburban,Stormy,Medium,3881,North Indian,4.2,2,356,32,UPI,17,4.2,9869,19,4.6,Scooter,0,43,42,0,
+FD-0000673,2025-03-17,12,Monday,0,0,Delhi,Metro,Suburban,Sunny,Low,4279,Street Food,4.4,1,128,38,Wallet,13,5.8,12240,30,4.5,Motorbike,0,48,33,0,
+FD-0000674,2026-07-21,18,Tuesday,0,0,Mumbai,Metro,Suburban,Rainy,Jam,2599,Burgers,4,2,496,27,Card,15,3.1,14091,36,4.7,Scooter,1,41,44,1,3
+FD-0000675,2026-01-16,12,Friday,0,0,Lucknow,Tier 2,Suburban,Foggy,High,696,Pizza,3.4,1,296,38,UPI,19,5.7,12984,28,4.5,Motorbike,1,53,50,0,5
+FD-0000676,2025-05-20,17,Tuesday,0,0,Mumbai,Metro,Suburban,Sunny,Low,981,Biryani,4.3,5,1225,0,UPI,23,3,6837,31,4.9,Motorbike,1,44,45,1,1
+FD-0000677,2025-07-27,12,Sunday,1,0,Mumbai,Metro,Suburban,Cloudy,Low,3905,Chinese,3.9,1,180,37,UPI,17,5.6,16962,31,4.2,Motorbike,1,52,43,0,4
+FD-0000678,2026-01-04,20,Sunday,1,0,Kolkata,Metro,Outskirts,Cloudy,Medium,1450,Chinese,4.7,3,511,0,Cash on delivery,17,8,18104,25,4.3,Motorbike,0,58,60,1,
+FD-0000679,2026-06-21,13,Sunday,1,0,Bengaluru,Metro,Outskirts,Stormy,Medium,3828,Desserts,3.7,2,438,29,UPI,6,3.4,14495,29,4.8,Bicycle,0,35,42,1,
+FD-0000680,2025-10-12,15,Sunday,1,0,Bengaluru,Metro,Outskirts,Windy,Medium,5210,South Indian,4.3,2,252,54,Wallet,15,9.8,1103,26,4.2,Scooter,0,65,50,0,5
+FD-0000681,2026-09-28,15,Monday,0,0,Delhi,Metro,Central,Rainy,Medium,4089,Biryani,4.1,3,1014,0,UPI,31,2.3,18108,20,4.7,Bicycle,0,43,59,1,
+FD-0000682,2026-09-20,9,Sunday,1,0,Hyderabad,Metro,Suburban,Rainy,High,5464,Chinese,4.2,2,363,36,Card,17,5.3,19712,35,4.6,Scooter,1,51,57,1,
+FD-0000683,2025-05-13,13,Tuesday,0,0,Pune,Tier 1,Suburban,Cloudy,Medium,1552,South Indian,3.5,2,358,45,UPI,17,7.5,8931,35,4.6,Electric scooter,1,60,46,0,5
+FD-0000684,2025-07-10,14,Thursday,0,0,Pune,Tier 1,Central,Cloudy,High,3418,Burgers,4,2,271,23,Wallet,10,2.1,7732,23,4.6,Motorbike,0,31,18,0,
+FD-0000685,2026-06-17,17,Wednesday,0,0,Pune,Tier 1,Suburban,Rainy,Low,3019,South Indian,3.9,1,161,19,UPI,12,0.9,16836,29,4.7,Bicycle,1,31,37,1,1
+FD-0000686,2025-03-29,0,Saturday,1,0,Hyderabad,Metro,Suburban,Sunny,Low,2287,Desserts,4.1,2,255,21,Cash on delivery,8,1.4,8044,26,4.3,Motorbike,1,31,18,0,4
+FD-0000687,2026-02-18,14,Wednesday,0,0,Mumbai,Metro,Outskirts,Cloudy,Low,377,Biryani,4,1,407,24,UPI,21,2.3,10750,22,4.9,Scooter,2,44,58,1,4
+FD-0000688,2026-07-06,14,Monday,0,0,Bengaluru,Metro,Suburban,Stormy,Medium,576,South Indian,4.4,3,522,0,Wallet,17,6.4,4859,29,5,Motorbike,0,52,41,0,5
+FD-0000689,2026-01-26,12,Monday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,5005,North Indian,3.8,2,596,0,Wallet,24,3.9,6541,26,4.6,Motorbike,2,52,62,1,
+FD-0000690,2025-08-08,22,Friday,0,0,Lucknow,Tier 2,Outskirts,Rainy,High,2225,North Indian,3.6,3,844,0,UPI,17,6.6,12296,25,4.4,Motorbike,0,53,51,0,5
+FD-0000691,2025-12-10,14,Wednesday,0,0,Delhi,Metro,Central,Foggy,Low,4423,Pizza,4.4,1,413,33,Card,19,4.5,14211,33,4.5,Electric scooter,1,48,49,1,
+FD-0000692,2025-01-17,12,Friday,0,0,Chennai,Metro,Central,Cloudy,Low,4064,Pizza,3.8,3,636,0,UPI,18,8.1,19020,27,4.1,Scooter,0,59,46,0,
+FD-0000693,2026-02-06,12,Friday,0,0,Chennai,Metro,Suburban,Sunny,Low,1090,North Indian,4.4,1,211,23,UPI,14,2,9108,28,4.3,Scooter,0,33,18,0,5
+FD-0000694,2026-07-01,20,Wednesday,0,0,Chennai,Metro,Central,Stormy,High,7,Healthy,4,1,296,32,UPI,15,4.3,15246,33,4.5,Motorbike,0,43,46,1,
+FD-0000695,2026-04-24,21,Friday,0,0,Mumbai,Metro,Suburban,Sunny,High,5428,North Indian,3.6,2,362,33,UPI,27,4.5,7141,18,4.2,Motorbike,0,50,58,1,
+FD-0000696,2025-04-29,23,Tuesday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,3182,Continental,4.1,3,1332,0,UPI,20,5.2,19486,25,4.4,Motorbike,0,49,47,0,3
+FD-0000697,2025-03-27,10,Thursday,0,0,Delhi,Metro,Outskirts,Sunny,Medium,3823,South Indian,4,3,592,0,UPI,18,4.5,4910,34,5,Scooter,0,45,43,0,5
+FD-0000698,2025-03-21,18,Friday,0,0,Mumbai,Metro,Suburban,Sunny,High,837,South Indian,4.2,1,195,42,UPI,11,6.7,15034,23,4.3,Motorbike,1,53,48,0,4
+FD-0000699,2026-08-15,20,Saturday,1,1,Delhi,Metro,Outskirts,Cloudy,High,1319,Biryani,4.2,2,440,43,UPI,32,7.1,18856,29,4.3,Motorbike,1,65,89,1,4
+FD-0000700,2026-04-07,13,Tuesday,0,0,Delhi,Metro,Central,Sunny,Low,3519,South Indian,3.9,1,136,17,UPI,14,0.5,7546,28,4.2,Motorbike,0,27,22,0,3
+FD-0000701,2025-12-25,20,Thursday,0,0,Hyderabad,Metro,Outskirts,Cloudy,Medium,5988,North Indian,4.5,4,693,0,UPI,25,3.3,5238,29,4.1,Electric scooter,0,44,50,1,3
+FD-0000702,2026-08-17,13,Monday,0,0,Delhi,Metro,Suburban,Rainy,High,357,North Indian,4.3,3,627,0,UPI,26,3.5,9180,31,4.4,Motorbike,0,45,41,0,
+FD-0000703,2026-04-14,18,Tuesday,0,0,Hyderabad,Metro,Central,Sunny,High,3482,Pizza,3.8,1,263,23,UPI,12,2.1,19807,33,3.9,Electric scooter,0,32,33,1,2
+FD-0000704,2026-03-06,19,Friday,0,0,Hyderabad,Metro,Central,Sunny,Medium,1627,Chinese,4.2,5,1029,0,UPI,18,7.5,14920,24,4.6,Motorbike,0,57,45,0,
+FD-0000705,2026-03-29,21,Sunday,1,0,Delhi,Metro,Outskirts,Sunny,Low,835,South Indian,3.9,2,318,33,UPI,22,4.6,8534,19,4.7,Motorbike,0,47,46,0,
+FD-0000706,2026-08-19,12,Wednesday,0,0,Mumbai,Metro,Outskirts,Sunny,Medium,5306,Desserts,4.5,3,550,0,UPI,7,5.3,17112,29,4.6,Motorbike,1,46,37,0,5
+FD-0000707,2025-07-03,12,Thursday,0,0,Bengaluru,Metro,Central,Cloudy,High,5610,South Indian,3.9,1,130,36,UPI,17,5.3,18419,24,3.7,Scooter,0,48,46,0,5
+FD-0000708,2026-01-13,9,Tuesday,0,0,Kolkata,Metro,Suburban,Sunny,High,2083,North Indian,3.3,4,724,0,Card,21,2.1,15049,29,4.6,Scooter,0,37,40,1,3
+FD-0000709,2025-10-15,19,Wednesday,0,0,Mumbai,Metro,Outskirts,Sunny,Medium,1563,South Indian,4.3,2,304,52,Card,14,9.2,15840,29,4.1,Motorbike,0,62,48,0,3
+FD-0000710,2025-02-09,19,Sunday,1,0,Delhi,Metro,Suburban,Cloudy,Jam,5038,South Indian,4.5,2,317,31,Card,11,3.9,2637,29,4.8,Electric scooter,0,39,31,0,5
+FD-0000711,2025-05-02,11,Friday,0,0,Delhi,Metro,Suburban,Cloudy,Low,5196,Pizza,4.3,1,240,32,UPI,19,4.3,14029,25,4.8,Motorbike,0,45,36,0,
+FD-0000712,2025-04-04,21,Friday,0,0,Bengaluru,Metro,Suburban,Sunny,Jam,2079,Pizza,4.4,1,308,30,Cash on delivery,21,3.7,15952,26,4,Scooter,0,43,43,0,5
+FD-0000713,2025-09-02,21,Tuesday,0,0,Bengaluru,Metro,Central,Rainy,Medium,2345,North Indian,3.5,1,169,34,UPI,20,4.7,8548,25,4.2,Scooter,1,50,59,1,
+FD-0000714,2025-08-18,14,Monday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,1368,South Indian,4,3,475,37,UPI,13,5.5,10446,29,4.7,Scooter,0,46,40,0,
+FD-0000715,2026-05-25,15,Monday,0,0,Jaipur,Tier 2,Central,Sunny,Medium,236,South Indian,4.3,1,107,30,UPI,13,3.7,4572,30,4.5,Motorbike,0,39,30,0,4
+FD-0000716,2026-01-23,20,Friday,0,0,Delhi,Metro,Suburban,Cloudy,High,1437,South Indian,4.3,1,204,22,UPI,10,1.7,7146,25,4.5,Electric scooter,0,30,31,1,3
+FD-0000717,2026-08-29,14,Saturday,1,0,Chennai,Metro,Central,Cloudy,Low,2289,North Indian,3.9,2,656,0,UPI,23,6.1,12009,28,4.7,Motorbike,0,54,54,0,5
+FD-0000718,2025-12-24,21,Wednesday,0,0,Delhi,Metro,Suburban,Cloudy,Medium,728,South Indian,4.2,3,241,31,Card,16,4,9306,26,4.4,Motorbike,1,45,42,0,
+FD-0000719,2025-04-19,16,Saturday,1,0,Pune,Tier 1,Central,Sunny,High,3357,Continental,3.9,4,1777,0,UPI,17,2.3,10294,29,4.8,Electric scooter,0,36,30,0,
+FD-0000720,2026-07-23,15,Thursday,0,0,Pune,Tier 1,Central,Rainy,Medium,4683,Chinese,4.3,3,746,0,UPI,19,7.8,19330,20,4.5,Scooter,1,62,58,0,
+FD-0000721,2025-12-07,9,Sunday,1,0,Hyderabad,Metro,Central,Sunny,High,815,North Indian,4.5,3,681,0,Card,16,0.5,11827,31,4.5,Scooter,0,28,32,1,2
+FD-0000722,2025-08-18,17,Monday,0,0,Pune,Tier 1,Suburban,Cloudy,Low,3975,Chinese,3.9,3,702,0,UPI,21,7.9,1420,36,4.3,Motorbike,0,60,56,0,
+FD-0000723,2025-06-29,16,Sunday,1,0,Mumbai,Metro,Suburban,Rainy,Low,2861,North Indian,3.7,1,270,36,Cash on delivery,13,5.2,14684,19,4.7,Motorbike,1,48,37,0,
+FD-0000724,2026-05-19,12,Tuesday,0,0,Delhi,Metro,Central,Sunny,Medium,3179,South Indian,4.1,3,474,30,UPI,10,3.7,6132,32,4.4,Motorbike,0,38,28,0,
+FD-0000725,2025-02-23,20,Sunday,1,0,Chennai,Metro,Central,Sunny,High,4623,South Indian,4.1,2,167,35,UPI,15,5,18545,28,4.8,Electric scooter,0,46,50,1,
+FD-0000726,2026-08-03,20,Monday,0,0,Chennai,Metro,Suburban,Rainy,High,4776,Chinese,4.3,4,1049,0,UPI,23,1.7,12459,30,4.1,Bicycle,1,39,54,1,
+FD-0000727,2026-05-31,21,Sunday,1,0,Kolkata,Metro,Suburban,Cloudy,High,367,North Indian,4.2,1,251,39,UPI,19,6,13717,26,4.3,Motorbike,0,52,50,0,4
+FD-0000728,2025-05-28,19,Wednesday,0,0,Chennai,Metro,Central,Cloudy,Low,3018,Street Food,4.2,1,58,17,Wallet,9,0.5,12308,28,4.5,Electric scooter,0,24,20,0,3
+FD-0000729,2026-02-26,21,Thursday,0,0,Bengaluru,Metro,Central,Cloudy,Low,5266,Healthy,4.3,3,730,0,UPI,20,4,15629,35,4.6,Motorbike,1,47,47,0,
+FD-0000730,2025-06-17,10,Tuesday,0,0,Delhi,Metro,Central,Cloudy,Medium,2474,North Indian,3.6,3,746,0,UPI,21,6.6,8993,26,4.7,Motorbike,0,55,53,0,5
+FD-0000731,2025-09-04,22,Thursday,0,0,Bengaluru,Metro,Central,Rainy,Medium,4899,North Indian,4.2,2,397,17,UPI,19,0.5,10227,36,4.1,Motorbike,0,30,36,1,
+FD-0000732,2026-03-20,15,Friday,0,0,Pune,Tier 1,Suburban,Sunny,Medium,3100,Pizza,4.3,5,1946,0,Card,21,3.9,2686,26,4.7,Motorbike,0,44,43,0,5
+FD-0000733,2026-06-23,8,Tuesday,0,0,Pune,Tier 1,Central,Cloudy,Medium,1746,Pizza,4.5,3,918,0,Wallet,17,0.5,791,22,4.5,Scooter,2,34,36,1,1
+FD-0000734,2026-04-25,22,Saturday,1,0,Hyderabad,Metro,Central,Sunny,Low,3916,Chinese,3.9,4,874,0,UPI,17,3.7,262,33,4.4,Electric scooter,0,41,32,0,5
+FD-0000735,2026-08-24,19,Monday,0,0,Mumbai,Metro,Suburban,Sunny,High,5522,North Indian,3.5,4,790,0,UPI,15,2.3,8983,18,4.7,Scooter,1,38,24,0,
+FD-0000736,2026-04-30,12,Thursday,0,0,Mumbai,Metro,Central,Sunny,High,659,Desserts,3.4,1,120,33,UPI,10,4.6,17805,32,4.3,Motorbike,0,41,27,0,
+FD-0000737,2026-01-28,16,Wednesday,0,0,Hyderabad,Metro,Outskirts,Sunny,Medium,1643,Pizza,4.4,2,508,0,UPI,14,6.1,8327,29,4.4,Motorbike,0,49,36,0,5
+FD-0000738,2026-09-04,16,Friday,0,0,Delhi,Metro,Suburban,Rainy,Low,625,South Indian,4.4,3,454,38,UPI,11,5.7,2396,21,4.6,Scooter,0,46,36,0,5
+FD-0000739,2026-08-27,12,Thursday,0,0,Lucknow,Tier 2,Suburban,Rainy,High,5508,Desserts,4.3,6,783,0,Cash on delivery,14,0.8,17381,30,3.7,Motorbike,0,28,22,0,5
+FD-0000740,2025-06-14,13,Saturday,1,0,Chennai,Metro,Suburban,Rainy,Medium,4113,Chinese,4.7,2,283,22,Card,17,1.7,11476,31,4.7,Electric scooter,0,33,20,0,3
+FD-0000741,2025-03-09,21,Sunday,1,0,Chennai,Metro,Suburban,Sunny,Jam,216,Chinese,3.7,1,163,27,UPI,10,3,19049,24,4.7,Scooter,1,38,30,0,4
+FD-0000742,2025-06-25,8,Wednesday,0,0,Mumbai,Metro,Central,Cloudy,Medium,5053,Pizza,4.9,4,1027,0,Cash on delivery,17,3.1,16729,29,4.8,Scooter,0,39,31,0,5
+FD-0000743,2026-01-12,14,Monday,0,0,Chennai,Metro,Outskirts,Cloudy,Low,904,Burgers,3.6,3,565,0,Cash on delivery,14,5.6,6552,24,4.2,Scooter,0,47,29,0,5
+FD-0000744,2025-12-10,12,Wednesday,0,0,Hyderabad,Metro,Central,Sunny,High,712,Pizza,4,1,204,24,UPI,12,2.2,6511,27,4.6,Bicycle,1,36,34,0,5
+FD-0000745,2026-01-24,16,Saturday,1,0,Mumbai,Metro,Outskirts,Sunny,Medium,5933,North Indian,4.3,3,733,0,UPI,13,2.7,7085,26,4.6,Bicycle,0,35,37,1,3
+FD-0000746,2025-03-22,20,Saturday,1,0,Mumbai,Metro,Central,Sunny,High,5079,Pizza,3.7,3,1059,0,Cash on delivery,16,3.9,15696,25,4.5,Motorbike,0,42,41,0,5
+FD-0000747,2026-08-21,19,Friday,0,0,Bengaluru,Metro,Central,Cloudy,Medium,3772,Desserts,4.1,2,428,23,UPI,11,2,7074,25,4.8,Scooter,0,32,14,0,4
+FD-0000748,2026-07-27,19,Monday,0,0,Mumbai,Metro,Outskirts,Stormy,Medium,1225,Burgers,3.7,2,547,0,UPI,12,8.1,19401,21,4.1,Motorbike,0,56,47,0,4
+FD-0000749,2026-09-15,12,Tuesday,0,0,Pune,Tier 1,Suburban,Rainy,Low,5313,Chinese,4.5,2,370,37,Wallet,12,5.5,12450,36,4.7,Motorbike,0,46,26,0,5
+FD-0000750,2026-01-15,8,Thursday,0,0,Delhi,Metro,Suburban,Sunny,Low,4090,Desserts,4,1,117,36,Wallet,6,5.2,8202,18,4.8,Scooter,0,42,20,0,5
+FD-0000751,2026-01-24,21,Saturday,1,0,Mumbai,Metro,Outskirts,Sunny,Medium,757,Biryani,4.2,5,1953,0,UPI,27,3.5,2731,38,4.2,Motorbike,0,46,39,0,5
+FD-0000752,2025-08-19,18,Tuesday,0,0,Hyderabad,Metro,Central,Sunny,High,2177,Street Food,3.6,1,89,35,Wallet,6,5.1,9950,26,4.6,Scooter,1,44,45,1,1
+FD-0000753,2026-04-19,21,Sunday,1,0,Delhi,Metro,Suburban,Cloudy,High,2508,Street Food,3.6,3,189,17,UPI,11,0.5,15612,30,4.8,Electric scooter,0,26,14,0,
+FD-0000754,2025-04-26,11,Saturday,1,0,Chennai,Metro,Central,Sunny,Low,1264,Continental,4.3,5,2021,0,UPI,23,2.8,10875,26,4.3,Electric scooter,1,44,47,1,
+FD-0000755,2025-02-20,16,Thursday,0,0,Kolkata,Metro,Suburban,Sunny,Medium,2804,Chinese,3.8,1,201,25,Wallet,13,2.4,16686,25,5,Scooter,0,34,26,0,
+FD-0000756,2025-09-22,17,Monday,0,0,Delhi,Metro,Suburban,Rainy,Low,3862,North Indian,3.9,2,367,17,Wallet,17,0.5,9798,25,4.6,Motorbike,0,28,20,0,5
+FD-0000757,2025-12-17,18,Wednesday,0,0,Ahmedabad,Tier 1,Suburban,Sunny,Medium,725,Biryani,4.1,1,323,34,UPI,23,4.7,7578,26,4.8,Motorbike,1,51,47,0,
+FD-0000758,2026-04-13,13,Monday,0,0,Delhi,Metro,Suburban,Cloudy,Low,5100,Biryani,4.4,3,956,0,UPI,31,2.6,15751,23,4.3,Scooter,2,50,59,1,3
+FD-0000759,2026-08-28,12,Friday,0,0,Delhi,Metro,Central,Rainy,Medium,1465,Burgers,4.7,4,829,0,UPI,13,3.6,9397,26,4.4,Motorbike,2,45,46,1,
+FD-0000760,2026-07-19,16,Sunday,1,0,Ahmedabad,Tier 1,Outskirts,Sunny,Medium,1187,Desserts,3.9,4,1005,0,UPI,11,6.6,4649,34,4.8,Scooter,0,50,39,0,4
+FD-0000761,2025-12-23,9,Tuesday,0,0,Bengaluru,Metro,Outskirts,Cloudy,High,5732,Biryani,4.6,1,223,40,Cash on delivery,22,6.2,9434,33,4.4,Scooter,0,54,67,1,4
+FD-0000762,2025-04-29,20,Tuesday,0,0,Bengaluru,Metro,Outskirts,Sunny,High,5620,Healthy,4.4,1,271,33,UPI,17,4.5,18646,24,5,Motorbike,1,48,38,0,5
+FD-0000763,2025-07-05,22,Saturday,1,0,Bengaluru,Metro,Central,Rainy,Low,4771,South Indian,3.9,1,215,36,UPI,16,5.3,8157,25,4.5,Scooter,1,50,51,1,3
+FD-0000764,2026-05-24,19,Sunday,1,0,Hyderabad,Metro,Outskirts,Cloudy,High,1296,South Indian,3.6,6,1273,0,UPI,15,4.3,4603,27,4.3,Motorbike,2,49,52,1,3
+FD-0000765,2025-06-24,18,Tuesday,0,0,Chennai,Metro,Suburban,Stormy,High,3482,Desserts,3.7,2,510,0,UPI,11,7.3,9679,31,4.5,Motorbike,0,53,66,1,3
+FD-0000766,2026-02-15,15,Sunday,1,0,Mumbai,Metro,Central,Sunny,Low,1955,North Indian,4.5,4,792,0,UPI,20,0.5,14262,31,4.5,Motorbike,0,30,26,0,5
+FD-0000767,2025-07-20,21,Sunday,1,0,Hyderabad,Metro,Central,Sunny,Jam,2616,Biryani,4.9,1,334,28,Card,27,3.2,1550,20,4.5,Scooter,0,44,44,0,
+FD-0000768,2026-09-04,21,Friday,0,0,Jaipur,Tier 2,Central,Sunny,Low,2679,Healthy,4.5,3,646,0,UPI,18,2.6,10165,27,4.8,Electric scooter,1,40,35,0,
+FD-0000769,2025-02-25,20,Tuesday,0,0,Mumbai,Metro,Central,Sunny,Jam,1268,South Indian,4.2,1,133,26,UPI,12,2.7,4194,23,4.1,Scooter,2,41,42,1,
+FD-0000770,2025-06-04,8,Wednesday,0,0,Pune,Tier 1,Suburban,Sunny,High,2336,South Indian,3.7,1,100,49,UPI,14,8.4,15147,29,4.3,Electric scooter,0,59,52,0,5
+FD-0000771,2026-09-01,20,Tuesday,0,0,Chennai,Metro,Outskirts,Cloudy,High,2736,Burgers,3.8,2,325,40,UPI,10,6.2,4364,28,5,Scooter,0,48,52,1,4
+FD-0000772,2025-07-02,19,Wednesday,0,0,Ahmedabad,Tier 1,Suburban,Cloudy,Jam,5514,Desserts,3.3,5,477,21,Card,12,1.4,7339,29,4.6,Motorbike,0,30,21,0,5
+FD-0000773,2025-01-02,21,Thursday,0,0,Mumbai,Metro,Central,Sunny,Jam,1171,Chinese,3.1,1,290,26,Wallet,20,2.8,1298,32,4.5,Motorbike,0,39,45,1,
+FD-0000774,2025-04-23,12,Wednesday,0,0,Chennai,Metro,Central,Sunny,Medium,4845,South Indian,4.5,4,576,0,Cash on delivery,10,5,15163,27,4.7,Scooter,0,43,39,0,5
+FD-0000775,2025-10-01,19,Wednesday,0,1,Chennai,Metro,Suburban,Sunny,Low,4267,North Indian,4.3,1,174,39,UPI,22,6,14154,33,4.1,Electric scooter,0,53,61,1,4
+FD-0000776,2025-01-20,16,Monday,0,0,Mumbai,Metro,Suburban,Sunny,Low,2022,Chinese,4,5,968,0,UPI,14,4.1,13064,26,4.1,Motorbike,1,44,46,1,3
+FD-0000777,2025-02-18,22,Tuesday,0,0,Chennai,Metro,Central,Windy,Medium,4855,Street Food,4.3,3,182,21,Wallet,13,1.4,13380,19,4.9,Scooter,0,30,28,0,5
+FD-0000778,2026-02-25,21,Wednesday,0,0,Delhi,Metro,Central,Sunny,Jam,4302,Pizza,4,2,780,0,UPI,27,2.8,2398,27,4.6,Electric scooter,0,43,50,1,
+FD-0000779,2025-01-27,19,Monday,0,0,Delhi,Metro,Central,Sunny,Medium,4623,North Indian,4.4,3,537,0,Card,14,3.5,17321,32,4.7,Motorbike,1,42,44,1,1
+FD-0000780,2026-02-26,17,Thursday,0,0,Pune,Tier 1,Central,Sunny,Medium,517,Street Food,4.4,2,300,40,UPI,11,6.3,7083,30,3.9,Motorbike,1,52,48,0,4
+FD-0000781,2026-08-05,15,Wednesday,0,0,Mumbai,Metro,Outskirts,Rainy,Medium,3560,Chinese,4.2,1,243,21,Card,9,1.4,17012,24,4.6,Scooter,0,28,13,0,
+FD-0000782,2025-02-22,20,Saturday,1,0,Delhi,Metro,Outskirts,Cloudy,Jam,1253,North Indian,4.1,3,845,0,UPI,18,2.2,14009,24,4.4,Electric scooter,0,36,36,0,
+FD-0000783,2026-07-30,20,Thursday,0,0,Pune,Tier 1,Outskirts,Rainy,Medium,4752,Biryani,4,5,1837,0,Wallet,40,9,9292,36,4.6,Motorbike,1,77,91,1,4
+FD-0000784,2025-07-29,12,Tuesday,0,0,Ahmedabad,Tier 1,Central,Cloudy,High,4904,Burgers,3.8,1,193,27,UPI,13,3.1,16121,30,4.5,Motorbike,0,37,23,0,5
+FD-0000785,2025-08-25,13,Monday,0,0,Delhi,Metro,Central,Rainy,Low,1784,Chinese,3.8,2,332,24,Card,21,2.3,14668,25,4.5,Scooter,0,38,35,0,
+FD-0000786,2025-07-22,20,Tuesday,0,0,Mumbai,Metro,Suburban,Cloudy,High,5984,Pizza,4.2,1,263,36,UPI,17,5.2,12609,22,4.7,Motorbike,1,50,44,0,
+FD-0000787,2026-07-15,20,Wednesday,0,0,Lucknow,Tier 2,Central,Cloudy,Low,4118,South Indian,4.2,4,679,0,Cash on delivery,16,4.8,15058,26,4.8,Electric scooter,0,45,40,0,5
+FD-0000788,2025-10-22,16,Wednesday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,1037,Healthy,4.4,1,371,21,UPI,11,1.5,10596,42,4.4,Motorbike,0,30,23,0,4
+FD-0000789,2026-01-29,13,Thursday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,5259,North Indian,4.5,1,261,25,Card,25,2.6,8474,31,4.5,Motorbike,1,44,44,0,5
+FD-0000790,2025-09-06,17,Saturday,1,0,Pune,Tier 1,Outskirts,Rainy,High,4695,South Indian,4.6,1,85,60,Wallet,15,11.2,17449,18,4.1,Motorbike,0,70,75,1,2
+FD-0000791,2026-02-14,11,Saturday,1,0,Mumbai,Metro,Suburban,Cloudy,Low,5868,North Indian,3.7,2,671,0,Card,22,4.5,14786,29,4.8,Motorbike,0,47,39,0,5
+FD-0000792,2026-04-30,12,Thursday,0,0,Delhi,Metro,Suburban,Cloudy,Low,904,North Indian,4.3,1,316,28,Card,20,3.3,7599,31,4.3,Motorbike,1,44,36,0,
+FD-0000793,2026-04-10,21,Friday,0,0,Mumbai,Metro,Outskirts,Rainy,Low,5642,North Indian,3.7,2,494,44,Card,25,7.2,3154,23,4.5,Motorbike,1,62,57,0,4
+FD-0000794,2025-07-09,22,Wednesday,0,0,Bengaluru,Metro,Suburban,Cloudy,Medium,1594,Desserts,4.1,5,1145,0,UPI,10,2.4,3544,30,4.9,Scooter,0,33,13,0,4
+FD-0000795,2026-01-15,18,Thursday,0,0,Jaipur,Tier 2,Outskirts,Foggy,Jam,4201,South Indian,3.9,2,422,24,Card,8,2.2,19892,34,5,Bicycle,1,34,51,1,
+FD-0000796,2025-08-11,21,Monday,0,0,Chennai,Metro,Suburban,Stormy,High,4246,Burgers,4,2,467,17,Wallet,16,0.5,19130,32,4.7,Scooter,0,28,26,0,5
+FD-0000797,2025-08-16,20,Saturday,1,0,Kolkata,Metro,Suburban,Sunny,Medium,2562,Pizza,3.8,4,962,0,UPI,18,5.1,14473,26,4.7,Motorbike,0,47,37,0,
+FD-0000798,2025-01-22,19,Wednesday,0,0,Bengaluru,Metro,Central,Sunny,High,1564,Biryani,4.2,2,711,0,Cash on delivery,28,0.9,16643,35,3.9,Motorbike,1,39,54,1,4
+FD-0000799,2026-05-15,19,Friday,0,0,Delhi,Metro,Suburban,Sunny,Jam,1339,North Indian,3.9,2,432,27,UPI,12,3.1,3772,20,4.7,Motorbike,0,36,36,0,5
+FD-0000800,2026-04-07,8,Tuesday,0,0,Kolkata,Metro,Suburban,Sunny,Medium,195,Burgers,4.3,5,998,0,UPI,15,4.2,16512,31,4.5,Motorbike,0,42,38,0,5
+FD-0000801,2025-02-27,12,Thursday,0,0,Bengaluru,Metro,Suburban,Cloudy,High,1354,Desserts,4.4,5,643,0,UPI,12,2.3,3820,24,4.3,Motorbike,1,36,31,0,
+FD-0000802,2025-03-10,18,Monday,0,0,Bengaluru,Metro,Suburban,Cloudy,Jam,1533,South Indian,4.2,2,267,29,Card,14,3.6,15280,34,4.3,Bicycle,0,39,56,1,
+FD-0000803,2025-11-13,22,Thursday,0,0,Bengaluru,Metro,Suburban,Cloudy,Low,5076,North Indian,4,1,175,31,UPI,18,4,12003,23,4.7,Bicycle,2,49,43,0,
+FD-0000804,2025-01-12,13,Sunday,1,0,Delhi,Metro,Outskirts,Cloudy,High,2725,Street Food,4.5,2,224,54,UPI,10,9.7,2289,28,4.3,Motorbike,1,65,60,0,
+FD-0000805,2025-05-04,22,Sunday,1,0,Chennai,Metro,Central,Sunny,Medium,1000,Chinese,4.2,3,562,0,Cash on delivery,16,2.5,4475,28,4.8,Motorbike,0,36,28,0,4
+FD-0000806,2025-08-07,20,Thursday,0,0,Delhi,Metro,Suburban,Stormy,Jam,1335,North Indian,4,1,256,21,UPI,18,1.5,6258,33,4.2,Electric scooter,0,33,37,1,1
+FD-0000807,2026-08-28,19,Friday,0,0,Hyderabad,Metro,Suburban,Sunny,Jam,2958,Pizza,4.1,5,1499,0,UPI,16,2.8,18785,24,4.5,Motorbike,0,37,36,0,5
+FD-0000808,2026-01-23,19,Friday,0,0,Bengaluru,Metro,Central,Cloudy,Medium,1496,Desserts,4,2,248,41,UPI,10,6.4,5505,30,4.8,Motorbike,0,49,38,0,
+FD-0000809,2026-04-16,8,Thursday,0,0,Bengaluru,Metro,Suburban,Sunny,High,5529,North Indian,4.5,2,610,0,Card,20,0.5,9844,21,4.3,Motorbike,0,30,23,0,5
+FD-0000810,2026-04-15,13,Wednesday,0,0,Chennai,Metro,Central,Sunny,Low,360,North Indian,4.4,2,519,0,UPI,26,4,10564,27,3.9,Bicycle,0,47,52,1,
+FD-0000811,2026-05-07,20,Thursday,0,0,Pune,Tier 1,Suburban,Cloudy,Medium,1684,South Indian,4.4,5,420,31,UPI,23,4,13314,26,4.4,Motorbike,0,46,48,1,
+FD-0000812,2026-06-05,12,Friday,0,0,Mumbai,Metro,Suburban,Stormy,Medium,5833,Chinese,4.7,2,582,0,Cash on delivery,12,4.2,2934,31,4.1,Scooter,0,41,42,1,3
+FD-0000813,2026-08-15,19,Saturday,1,1,Chennai,Metro,Suburban,Sunny,High,3915,North Indian,4,3,946,0,UPI,22,4.9,14561,26,3.9,Motorbike,0,49,55,1,
+FD-0000814,2025-10-11,20,Saturday,1,0,Jaipur,Tier 2,Outskirts,Rainy,Medium,1330,North Indian,4.4,1,273,25,UPI,17,2.5,8300,34,4.2,Scooter,0,36,25,0,5
+FD-0000815,2025-02-22,13,Saturday,1,0,Mumbai,Metro,Central,Sunny,Low,4718,North Indian,4,1,196,17,Cash on delivery,19,0.5,10646,30,4.1,Scooter,2,36,44,1,
+FD-0000816,2026-07-27,9,Monday,0,0,Pune,Tier 1,Central,Rainy,Low,4037,Biryani,4,1,299,25,UPI,25,2.6,4993,23,4.7,Motorbike,0,41,44,1,3
+FD-0000817,2025-09-01,22,Monday,0,0,Mumbai,Metro,Central,Sunny,Medium,3832,North Indian,4.7,4,648,0,Cash on delivery,16,3.2,10773,20,5,Motorbike,0,39,26,0,5
+FD-0000818,2026-04-03,11,Friday,0,0,Bengaluru,Metro,Central,Sunny,Low,4373,North Indian,4.4,1,298,24,Card,23,2.3,3341,18,4.6,Motorbike,0,39,39,0,3
+FD-0000819,2025-11-02,19,Sunday,1,0,Delhi,Metro,Suburban,Cloudy,Low,3376,North Indian,3.9,2,445,22,Card,12,1.8,2895,26,4.8,Motorbike,0,31,15,0,
+FD-0000820,2025-03-28,18,Friday,0,0,Bengaluru,Metro,Suburban,Cloudy,Jam,3770,Chinese,4.5,2,471,34,Wallet,14,4.8,10121,28,4.6,Motorbike,2,50,58,1,
+FD-0000821,2026-04-10,12,Friday,0,0,Mumbai,Metro,Central,Sunny,Medium,3696,Pizza,4.3,1,293,17,UPI,19,0.5,3154,25,4.2,Motorbike,0,30,30,0,
+FD-0000822,2026-05-20,18,Wednesday,0,0,Mumbai,Metro,Central,Sunny,Low,5117,Pizza,4.1,1,283,32,Card,14,4.2,5877,32,4.5,Electric scooter,0,42,36,0,
+FD-0000823,2025-08-03,19,Sunday,1,0,Pune,Tier 1,Central,Cloudy,Medium,3028,Biryani,4.1,5,1178,0,UPI,33,5.7,15163,31,4.6,Motorbike,2,63,76,1,5
+FD-0000824,2026-07-15,12,Wednesday,0,0,Chennai,Metro,Suburban,Rainy,Low,1142,North Indian,4.1,1,292,22,Card,14,1.7,10842,27,4.5,Motorbike,0,32,31,0,
+FD-0000825,2026-05-26,9,Tuesday,0,0,Hyderabad,Metro,Central,Sunny,High,5782,Pizza,4.3,3,1030,0,Card,14,5.2,4080,24,4.3,Motorbike,1,49,48,0,
+FD-0000826,2025-11-09,14,Sunday,1,0,Hyderabad,Metro,Suburban,Sunny,Medium,5919,North Indian,4.6,2,560,0,Cash on delivery,19,2.1,10516,23,4.3,Motorbike,0,36,38,1,4
+FD-0000827,2026-01-08,13,Thursday,0,0,Jaipur,Tier 2,Suburban,Foggy,High,5756,Desserts,4.3,5,552,0,UPI,14,4.2,3126,30,4.1,Motorbike,0,42,43,1,
+FD-0000828,2025-01-08,19,Wednesday,0,0,Bengaluru,Metro,Outskirts,Sunny,Medium,287,Biryani,3.8,3,889,0,UPI,27,7.6,14062,26,4.9,Motorbike,0,62,46,0,5
+FD-0000829,2025-09-27,23,Saturday,1,0,Delhi,Metro,Central,Cloudy,Low,3978,North Indian,4.4,2,602,0,UPI,18,5.9,13082,32,4.7,Scooter,0,51,33,0,5
+FD-0000830,2026-02-13,13,Friday,0,0,Mumbai,Metro,Outskirts,Cloudy,High,207,Healthy,4.6,1,205,43,UPI,17,7.1,7839,33,3.8,Scooter,2,61,76,1,
+FD-0000831,2026-05-23,16,Saturday,1,0,Hyderabad,Metro,Outskirts,Sunny,Low,4646,Pizza,4.3,3,1130,0,UPI,15,7.2,6997,23,4.8,Motorbike,0,54,39,0,5
+FD-0000832,2026-01-22,22,Thursday,0,0,Jaipur,Tier 2,Outskirts,Foggy,Medium,3657,Burgers,3.9,5,1146,0,UPI,11,5.3,14467,25,4.5,Motorbike,0,45,32,0,5
+FD-0000833,2026-01-29,23,Thursday,0,0,Lucknow,Tier 2,Suburban,Foggy,High,5542,South Indian,4.5,4,544,0,Wallet,15,2,12189,31,4.7,Motorbike,0,34,24,0,
+FD-0000834,2026-08-12,10,Wednesday,0,0,Delhi,Metro,Outskirts,Stormy,High,147,Chinese,4,1,262,38,UPI,16,5.8,9395,29,4.9,Scooter,1,52,77,1,
+FD-0000835,2025-12-05,14,Friday,0,0,Pune,Tier 1,Central,Cloudy,Low,5839,Pizza,3.8,1,200,26,UPI,17,2.8,10513,28,4.4,Electric scooter,1,41,44,1,3
+FD-0000836,2025-12-04,21,Thursday,0,0,Bengaluru,Metro,Central,Cloudy,Jam,5101,Desserts,3.9,1,230,38,UPI,13,5.7,19782,29,4.7,Scooter,0,47,39,0,
+FD-0000837,2026-05-13,16,Wednesday,0,0,Bengaluru,Metro,Suburban,Cloudy,Medium,2357,Desserts,4.3,6,1358,0,Wallet,13,6.1,19070,30,4.5,Scooter,2,55,57,1,4
+FD-0000838,2025-11-10,9,Monday,0,0,Hyderabad,Metro,Central,Sunny,High,1490,North Indian,4,2,576,0,UPI,17,7.2,17989,25,5,Electric scooter,0,55,61,1,
+FD-0000839,2025-04-05,13,Saturday,1,0,Hyderabad,Metro,Central,Sunny,Medium,2230,North Indian,3.7,1,190,27,UPI,16,3,3629,33,4.4,Scooter,1,41,35,0,
+FD-0000840,2026-06-01,14,Monday,0,0,Bengaluru,Metro,Central,Stormy,Medium,3763,South Indian,3.9,2,250,31,Cash on delivery,15,4,3318,28,4.2,Motorbike,1,44,51,1,3
+FD-0000841,2026-03-04,17,Wednesday,0,1,Bengaluru,Metro,Outskirts,Sunny,Medium,3871,Chinese,3.9,2,442,41,UPI,27,6.5,13110,27,4.3,Scooter,0,58,69,1,
+FD-0000842,2025-11-20,19,Thursday,0,0,Hyderabad,Metro,Outskirts,Windy,High,1329,Pizza,3.9,2,573,0,UPI,19,4.1,1998,19,4.3,Motorbike,0,44,40,0,5
+FD-0000843,2025-03-27,16,Thursday,0,0,Mumbai,Metro,Suburban,Sunny,High,5980,Biryani,3.8,3,1179,0,UPI,19,6.1,10901,35,4.1,Motorbike,0,52,42,0,4
+FD-0000844,2026-03-25,20,Wednesday,0,0,Chennai,Metro,Central,Rainy,Jam,173,North Indian,3.2,1,279,34,Wallet,18,4.7,16185,26,4.4,Electric scooter,0,46,56,1,1
+FD-0000845,2026-07-11,20,Saturday,1,0,Bengaluru,Metro,Outskirts,Rainy,Medium,3677,Desserts,3.9,1,151,52,Card,13,9.3,2697,27,4.2,Motorbike,0,62,59,0,5
+FD-0000846,2026-02-16,7,Monday,0,0,Delhi,Metro,Suburban,Sunny,Low,1334,North Indian,4.9,2,373,29,UPI,22,3.5,5841,25,4.7,Motorbike,2,49,51,1,3
+FD-0000847,2026-05-27,9,Wednesday,0,0,Jaipur,Tier 2,Outskirts,Sunny,Medium,349,Chinese,4.6,2,512,0,UPI,13,6.8,4094,32,4.2,Scooter,0,52,55,1,1
+FD-0000848,2026-02-09,21,Monday,0,0,Hyderabad,Metro,Central,Sunny,Medium,3555,Chinese,4.2,2,538,0,UPI,15,4.1,16649,31,4.5,Motorbike,1,45,44,0,5
+FD-0000849,2025-08-21,20,Thursday,0,0,Hyderabad,Metro,Suburban,Cloudy,Medium,3191,Chinese,4.4,1,267,26,UPI,15,2.7,6209,38,4.7,Motorbike,1,39,27,0,4
+FD-0000850,2026-07-12,10,Sunday,1,0,Delhi,Metro,Suburban,Rainy,High,1980,Street Food,3.7,5,542,0,UPI,16,0.5,638,29,4.3,Motorbike,0,28,33,1,
+FD-0000851,2026-03-27,17,Friday,0,0,Chennai,Metro,Suburban,Sunny,Medium,3387,Street Food,4.1,2,134,37,UPI,10,5.4,2449,27,4.7,Motorbike,0,45,32,0,
+FD-0000852,2026-09-28,21,Monday,0,0,Mumbai,Metro,Suburban,Sunny,Jam,4690,South Indian,4.4,2,321,62,UPI,13,11.7,11995,31,4.6,Electric scooter,0,71,96,1,4
+FD-0000853,2025-07-16,16,Wednesday,0,0,Delhi,Metro,Suburban,Stormy,High,1262,North Indian,3.6,1,167,37,UPI,17,5.4,5296,29,4.3,Motorbike,0,48,44,0,
+FD-0000854,2025-10-11,21,Saturday,1,0,Bengaluru,Metro,Suburban,Sunny,Medium,4076,North Indian,4.3,2,442,29,Cash on delivery,26,3.4,19655,28,4.5,Electric scooter,1,48,42,0,
+FD-0000855,2026-01-14,20,Wednesday,0,0,Kolkata,Metro,Outskirts,Cloudy,High,3801,Pizza,4,3,1074,0,UPI,20,6.3,19749,25,4.8,Motorbike,0,53,53,0,5
+FD-0000856,2025-01-02,21,Thursday,0,0,Hyderabad,Metro,Outskirts,Sunny,Medium,2399,Pizza,4.1,5,1423,0,Wallet,29,11.1,16333,24,4.5,Motorbike,0,77,72,0,5
+FD-0000857,2025-10-07,21,Tuesday,0,0,Bengaluru,Metro,Central,Sunny,Medium,1368,Pizza,4.3,2,463,36,UPI,15,5.2,19632,25,5,Motorbike,0,46,27,0,4
+FD-0000858,2026-01-08,15,Thursday,0,0,Pune,Tier 1,Central,Cloudy,Low,5010,Pizza,4,3,976,0,UPI,22,1.4,11027,27,4.5,Scooter,0,35,25,0,5
+FD-0000859,2026-06-23,21,Tuesday,0,0,Delhi,Metro,Central,Rainy,High,787,Street Food,4,1,70,22,UPI,11,1.8,7301,32,4.8,Motorbike,1,34,19,0,
+FD-0000860,2026-02-11,16,Wednesday,0,0,Delhi,Metro,Suburban,Sunny,Medium,5176,North Indian,3.9,1,202,27,UPI,16,2.9,19993,28,4.4,Electric scooter,1,41,44,1,
+FD-0000861,2025-04-09,9,Wednesday,0,0,Hyderabad,Metro,Suburban,Sunny,High,3490,Pizza,4.3,3,1117,0,Wallet,19,7.2,15439,27,4.3,Scooter,0,56,53,0,
+FD-0000862,2026-05-22,20,Friday,0,0,Pune,Tier 1,Suburban,Windy,Medium,4383,Burgers,4,2,468,36,UPI,15,5.2,18200,25,5,Motorbike,0,46,32,0,5
+FD-0000863,2026-02-12,14,Thursday,0,0,Mumbai,Metro,Suburban,Sunny,High,5561,North Indian,4.5,1,326,34,Cash on delivery,16,4.7,1859,26,4.5,Electric scooter,0,45,35,0,3
+FD-0000864,2026-03-13,23,Friday,0,0,Kolkata,Metro,Central,Cloudy,Low,3235,Healthy,4.3,2,506,0,UPI,15,6.8,17510,28,5,Scooter,0,53,30,0,5
+FD-0000865,2026-01-22,20,Thursday,0,0,Pune,Tier 1,Central,Sunny,Low,5619,Continental,4,2,612,0,UPI,16,2.2,10935,28,5,Scooter,0,35,31,0,
+FD-0000866,2026-05-12,15,Tuesday,0,0,Bengaluru,Metro,Outskirts,Rainy,High,2748,Pizza,3.5,1,275,47,UPI,21,7.9,19384,27,4.4,Scooter,1,63,80,1,5
+FD-0000867,2025-03-16,20,Sunday,1,0,Ahmedabad,Tier 1,Suburban,Sunny,Jam,5786,North Indian,4.5,4,1178,0,UPI,18,3.5,7802,24,5,Motorbike,0,41,46,1,
+FD-0000868,2026-08-12,13,Wednesday,0,0,Bengaluru,Metro,Central,Cloudy,Medium,964,South Indian,3.9,6,638,0,Wallet,17,6.1,1773,29,4.5,Scooter,0,51,35,0,4
+FD-0000869,2026-05-22,21,Friday,0,0,Pune,Tier 1,Suburban,Sunny,High,5435,North Indian,4.4,4,726,0,UPI,29,5.2,3379,23,4.6,Electric scooter,1,56,65,1,3
+FD-0000870,2026-05-27,20,Wednesday,0,0,Chennai,Metro,Suburban,Sunny,High,4445,Street Food,4.5,1,127,30,Card,18,3.8,18361,37,4.5,Motorbike,0,42,47,1,5
+FD-0000871,2026-06-09,12,Tuesday,0,0,Chennai,Metro,Outskirts,Rainy,Low,3004,Pizza,3.6,2,735,0,UPI,13,5.1,3722,29,4.4,Motorbike,0,45,29,0,
+FD-0000872,2025-07-15,19,Tuesday,0,0,Delhi,Metro,Outskirts,Rainy,Jam,2587,Continental,3.6,5,1385,0,Cash on delivery,22,8.5,13263,24,4.4,Electric scooter,1,66,91,1,3
+FD-0000873,2025-06-20,19,Friday,0,0,Hyderabad,Metro,Central,Sunny,Jam,4070,Biryani,4.3,1,401,17,UPI,27,0.6,5541,26,4,Scooter,1,37,46,1,2
+FD-0000874,2026-08-27,23,Thursday,0,0,Chennai,Metro,Suburban,Rainy,Low,3221,South Indian,4.6,2,368,32,UPI,14,4.2,13368,19,4.4,Motorbike,0,42,45,1,4
+FD-0000875,2026-08-17,10,Monday,0,0,Kolkata,Metro,Suburban,Cloudy,Medium,5305,Healthy,4,2,627,0,Cash on delivery,12,4.8,5383,27,4.5,Motorbike,0,43,20,0,
+FD-0000876,2026-07-16,20,Thursday,0,0,Bengaluru,Metro,Suburban,Rainy,High,4539,Healthy,4.7,3,723,0,UPI,20,3.2,18180,41,4.5,Bicycle,0,41,47,1,5
+FD-0000877,2025-06-02,12,Monday,0,0,Delhi,Metro,Suburban,Cloudy,Medium,4394,North Indian,4,1,165,26,UPI,17,2.7,2337,29,4.6,Motorbike,1,40,35,0,4
+FD-0000878,2026-08-02,21,Sunday,1,0,Mumbai,Metro,Suburban,Rainy,High,223,Pizza,4,3,943,0,UPI,17,2.1,9451,24,4.3,Motorbike,1,38,33,0,5
+FD-0000879,2025-04-15,19,Tuesday,0,0,Pune,Tier 1,Central,Windy,Medium,4910,South Indian,4.5,1,178,39,UPI,11,6.1,8354,28,4,Motorbike,2,54,51,0,5
+FD-0000880,2026-09-24,18,Thursday,0,0,Kolkata,Metro,Suburban,Cloudy,Low,5312,Chinese,3.8,1,258,36,Wallet,11,5.2,5940,30,4.7,Scooter,2,50,44,0,
+FD-0000881,2026-02-13,14,Friday,0,0,Mumbai,Metro,Central,Cloudy,Medium,2427,North Indian,3.8,2,352,43,UPI,14,6.9,16394,29,4.4,Electric scooter,0,53,43,0,4
+FD-0000882,2026-04-15,13,Wednesday,0,0,Chennai,Metro,Suburban,Cloudy,Low,3144,South Indian,4.3,4,682,0,Card,24,6.1,7933,40,4.5,Motorbike,1,57,41,0,3
+FD-0000883,2025-06-13,18,Friday,0,0,Hyderabad,Metro,Outskirts,Rainy,High,4815,Street Food,4.1,1,52,37,UPI,6,5.6,768,18,4.4,Electric scooter,0,43,43,0,
+FD-0000884,2026-05-16,13,Saturday,1,0,Mumbai,Metro,Suburban,Sunny,Low,5154,Pizza,4,3,788,0,UPI,20,1.2,12961,26,4.3,Bicycle,0,33,37,1,
+FD-0000885,2026-06-27,9,Saturday,1,0,Hyderabad,Metro,Suburban,Rainy,Low,2899,Biryani,3.7,4,1125,0,UPI,28,3.2,16136,29,4.2,Scooter,0,45,45,0,5
+FD-0000886,2026-04-14,1,Tuesday,0,0,Mumbai,Metro,Suburban,Sunny,High,3732,North Indian,3.9,3,884,0,Wallet,19,5.7,15813,35,4.3,Motorbike,2,56,67,1,
+FD-0000887,2025-12-02,7,Tuesday,0,0,Bengaluru,Metro,Central,Cloudy,High,911,South Indian,4.3,1,165,27,Wallet,13,2.9,4125,22,3.8,Scooter,0,36,28,0,
+FD-0000888,2026-03-26,20,Thursday,0,0,Mumbai,Metro,Suburban,Sunny,Jam,509,North Indian,4,1,246,17,Cash on delivery,27,0.5,10600,31,4.5,Motorbike,1,36,46,1,
+FD-0000889,2026-04-26,22,Sunday,1,0,Hyderabad,Metro,Suburban,Windy,Medium,1259,North Indian,3.9,5,1580,0,UPI,25,3.4,8242,32,5,Electric scooter,0,44,43,0,5
+FD-0000890,2025-08-09,18,Saturday,1,0,Bengaluru,Metro,Central,Sunny,Medium,946,Biryani,4.8,2,803,0,Cash on delivery,21,6.3,5411,31,4.5,Motorbike,0,54,51,0,
+FD-0000891,2026-03-19,18,Thursday,0,0,Mumbai,Metro,Central,Cloudy,Low,2837,South Indian,4.3,1,198,26,UPI,16,2.7,19067,23,4.5,Scooter,1,40,41,1,3
+FD-0000892,2026-01-19,16,Monday,0,0,Delhi,Metro,Central,Sunny,Medium,3635,North Indian,4.2,2,392,24,Cash on delivery,18,2.2,5278,27,4.6,Motorbike,0,36,22,0,5
+FD-0000893,2026-04-22,16,Wednesday,0,0,Chennai,Metro,Central,Sunny,Low,568,South Indian,4.5,2,397,43,UPI,10,6.9,16932,20,4.3,Motorbike,0,51,29,0,5
+FD-0000894,2025-08-13,6,Wednesday,0,0,Pune,Tier 1,Suburban,Stormy,Low,1444,Continental,4.3,3,1096,0,UPI,15,4.6,16019,24,4.4,Electric scooter,1,47,47,0,5
+FD-0000895,2026-02-28,11,Saturday,1,0,Chennai,Metro,Outskirts,Sunny,Medium,1352,Street Food,4.1,2,194,25,Cash on delivery,8,2.6,1676,30,4.7,Motorbike,0,32,30,0,
+FD-0000896,2025-08-06,13,Wednesday,0,0,Delhi,Metro,Suburban,Cloudy,Medium,5615,Desserts,4.4,4,441,33,Card,14,4.4,12243,22,4.1,Scooter,0,43,25,0,
+FD-0000897,2025-02-06,16,Thursday,0,0,Hyderabad,Metro,Central,Sunny,Medium,3368,South Indian,4,2,253,23,Cash on delivery,9,2,806,33,4.8,Motorbike,0,30,12,0,3
+FD-0000898,2026-07-20,21,Monday,0,0,Pune,Tier 1,Central,Rainy,Medium,2559,Desserts,3.3,1,224,27,Cash on delivery,12,2.9,5376,29,4.5,Scooter,0,36,26,0,
+FD-0000899,2025-10-19,19,Sunday,1,1,Bengaluru,Metro,Outskirts,Cloudy,High,4971,Healthy,3.6,4,1401,0,UPI,19,6.5,7506,32,4.4,Motorbike,2,60,62,1,
+FD-0000900,2026-08-10,23,Monday,0,0,Hyderabad,Metro,Suburban,Sunny,Low,1948,Pizza,4.6,4,989,0,UPI,23,6.7,4884,18,5,Motorbike,0,56,52,0,3
+FD-0000901,2025-07-03,14,Thursday,0,0,Chennai,Metro,Suburban,Cloudy,Medium,1626,Chinese,4.2,1,275,40,Card,10,6.2,5966,26,5,Motorbike,0,48,36,0,5
+FD-0000902,2026-01-08,17,Thursday,0,0,Pune,Tier 1,Central,Cloudy,Medium,4271,Continental,3.7,1,477,25,UPI,21,2.6,5609,24,4.5,Scooter,0,39,38,0,4
+FD-0000903,2026-01-16,21,Friday,0,0,Bengaluru,Metro,Suburban,Sunny,Jam,2384,North Indian,4.2,3,708,0,Card,25,3.7,15381,24,3.9,Motorbike,0,45,56,1,3
+FD-0000904,2026-07-19,12,Sunday,1,0,Ahmedabad,Tier 1,Outskirts,Sunny,Medium,3914,Street Food,4.1,4,476,56,Card,11,10.3,10174,25,4.9,Scooter,0,65,41,0,4
+FD-0000905,2025-06-18,8,Wednesday,0,0,Hyderabad,Metro,Suburban,Rainy,Jam,2503,North Indian,4.3,2,541,0,UPI,12,4.5,13674,19,4.5,Motorbike,2,48,61,1,4
+FD-0000906,2025-09-14,20,Sunday,1,0,Chennai,Metro,Suburban,Sunny,High,5178,Chinese,4.4,1,238,17,UPI,12,0.5,6565,28,4.1,Electric scooter,1,29,24,0,
+FD-0000907,2025-01-07,19,Tuesday,0,0,Chennai,Metro,Outskirts,Windy,Low,3289,Chinese,4.3,2,538,0,UPI,18,8.8,4244,25,4.2,Scooter,0,62,52,0,5
+FD-0000908,2025-11-28,13,Friday,0,0,Kolkata,Metro,Outskirts,Sunny,Low,1230,Biryani,3.4,2,514,0,UPI,31,4.1,13422,23,4.2,Motorbike,0,50,39,0,5
+FD-0000909,2025-08-02,8,Saturday,1,0,Lucknow,Tier 2,Central,Rainy,Low,5509,North Indian,4,1,306,32,Cash on delivery,17,4.3,411,27,4.7,Motorbike,1,47,48,1,
+FD-0000910,2025-01-30,11,Thursday,0,0,Bengaluru,Metro,Suburban,Windy,Low,4888,Pizza,3.7,4,1421,0,UPI,16,2.3,15855,26,4.2,Bicycle,1,38,41,1,
+FD-0000911,2026-04-25,14,Saturday,1,0,Chennai,Metro,Outskirts,Cloudy,Low,797,Biryani,3.9,3,748,0,Wallet,28,10.5,1811,26,4.6,Motorbike,0,74,71,0,5
+FD-0000912,2026-03-12,13,Thursday,0,0,Kolkata,Metro,Suburban,Sunny,Low,2741,Pizza,3.9,2,662,0,UPI,21,2.1,13543,28,5,Motorbike,0,37,35,0,
+FD-0000913,2025-03-28,21,Friday,0,0,Hyderabad,Metro,Outskirts,Sunny,Low,5122,Healthy,3.3,2,544,0,UPI,11,4.8,18158,26,4.5,Motorbike,1,46,30,0,5
+FD-0000914,2026-04-28,20,Tuesday,0,0,Bengaluru,Metro,Suburban,Cloudy,Low,4098,North Indian,4.1,1,290,29,UPI,20,3.5,959,31,4.6,Bicycle,0,42,33,0,
+FD-0000915,2025-07-02,16,Wednesday,0,0,Bengaluru,Metro,Suburban,Cloudy,Low,3216,South Indian,4.2,4,545,0,Wallet,14,4.1,19061,26,4.3,Scooter,0,41,37,0,4
+FD-0000916,2025-08-17,14,Sunday,1,0,Mumbai,Metro,Suburban,Cloudy,Medium,1015,Biryani,4.3,2,654,0,Card,27,0.7,3668,18,3.9,Motorbike,0,34,31,0,
+FD-0000917,2025-08-21,18,Thursday,0,0,Mumbai,Metro,Outskirts,Cloudy,Jam,1700,Street Food,3.8,3,238,35,UPI,12,5.1,2147,23,4.4,Motorbike,0,44,43,0,
+FD-0000918,2026-03-11,21,Wednesday,0,0,Jaipur,Tier 2,Central,Cloudy,High,2841,Pizza,3.9,1,379,24,Cash on delivery,24,2.2,13921,25,4.4,Bicycle,0,39,44,1,3
+FD-0000919,2026-06-15,17,Monday,0,0,Ahmedabad,Tier 1,Suburban,Cloudy,Medium,2119,Burgers,3.8,4,733,0,Card,14,7.1,19894,22,4.2,Motorbike,0,53,32,0,3
+FD-0000920,2025-06-27,14,Friday,0,0,Mumbai,Metro,Suburban,Rainy,Medium,675,South Indian,4.5,2,228,37,UPI,13,5.4,6367,30,4.5,Scooter,0,46,32,0,
+FD-0000921,2026-08-03,12,Monday,0,0,Hyderabad,Metro,Suburban,Rainy,Medium,4814,Continental,4.2,3,1366,0,UPI,25,2.8,3407,25,4.7,Scooter,1,45,45,0,5
+FD-0000922,2025-12-01,9,Monday,0,0,Delhi,Metro,Central,Sunny,High,2128,North Indian,4.2,2,638,0,UPI,17,3.3,843,31,5,Motorbike,0,40,32,0,
+FD-0000923,2025-07-08,14,Tuesday,0,0,Pune,Tier 1,Suburban,Sunny,Medium,5598,Chinese,3.9,1,205,38,UPI,10,5.8,10569,27,4.5,Electric scooter,0,46,29,0,
+FD-0000924,2025-10-27,23,Monday,0,0,Bengaluru,Metro,Suburban,Sunny,Medium,5344,North Indian,3.5,2,385,29,Cash on delivery,14,3.5,562,25,4.2,Bicycle,0,39,48,1,4
+FD-0000925,2026-01-03,17,Saturday,1,0,Hyderabad,Metro,Central,Sunny,Low,4630,Biryani,3.7,1,399,35,UPI,23,5.1,19978,32,4,Motorbike,0,50,49,0,
+FD-0000926,2026-03-27,20,Friday,0,0,Delhi,Metro,Central,Windy,High,5561,South Indian,4.9,2,210,26,UPI,17,2.7,10560,25,4.7,Motorbike,0,37,41,1,4
+FD-0000927,2026-06-15,11,Monday,0,0,Bengaluru,Metro,Outskirts,Sunny,Low,685,South Indian,3.9,2,266,25,Wallet,13,2.5,18913,25,4.3,Motorbike,1,38,27,0,
+FD-0000928,2025-12-11,9,Thursday,0,0,Pune,Tier 1,Central,Cloudy,Low,5569,Healthy,4.3,3,1078,0,UPI,15,3.2,1017,26,4.5,Motorbike,1,41,40,0,5
+FD-0000929,2026-04-30,8,Thursday,0,0,Delhi,Metro,Central,Rainy,Medium,1633,Pizza,4.2,1,334,25,UPI,19,2.6,12361,22,4.6,Motorbike,0,38,25,0,3
+FD-0000930,2025-07-26,21,Saturday,1,0,Bengaluru,Metro,Central,Rainy,Medium,2632,Burgers,4.1,2,504,0,UPI,16,3,1652,31,4.3,Motorbike,0,38,37,0,
+FD-0000931,2025-08-31,8,Sunday,1,0,Chennai,Metro,Suburban,Rainy,High,3884,Pizza,4,2,500,0,UPI,19,1.4,13908,24,4.7,Motorbike,0,33,27,0,5
+FD-0000932,2026-06-08,21,Monday,0,0,Mumbai,Metro,Suburban,Rainy,Medium,5630,Biryani,4.5,2,492,25,Card,26,2.4,6393,35,4.5,Motorbike,1,44,46,1,3
+FD-0000933,2026-09-20,11,Sunday,1,0,Chennai,Metro,Suburban,Stormy,High,5667,Desserts,3.6,5,1251,0,UPI,10,2.9,657,19,4.8,Motorbike,0,35,37,1,
+FD-0000934,2026-06-15,13,Monday,0,0,Delhi,Metro,Suburban,Rainy,Low,842,South Indian,4.4,3,451,20,UPI,16,1.3,9808,25,4.3,Electric scooter,0,31,30,0,4
+FD-0000935,2026-01-11,17,Sunday,1,0,Kolkata,Metro,Suburban,Cloudy,Low,1225,South Indian,3.9,2,393,31,UPI,18,3.9,17476,26,4.7,Motorbike,0,43,28,0,5
+FD-0000936,2026-04-03,20,Friday,0,0,Hyderabad,Metro,Central,Sunny,High,1735,Biryani,4.1,1,407,19,Cash on delivery,33,0.9,14324,30,4.4,Electric scooter,0,38,44,1,
+FD-0000937,2025-07-12,12,Saturday,1,0,Chennai,Metro,Central,Rainy,Medium,4823,Chinese,4.3,1,185,25,UPI,11,2.5,8833,30,4.9,Scooter,2,40,42,1,3
+FD-0000938,2025-04-02,16,Wednesday,0,0,Kolkata,Metro,Outskirts,Cloudy,Medium,5580,Desserts,4.2,4,360,42,Card,6,6.8,13847,31,4.8,Electric scooter,0,48,27,0,4
+FD-0000939,2025-06-12,8,Thursday,0,0,Mumbai,Metro,Suburban,Rainy,Jam,2516,Biryani,4.8,1,377,34,Cash on delivery,31,4.8,17988,23,4.4,Scooter,0,53,77,1,
+FD-0000940,2025-06-23,12,Monday,0,0,Mumbai,Metro,Outskirts,Sunny,Medium,1130,Biryani,4.5,2,664,0,Cash on delivery,28,7.1,6558,18,4.9,Motorbike,0,60,55,0,5
+FD-0000941,2025-01-03,13,Friday,0,0,Ahmedabad,Tier 1,Outskirts,Cloudy,Low,5326,Biryani,4.1,1,263,37,Wallet,22,5.5,18515,23,3.7,Motorbike,0,51,54,1,4
+FD-0000942,2025-02-08,19,Saturday,1,0,Bengaluru,Metro,Suburban,Sunny,Jam,716,Chinese,3.7,5,1263,0,UPI,20,4.7,9079,21,4.6,Scooter,0,47,57,1,2
+FD-0000943,2026-08-11,22,Tuesday,0,0,Bengaluru,Metro,Suburban,Rainy,Low,4782,Chinese,4.4,4,816,0,UPI,16,4.3,17239,23,4.3,Motorbike,0,43,30,0,4
+FD-0000944,2026-01-23,7,Friday,0,0,Mumbai,Metro,Outskirts,Sunny,High,5410,South Indian,3.6,4,785,0,UPI,12,4.5,7731,22,4.5,Motorbike,1,45,49,1,2
+FD-0000945,2026-09-06,18,Sunday,1,0,Bengaluru,Metro,Outskirts,Rainy,High,5941,North Indian,4.2,2,666,0,Wallet,18,3,16271,24,4.5,Motorbike,1,42,40,0,5
+FD-0000946,2025-04-03,17,Thursday,0,0,Ahmedabad,Tier 1,Central,Sunny,Low,2094,North Indian,4,3,854,0,Cash on delivery,16,3.4,2972,19,4.2,Motorbike,0,40,23,0,
+FD-0000947,2026-07-05,10,Sunday,1,0,Delhi,Metro,Central,Sunny,Jam,4728,North Indian,4.3,4,1332,0,Wallet,15,2.3,854,30,4.4,Scooter,0,35,40,1,
+FD-0000948,2025-02-05,18,Wednesday,0,0,Hyderabad,Metro,Outskirts,Cloudy,Medium,548,Street Food,4.1,2,106,34,Card,13,4.8,18216,26,4.8,Motorbike,1,47,40,0,
+FD-0000949,2025-12-29,22,Monday,0,0,Lucknow,Tier 2,Suburban,Sunny,Low,5976,North Indian,4.1,2,512,0,Wallet,12,4.7,15380,30,4.6,Scooter,0,43,29,0,
+FD-0000950,2026-03-20,12,Friday,0,0,Bengaluru,Metro,Outskirts,Sunny,Low,2645,South Indian,4.1,3,380,31,UPI,16,4.1,910,34,4.3,Motorbike,2,48,58,1,2
+FD-0000951,2025-08-04,14,Monday,0,0,Hyderabad,Metro,Central,Cloudy,Medium,4554,Pizza,4.4,2,423,31,UPI,18,4,16621,28,4.3,Motorbike,0,43,42,0,
+FD-0000952,2025-01-02,14,Thursday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,587,Biryani,4.7,4,1481,0,UPI,23,3.7,14073,29,4.5,Scooter,1,47,40,0,5
+FD-0000953,2026-09-20,21,Sunday,1,0,Delhi,Metro,Suburban,Rainy,Low,7,Desserts,4.1,4,493,28,UPI,10,3.2,17486,25,4.3,Motorbike,0,36,32,0,
+FD-0000954,2026-07-16,22,Thursday,0,0,Chennai,Metro,Suburban,Rainy,Medium,3420,Chinese,4.2,2,504,0,Wallet,16,6.8,18155,35,4.8,Scooter,1,56,47,0,5
+FD-0000955,2026-05-17,17,Sunday,1,0,Bengaluru,Metro,Suburban,Cloudy,High,3885,Desserts,4.7,2,457,31,Card,11,4,4256,20,4.3,Electric scooter,0,40,38,0,5
+FD-0000956,2026-09-29,11,Tuesday,0,0,Bengaluru,Metro,Outskirts,Rainy,Low,5901,Biryani,4.7,2,479,38,Wallet,30,5.8,17325,24,4.9,Electric scooter,0,56,58,1,3
+FD-0000957,2025-09-18,15,Thursday,0,0,Bengaluru,Metro,Outskirts,Rainy,Medium,2338,North Indian,4.5,3,803,0,UPI,15,12.9,7191,32,4.4,Motorbike,1,80,73,0,4
+FD-0000958,2026-09-16,13,Wednesday,0,0,Kolkata,Metro,Outskirts,Cloudy,Medium,5563,Desserts,3.9,1,257,36,UPI,9,5.2,734,24,4.7,Electric scooter,1,46,37,0,5
+FD-0000959,2025-07-16,20,Wednesday,0,0,Kolkata,Metro,Suburban,Stormy,Medium,3422,Pizza,3.9,2,608,0,UPI,23,1.7,18136,25,3.9,Motorbike,0,36,38,1,2
+FD-0000960,2025-07-20,12,Sunday,1,0,Bengaluru,Metro,Central,Cloudy,High,5920,Healthy,4.5,2,532,0,Cash on delivery,16,6.2,13369,21,4.8,Scooter,0,51,53,1,
+FD-0000961,2025-03-28,22,Friday,0,0,Mumbai,Metro,Outskirts,Sunny,Medium,5370,South Indian,3.3,1,196,35,Wallet,16,5,12749,23,5,Motorbike,0,46,44,0,
+FD-0000962,2026-03-27,15,Friday,0,0,Chennai,Metro,Central,Cloudy,Medium,1742,Chinese,4.9,1,174,33,Card,13,4.5,19976,28,4.6,Electric scooter,0,42,36,0,
+FD-0000963,2026-07-27,14,Monday,0,0,Bengaluru,Metro,Suburban,Sunny,Medium,2889,North Indian,4.2,1,206,25,Cash on delivery,21,2.6,3639,27,4.8,Scooter,1,42,40,0,4
+FD-0000964,2025-02-11,21,Tuesday,0,0,Delhi,Metro,Suburban,Sunny,High,4211,Pizza,4.3,3,1047,0,Cash on delivery,25,0.9,6292,27,5,Motorbike,0,34,34,0,5
+FD-0000965,2026-07-28,11,Tuesday,0,0,Pune,Tier 1,Suburban,Rainy,Medium,2619,Pizza,3.4,2,859,0,UPI,15,3.2,9713,32,4.3,Scooter,0,38,37,0,5
+FD-0000966,2026-09-03,10,Thursday,0,0,Delhi,Metro,Suburban,Rainy,Medium,581,Chinese,4.3,3,429,30,UPI,13,3.8,5638,23,4.8,Scooter,0,40,25,0,5
+FD-0000967,2025-02-18,16,Tuesday,0,0,Chennai,Metro,Central,Sunny,Low,4225,Chinese,4,2,494,21,UPI,18,1.6,8261,36,4.4,Scooter,0,33,21,0,
+FD-0000968,2025-10-05,17,Sunday,1,0,Kolkata,Metro,Central,Sunny,Medium,3000,North Indian,4.3,2,671,0,UPI,21,4.9,9734,24,4.6,Motorbike,1,51,38,0,4
+FD-0000969,2026-02-17,7,Tuesday,0,0,Mumbai,Metro,Suburban,Cloudy,High,768,South Indian,4,1,91,35,Card,8,5.1,6595,26,4.3,Scooter,1,45,49,1,3
+FD-0000970,2025-05-22,10,Thursday,0,0,Bengaluru,Metro,Central,Cloudy,High,2317,South Indian,3.3,4,594,0,Card,10,3.7,6367,25,4.9,Motorbike,1,41,25,0,3
+FD-0000971,2026-08-06,9,Thursday,0,0,Chennai,Metro,Central,Sunny,Jam,5187,Chinese,4.3,3,631,0,Cash on delivery,19,1.4,14087,18,4.4,Motorbike,0,33,33,0,5
+FD-0000972,2026-05-23,14,Saturday,1,0,Bengaluru,Metro,Suburban,Sunny,Medium,3315,Burgers,4.9,1,240,36,Card,9,5.3,7097,22,4.5,Motorbike,0,44,29,0,
+FD-0000973,2025-11-10,12,Monday,0,0,Delhi,Metro,Suburban,Sunny,Medium,342,Street Food,4,3,328,17,Wallet,7,0.5,5478,25,4.4,Motorbike,0,24,10,0,
+FD-0000974,2026-03-31,18,Tuesday,0,0,Chennai,Metro,Outskirts,Sunny,High,1921,North Indian,4.1,1,211,57,UPI,12,10.6,10261,24,4.5,Scooter,1,69,72,1,1
+FD-0000975,2026-06-11,19,Thursday,0,0,Hyderabad,Metro,Outskirts,Rainy,High,2879,Street Food,4.2,5,612,0,Card,9,5.3,12174,33,4.6,Motorbike,1,47,51,1,3
+FD-0000976,2026-07-23,22,Thursday,0,0,Delhi,Metro,Suburban,Rainy,High,4702,Biryani,4.5,2,819,0,UPI,28,4.2,2143,28,4.9,Scooter,1,52,52,0,
+FD-0000977,2025-10-21,18,Tuesday,0,1,Mumbai,Metro,Central,Windy,High,1492,Healthy,4.3,2,495,31,UPI,24,4,10891,23,4.7,Scooter,1,49,60,1,4
+FD-0000978,2026-09-21,14,Monday,0,0,Ahmedabad,Tier 1,Central,Stormy,Medium,4038,Chinese,4.1,2,362,21,Card,19,1.5,14029,31,4.6,Motorbike,0,34,23,0,
+FD-0000979,2025-07-11,13,Friday,0,0,Kolkata,Metro,Outskirts,Cloudy,High,2864,North Indian,3.9,1,281,44,Card,21,7.3,3123,18,4.5,Motorbike,0,58,56,0,5
+FD-0000980,2025-07-30,12,Wednesday,0,0,Pune,Tier 1,Suburban,Cloudy,High,5359,South Indian,4.3,1,170,21,UPI,15,1.4,6733,34,4.8,Motorbike,0,31,30,0,
+FD-0000981,2026-04-04,21,Saturday,1,0,Chennai,Metro,Suburban,Sunny,Low,5047,Continental,4.4,2,986,0,UPI,16,2.1,19735,26,4.5,Scooter,0,34,32,0,4
+FD-0000982,2026-08-17,12,Monday,0,0,Chennai,Metro,Central,Cloudy,Medium,237,Pizza,4.5,3,867,0,Card,20,1.8,11492,30,5,Motorbike,0,35,28,0,
+FD-0000983,2026-03-20,14,Friday,0,0,Delhi,Metro,Outskirts,Sunny,High,3152,South Indian,3.5,3,627,0,UPI,11,9,17680,35,4.5,Scooter,0,60,63,1,2
+FD-0000984,2026-05-02,19,Saturday,1,0,Hyderabad,Metro,Central,Sunny,Jam,4495,South Indian,4.2,3,631,0,UPI,10,3,6229,27,4.6,Bicycle,0,35,50,1,2
+FD-0000985,2025-09-10,17,Wednesday,0,0,Chennai,Metro,Suburban,Rainy,Low,2861,Chinese,3.9,3,836,0,Wallet,14,5.4,15473,26,4.6,Scooter,0,47,41,0,5
+FD-0000986,2026-03-30,22,Monday,0,0,Mumbai,Metro,Suburban,Sunny,Medium,5385,Biryani,4.1,1,323,28,UPI,21,3.3,1389,28,4.1,Electric scooter,0,42,34,0,
+FD-0000987,2025-03-19,20,Wednesday,0,0,Bengaluru,Metro,Outskirts,Cloudy,High,5155,North Indian,3.7,3,617,0,UPI,18,4.4,6494,22,4.8,Electric scooter,0,45,37,0,3
+FD-0000988,2026-03-29,13,Sunday,1,0,Mumbai,Metro,Suburban,Sunny,Medium,3629,Desserts,3.7,3,577,0,Card,13,4.1,12445,23,3.7,Scooter,0,41,34,0,5
+FD-0000989,2026-02-14,20,Saturday,1,0,Mumbai,Metro,Suburban,Sunny,Medium,1482,South Indian,3.6,1,84,37,UPI,9,5.5,11785,30,4.5,Motorbike,1,48,44,0,4
+FD-0000990,2026-05-21,14,Thursday,0,0,Delhi,Metro,Outskirts,Sunny,High,5306,Chinese,4.4,4,585,0,UPI,12,4.5,19435,37,4.7,Motorbike,0,42,26,0,5
+FD-0000991,2026-03-27,22,Friday,0,0,Hyderabad,Metro,Central,Cloudy,Medium,2491,Chinese,4.2,3,607,0,UPI,12,3.2,14797,32,4.4,Scooter,0,37,18,0,4
+FD-0000992,2026-06-16,22,Tuesday,0,0,Pune,Tier 1,Central,Rainy,Medium,1132,Biryani,4.2,2,526,0,Card,19,0.5,11331,19,4.4,Motorbike,0,30,27,0,4
+FD-0000993,2025-04-10,18,Thursday,0,0,Chennai,Metro,Outskirts,Windy,Jam,481,North Indian,4.1,1,268,23,UPI,19,1.9,263,27,4.3,Motorbike,0,35,39,1,5
+FD-0000994,2026-06-11,14,Thursday,0,0,Bengaluru,Metro,Outskirts,Cloudy,High,895,North Indian,4,1,266,46,Wallet,13,7.7,274,21,4.5,Motorbike,0,55,53,0,
+FD-0000995,2026-09-29,9,Tuesday,0,0,Kolkata,Metro,Suburban,Rainy,Jam,1673,Street Food,4.9,5,292,36,UPI,16,5.2,18857,31,4.2,Scooter,0,47,64,1,4
+FD-0000996,2026-02-17,14,Tuesday,0,0,Hyderabad,Metro,Suburban,Sunny,Medium,4836,North Indian,4.3,3,527,0,UPI,25,3.6,9028,32,4,Motorbike,0,45,42,0,
+FD-0000997,2025-04-11,22,Friday,0,0,Pune,Tier 1,Suburban,Sunny,High,5890,North Indian,4.1,3,745,0,Cash on delivery,25,6.3,2103,27,4.9,Electric scooter,0,56,57,1,2
+FD-0000998,2025-02-28,13,Friday,0,0,Bengaluru,Metro,Central,Cloudy,Medium,3731,North Indian,3.5,2,361,30,UPI,25,3.8,13019,21,5,Scooter,1,49,52,1,3
+FD-0000999,2026-05-12,19,Tuesday,0,0,Chennai,Metro,Outskirts,Sunny,High,4463,South Indian,3.7,2,372,37,UPI,16,5.6,3658,32,4.3,Scooter,0,48,42,0,5
+FD-0001000,2026-05-14,12,Thursday,0,0,Chennai,Metro,Outskirts,Sunny,Medium,1053,Chinese,4.8,1,260,50,Cash on delivery,15,8.7,165,31,4.4,Motorbike,0,60,46,0,5
