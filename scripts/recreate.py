@@ -5,7 +5,9 @@
     python scripts/recreate.py ecommerce csv           one CSV per table, zipped
     python scripts/recreate.py dirty-ecommerce clean   the cleaning dataset without its planted defects
 
-It sends the dataset's plan.json, schema.sql and seed, so the result is the same data as the published files.
+It sends the dataset's plan.json, schema.sql and seed, so the result has the same tables, rules and patterns. The same
+seed gives the same data on every run; single values can differ from the published files, because the generator has
+been updated since.
 Each generated row uses one Core row of your plan; no AI rows are used. Files are saved to ./downloads/.
 API reference: https://www.generaterealdata.com/docs/api/
 """

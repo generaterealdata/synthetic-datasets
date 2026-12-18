@@ -154,7 +154,7 @@ Seven more are in [`questions.sql`](questions.sql). All ten run as written on th
 
 ## Re-create it
 
-The dataset is reproducible. With a GenerateRealData API key, [`scripts/recreate.py`](../scripts/recreate.py) sends `plan.json`, `schema.sql` and the seed `20261313` to the API and downloads the same data:
+With a GenerateRealData API key, [`scripts/recreate.py`](../scripts/recreate.py) sends `plan.json`, `schema.sql` and the seed `20261313` to the API and downloads a dataset with the same tables, rules and patterns. The same seed gives the same data on every run; single values can differ from the published files, because the generator has been updated since:
 
 ```bash
 python scripts/recreate.py black-friday-sales

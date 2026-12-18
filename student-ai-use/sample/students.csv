@@ -1,0 +1,1001 @@
+student_id,country,gender,age,degree_level,year_of_study,field_of_study,university_type,university_ai_policy,part_time_job_hours_per_week,previous_gpa,ai_use_frequency,ai_tool_primary,ai_hours_per_week,ai_use_purpose,ai_generated_work_pct,paid_ai_subscription,ai_trust_level,study_hours_per_week,attendance_pct,screen_time_hours_per_day,social_media_hours_per_day,sleep_hours_per_night,exercise_days_per_week,stress_level,academic_integrity_flag,semester_gpa,gpa_change,grade_trend,burnout_risk
+STU-00001,India,Male,29,Postgraduate,2,Mathematics,Public,Allowed,0,3.53,Weekly,ChatGPT,3.6,Coding help,20,0,3,21.2,100,5.1,1.5,7.3,5,3,0,3.78,0.25,Improved,Medium
+STU-00002,Philippines,Male,21,Undergraduate,4,Arts & Humanities,Public,Restricted,23,3.62,Never,None,0,,0,0,3,3.5,73.3,8.5,3.2,7.5,0,5,0,3.27,-0.35,Declined,High
+STU-00003,India,Male,22,Undergraduate,4,Business & Economics,Public,Allowed,10,2.66,Daily,ChatGPT,6.3,Explaining concepts,7,0,2,23.3,84.6,5.2,1,6.9,3,5,0,3.44,0.78,Improved,Low
+STU-00004,United States,Female,22,Undergraduate,4,Computer Science,Private,Allowed,5,2.21,Weekly,ChatGPT,3.2,Coding help,31,0,2,16.9,80.9,8.3,2.1,7.5,0,6,0,2.45,0.24,Improved,Low
+STU-00005,India,Female,19,Undergraduate,2,Computer Science,Private,Allowed with disclosure,10,2.34,Weekly,ChatGPT,1.6,Writing assignments,32,0,3,18,73.9,4.9,1,6,2,6,0,2.53,0.19,Improved,Medium
+STU-00006,United Kingdom,Female,18,Undergraduate,1,Mathematics,Public,Restricted,0,3.45,Monthly,ChatGPT,0.6,Coding help,15,0,4,27.3,98.2,5.1,1.7,6.5,0,6,0,3.86,0.41,Improved,Medium
+STU-00007,United Kingdom,Female,19,Undergraduate,2,Medicine & Health,Public,Allowed,8,2.58,Daily,DeepSeek,8,Writing assignments,62,0,5,24.8,87,8.8,2.3,8,3,7,0,2.65,0.07,Stable,High
+STU-00008,Australia,Male,18,Undergraduate,1,Engineering,Public,Allowed with disclosure,5,3.31,Daily,Gemini,10,Research & summaries,22,0,3,18.2,82.2,7.2,3.1,6.8,1,7,0,3.46,0.15,Improved,Medium
+STU-00009,India,Female,23,Undergraduate,4,Business & Economics,Public,Restricted,12,2.5,Daily,ChatGPT,3.4,Research & summaries,28,1,4,17.8,88.2,7.3,4.2,7,2,6,0,2.74,0.24,Improved,Medium
+STU-00010,India,Male,19,Undergraduate,1,Social Sciences,Private,Restricted,0,2.88,Never,None,0,,0,0,3,8.1,93.3,7.9,3.9,5.7,4,3,0,3.25,0.37,Improved,Low
+STU-00011,Philippines,Prefer not to say,22,Undergraduate,4,Arts & Humanities,Public,Allowed,0,3.29,Weekly,ChatGPT,3.9,Brainstorming,20,0,2,15.3,83.1,11.9,4.8,6.1,2,5,0,3.06,-0.23,Declined,Low
+STU-00012,Germany,Female,20,Undergraduate,3,Mathematics,Private,Allowed with disclosure,0,2.65,Daily,ChatGPT,3.7,Explaining concepts,18,0,3,13.5,73.6,9.7,4.7,6.3,2,4,0,2.69,0.04,Stable,Low
+STU-00013,Pakistan,Male,19,Undergraduate,2,Medicine & Health,Private,Restricted,7,2.44,Weekly,DeepSeek,0.6,Explaining concepts,7,0,2,27.6,72.5,5,3.3,6.5,0,7,0,3.14,0.7,Improved,Low
+STU-00014,United States,Male,21,Undergraduate,3,Natural Sciences,Public,Allowed with disclosure,13,3.34,Monthly,Claude,0.5,Writing assignments,25,0,1,21.6,72.2,7,2.3,6.8,5,7,0,2.84,-0.5,Declined,High
+STU-00015,India,Male,19,Undergraduate,2,Mathematics,Public,Allowed with disclosure,15,3.01,Weekly,DeepSeek,1.8,Coding help,30,0,5,17.4,78.9,5.6,1.6,6.3,5,5,1,2.88,-0.13,Stable,Low
+STU-00016,United States,Female,27,Postgraduate,1,Arts & Humanities,Private,Restricted,10,3.8,Weekly,ChatGPT,1.7,Coding help,18,0,4,11,85.1,8.1,4.1,4.5,1,6,0,3.37,-0.43,Declined,Low
+STU-00017,Indonesia,Male,22,Postgraduate,1,Business & Economics,Public,Restricted,14,2.44,Weekly,Gemini,3.1,Writing assignments,30,0,3,15.9,79.4,4.8,2.2,6.1,1,5,0,2.79,0.35,Improved,Low
+STU-00018,India,Male,22,Undergraduate,3,Medicine & Health,Public,Allowed with disclosure,18,2.58,Several times a day,ChatGPT,9.1,Research & summaries,36,1,4,20.8,61,5.7,2.7,5.2,1,8,0,2.56,-0.02,Stable,High
+STU-00019,India,Male,19,Undergraduate,1,Engineering,Public,Allowed,0,2.72,Several times a day,Gemini,14.5,Explaining concepts,18,0,3,17.9,77.7,11.6,1.6,6.2,0,6,0,3.14,0.42,Improved,Medium
+STU-00020,Germany,Female,19,Undergraduate,1,Natural Sciences,Public,Restricted,0,3.04,Daily,ChatGPT,9.3,Brainstorming,12,1,4,16.6,89.7,5.2,1.3,8.4,7,2,0,3.08,0.04,Stable,Low
+STU-00021,Canada,Male,20,Undergraduate,3,Business & Economics,Public,Restricted,0,3.05,Weekly,ChatGPT,2.1,Research & summaries,9,0,4,14,79.5,6.2,2.5,6.8,6,4,0,3.18,0.13,Stable,Low
+STU-00022,United States,Non-binary,18,Undergraduate,1,Business & Economics,Public,Restricted,11,2.99,Weekly,Microsoft Copilot,3.8,Explaining concepts,4,0,2,10.4,76.4,5.6,2.1,5.1,1,6,0,3.01,0.02,Stable,High
+STU-00023,Canada,Female,20,Undergraduate,1,Social Sciences,Private,Restricted,5,2.9,Daily,ChatGPT,10.2,Coding help,27,0,3,12.8,63.2,6,2.2,6.1,1,9,0,2.97,0.07,Stable,High
+STU-00024,United States,Male,19,Undergraduate,2,Law,Public,Restricted,0,3.4,Never,None,0,,0,0,2,25.1,91.3,6.1,1.9,5.1,0,6,0,3.44,0.04,Stable,Medium
+STU-00025,United States,Male,20,Undergraduate,3,Computer Science,Public,Allowed,0,2.33,Weekly,ChatGPT,3.8,Coding help,35,0,4,18.2,72.9,6,1.6,8.3,2,1,0,2.66,0.33,Improved,Low
+STU-00026,Nigeria,Male,20,Undergraduate,2,Business & Economics,Public,Allowed,0,3.09,Weekly,DeepSeek,1.6,Brainstorming,11,0,3,8.4,77,7,1.8,7.2,3,4,0,3.42,0.33,Improved,Low
+STU-00027,Brazil,Male,21,Undergraduate,3,Engineering,Public,Allowed with disclosure,9,3.1,Several times a day,Perplexity,22,Brainstorming,17,1,2,24.1,78.8,8.6,3.4,6.3,1,7,0,3.3,0.2,Improved,High
+STU-00028,Germany,Female,22,Undergraduate,4,Medicine & Health,Public,Restricted,15,3.61,Daily,ChatGPT,7,Writing assignments,40,0,1,19.6,76.5,5.2,1.9,7.9,1,5,1,3.13,-0.48,Declined,Low
+STU-00029,India,Female,20,Undergraduate,2,Computer Science,Private,Allowed,9,3.8,Daily,Gemini,8.1,Coding help,30,1,4,16.2,84.9,7.7,2.7,5.3,2,8,0,3.06,-0.74,Declined,High
+STU-00030,India,Female,21,Undergraduate,4,Social Sciences,Public,Allowed,10,2.72,Daily,DeepSeek,7.4,Explaining concepts,18,1,2,13.4,89.8,8,1.9,6.9,3,7,0,3.03,0.31,Improved,Medium
+STU-00031,Nigeria,Female,20,Undergraduate,3,Computer Science,Public,Restricted,11,2.77,Several times a day,Gemini,9,Coding help,36,1,4,17.7,85.8,8.2,4.1,6.9,1,8,0,2.86,0.09,Stable,Low
+STU-00032,Indonesia,Female,21,Undergraduate,4,Computer Science,Private,Allowed,8,3.72,Several times a day,Gemini,14.3,Exam preparation,16,0,1,12.5,89.1,9.8,4,6.7,3,6,0,3.74,0.02,Stable,Low
+STU-00033,India,Female,24,Postgraduate,2,Engineering,Public,Restricted,26,3.09,Daily,ChatGPT,6.8,Research & summaries,27,0,3,16.5,81.8,5.8,2,5.7,0,8,0,2.95,-0.14,Stable,High
+STU-00034,India,Male,24,Postgraduate,1,Medicine & Health,Public,Allowed with disclosure,27,3.5,Monthly,ChatGPT,0.5,Translation & grammar,1,0,2,18.1,59.1,8.4,3.9,5.9,1,10,0,2.68,-0.82,Declined,High
+STU-00035,Germany,Female,21,Undergraduate,3,Engineering,Public,Restricted,0,2.9,Weekly,Perplexity,3.4,Translation & grammar,10,0,4,14,88.1,2.9,1.2,5.8,6,4,0,3.08,0.18,Improved,Low
+STU-00036,United States,Female,22,Undergraduate,4,Medicine & Health,Private,Allowed with disclosure,9,2.96,Daily,Gemini,9.6,Research & summaries,31,0,2,26.1,79.2,7.1,2.7,5.6,2,10,0,3.27,0.31,Improved,High
+STU-00037,United States,Male,20,Undergraduate,2,Natural Sciences,Public,Restricted,10,3.04,Daily,ChatGPT,4,Explaining concepts,5,0,3,17.6,90.7,8.1,3.2,7.5,4,4,0,3.59,0.55,Improved,Medium
+STU-00038,United States,Female,21,Undergraduate,1,Business & Economics,Public,Restricted,14,2.97,Weekly,DeepSeek,3.8,Exam preparation,2,0,3,12,85.5,7.8,5,5.6,0,9,0,2.56,-0.41,Declined,Medium
+STU-00039,United Kingdom,Female,21,Undergraduate,4,Computer Science,Public,Allowed,0,3.32,Weekly,ChatGPT,2.8,Coding help,28,0,5,25,83.3,10.1,3.3,4.6,4,6,0,3.62,0.3,Improved,High
+STU-00040,Australia,Female,20,Undergraduate,1,Medicine & Health,Private,Allowed with disclosure,0,3.31,Daily,ChatGPT,5.2,Explaining concepts,12,0,3,32,77.7,9.8,4.8,6.9,0,8,0,3.81,0.5,Improved,Medium
+STU-00041,United States,Male,22,Postgraduate,1,Law,Public,Allowed with disclosure,0,2.97,Weekly,DeepSeek,1.9,Translation & grammar,8,0,2,35.1,86.8,4.9,1.9,7.5,4,8,0,3.35,0.38,Improved,Medium
+STU-00042,India,Female,29,Postgraduate,1,Engineering,Private,Restricted,30,3.25,Several times a day,Claude,12.1,Exam preparation,8,0,2,10.7,68.9,8.5,3.8,4.2,2,9,0,2.7,-0.55,Declined,High
+STU-00043,Nigeria,Male,20,Undergraduate,2,Computer Science,Private,Allowed with disclosure,15,2.91,Several times a day,ChatGPT,23.7,Explaining concepts,21,0,5,8.1,70.7,7.2,3.2,5,0,8,0,2.16,-0.75,Declined,High
+STU-00044,Brazil,Male,20,Undergraduate,2,Natural Sciences,Private,Restricted,8,3.01,Weekly,Claude,3,Research & summaries,9,0,3,19.7,87.7,5.2,1.2,4.7,5,7,0,3.03,0.02,Stable,Medium
+STU-00045,Pakistan,Male,18,Undergraduate,1,Social Sciences,Private,Allowed with disclosure,0,2.77,Never,None,0,,0,0,3,11.5,67.5,8.2,3,7.9,5,1,0,2.99,0.22,Improved,High
+STU-00046,Australia,Male,21,Undergraduate,4,Computer Science,Public,Banned,23,3.07,Daily,DeepSeek,11.4,Coding help,12,1,2,6.8,75.8,7.4,2.1,6,3,6,0,2.66,-0.41,Declined,Medium
+STU-00047,United States,Female,24,Postgraduate,2,Engineering,Public,Restricted,0,3.2,Monthly,Claude,0.5,Research & summaries,10,0,4,22.2,92.7,4.5,1.9,6.8,1,4,0,3.45,0.25,Improved,Low
+STU-00048,Brazil,Female,18,Undergraduate,1,Computer Science,Public,Allowed with disclosure,22,2.79,Daily,Microsoft Copilot,11.5,Coding help,30,1,2,15.4,80.5,9.7,4.8,6,2,7,0,2.57,-0.22,Declined,High
+STU-00049,Germany,Female,19,Undergraduate,2,Natural Sciences,Public,Allowed,0,3.01,Daily,ChatGPT,3.4,Exam preparation,13,0,3,12.4,93.2,4.7,0.8,7.6,2,5,0,3.54,0.53,Improved,Low
+STU-00050,Nigeria,Male,23,Postgraduate,1,Natural Sciences,Private,Allowed,19,2.92,Weekly,Microsoft Copilot,2.4,Explaining concepts,7,0,3,15.2,76,7.4,2.9,6.4,1,6,0,3.04,0.12,Stable,High
+STU-00051,United Kingdom,Female,21,Undergraduate,4,Business & Economics,Private,Allowed,0,2.82,Daily,Gemini,3.1,Writing assignments,57,0,3,4.7,82.7,7.6,3.3,5.6,4,6,0,2.19,-0.63,Declined,High
+STU-00052,Philippines,Male,21,Undergraduate,4,Education,Private,Allowed,0,2.57,Weekly,Microsoft Copilot,0.7,Explaining concepts,14,0,3,10.4,89.6,7,3.4,7.5,1,5,0,2.9,0.33,Improved,Low
+STU-00053,India,Male,21,Undergraduate,3,Business & Economics,Public,Allowed,0,3.07,Weekly,ChatGPT,1.9,Explaining concepts,14,0,2,20.8,87.6,6.5,4,5.3,2,6,0,3.14,0.07,Stable,Medium
+STU-00054,Indonesia,Male,21,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,16,2.82,Several times a day,Gemini,9.1,Explaining concepts,15,0,4,1,78.1,9.3,4.1,7.1,2,7,0,2.49,-0.33,Declined,Medium
+STU-00055,India,Male,22,Undergraduate,4,Natural Sciences,Private,Allowed,0,3.5,Monthly,Claude,0.7,Explaining concepts,7,0,3,22.5,80.5,6.8,2.1,6.2,1,5,0,3.88,0.38,Improved,Medium
+STU-00056,Nigeria,Male,22,Undergraduate,4,Medicine & Health,Private,Allowed with disclosure,0,3.5,Weekly,Claude,3.5,Explaining concepts,8,0,3,25.3,72.2,11.4,2.4,7.7,4,9,0,3.73,0.23,Improved,Medium
+STU-00057,United States,Female,19,Undergraduate,2,Social Sciences,Public,Restricted,25,2.78,Daily,ChatGPT,9.6,Exam preparation,3,0,2,5.2,77,9.3,3.7,5.9,0,4,0,3.01,0.23,Improved,Medium
+STU-00058,Brazil,Male,18,Undergraduate,1,Arts & Humanities,Public,Allowed with disclosure,0,2.81,Weekly,ChatGPT,2.3,Explaining concepts,3,0,2,12.2,84.5,4.3,2.8,6.1,0,4,0,3.14,0.33,Improved,Low
+STU-00059,Brazil,Female,30,Postgraduate,2,Business & Economics,Private,Allowed,9,3.16,Daily,Perplexity,6.3,Coding help,37,0,3,12.2,93.9,8.7,3.4,7.3,5,6,0,3.02,-0.14,Stable,Medium
+STU-00060,Australia,Male,25,Postgraduate,2,Computer Science,Public,Banned,0,2.33,Daily,ChatGPT,8.7,Coding help,11,0,3,8,72.3,11.2,2.6,7.5,2,6,0,2.65,0.32,Improved,Medium
+STU-00061,Nigeria,Female,20,Undergraduate,1,Natural Sciences,Public,Allowed,10,3.66,Weekly,Gemini,1.1,Research & summaries,25,0,2,15.6,67.6,6.1,4.2,6.3,3,6,0,2.97,-0.69,Declined,Medium
+STU-00062,Australia,Male,23,Postgraduate,1,Computer Science,Public,Restricted,20,3.21,Daily,DeepSeek,9.3,Explaining concepts,13,0,3,11.7,73.5,8.4,3,6.2,6,8,0,3.1,-0.11,Stable,Medium
+STU-00063,India,Male,22,Undergraduate,3,Engineering,Public,Allowed with disclosure,9,3.33,Weekly,ChatGPT,1.3,Coding help,19,0,4,15.5,91.2,8.1,3.1,5.6,2,6,0,2.97,-0.36,Declined,Low
+STU-00064,India,Male,19,Undergraduate,1,Engineering,Public,Banned,13,2.54,Several times a day,Microsoft Copilot,19.9,Writing assignments,32,1,3,19.7,81.7,10.2,4.6,7.5,0,6,0,2.57,0.03,Stable,Medium
+STU-00065,United Kingdom,Male,20,Undergraduate,3,Natural Sciences,Private,Banned,0,3.49,Never,None,0,,0,0,2,18.4,84.6,7.2,2,8.3,5,2,0,3.89,0.4,Improved,Medium
+STU-00066,Nigeria,Male,18,Undergraduate,1,Computer Science,Private,Allowed with disclosure,0,2.06,Several times a day,ChatGPT,20.9,Explaining concepts,10,1,5,26.1,84.9,6.5,3.1,6.5,4,6,0,3.13,1.07,Improved,Medium
+STU-00067,Indonesia,Male,20,Undergraduate,3,Computer Science,Private,Allowed,11,2.68,Several times a day,Microsoft Copilot,12.2,Writing assignments,72,0,4,20.8,69.4,5.8,3.1,6.5,2,8,0,1.81,-0.87,Declined,High
+STU-00068,Australia,Male,21,Undergraduate,4,Engineering,Public,Allowed,23,3.22,Monthly,ChatGPT,0.8,Research & summaries,16,0,3,11.4,76,6.4,2.6,5.8,0,6,0,2.95,-0.27,Declined,High
+STU-00069,United Kingdom,Male,18,Undergraduate,1,Engineering,Public,Restricted,0,2.65,Daily,Gemini,6.2,Writing assignments,38,1,3,25.9,80.2,9.8,2.4,6.4,1,7,0,2.59,-0.06,Stable,High
+STU-00070,United Kingdom,Female,21,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,0,2.74,Weekly,Gemini,2.8,Research & summaries,26,0,3,18.9,100,5.2,1.6,5.8,4,7,0,2.93,0.19,Improved,Medium
+STU-00071,Brazil,Male,20,Undergraduate,3,Engineering,Private,Banned,20,3.91,Daily,Gemini,8.5,Writing assignments,19,0,3,10.6,69.5,7.4,2.2,5.9,1,7,0,2.97,-0.94,Declined,High
+STU-00072,United Kingdom,Female,19,Undergraduate,2,Computer Science,Private,Restricted,0,2.17,Weekly,ChatGPT,2.7,Coding help,26,0,3,25.2,65.2,6.7,1.3,7.7,3,3,0,2.78,0.61,Improved,Low
+STU-00073,India,Male,21,Undergraduate,3,Engineering,Private,Allowed with disclosure,24,3.24,Daily,Claude,3.2,Translation & grammar,14,1,4,9.6,91.5,8.8,0.9,5.4,0,7,0,3.35,0.11,Stable,High
+STU-00074,United States,Male,19,Undergraduate,2,Arts & Humanities,Public,Allowed,12,3.79,Monthly,ChatGPT,0.3,Translation & grammar,11,0,5,14.6,94.5,3.2,0.4,6.7,6,5,0,3.66,-0.13,Stable,Medium
+STU-00075,India,Female,26,Postgraduate,1,Social Sciences,Public,Allowed with disclosure,0,2.81,Daily,ChatGPT,11.9,Writing assignments,48,0,4,19.7,88.5,5.6,1.4,7.2,2,3,0,3.25,0.44,Improved,Low
+STU-00076,United States,Non-binary,20,Undergraduate,1,Engineering,Private,Allowed with disclosure,0,3.51,Several times a day,ChatGPT,23.7,Explaining concepts,11,0,4,21.5,81.3,12.6,5.8,8.7,4,3,0,3.88,0.37,Improved,Low
+STU-00077,United States,Male,19,Undergraduate,1,Business & Economics,Public,Restricted,0,3.31,Never,None,0,,0,0,2,17.9,84.5,4.9,2.9,6.5,2,6,0,3.63,0.32,Improved,Medium
+STU-00078,United States,Male,18,Undergraduate,1,Medicine & Health,Private,Allowed with disclosure,0,3.5,Weekly,ChatGPT,2.5,Exam preparation,5,0,3,26.7,77.5,4.7,2.4,5.7,1,8,0,3.6,0.1,Stable,High
+STU-00079,India,Female,25,Undergraduate,4,Social Sciences,Public,Restricted,19,3.03,Daily,Perplexity,6.6,Explaining concepts,18,1,4,10,62.4,7.6,3.4,8.1,2,4,0,2.92,-0.11,Stable,Low
+STU-00080,United States,Male,23,Undergraduate,3,Engineering,Public,Allowed with disclosure,0,3.51,Several times a day,Perplexity,15.5,Explaining concepts,20,0,3,27,96.1,9.9,7.1,6.6,3,7,0,3.64,0.13,Stable,Low
+STU-00081,United Kingdom,Female,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,0,3.47,Several times a day,ChatGPT,12.1,Exam preparation,19,0,4,14.3,94.4,8.1,2.3,5.1,3,4,0,3.54,0.07,Stable,High
+STU-00082,Pakistan,Female,19,Undergraduate,1,Engineering,Public,Allowed with disclosure,7,2.74,Weekly,ChatGPT,3.6,Writing assignments,33,0,2,15.7,81.3,3.6,1.6,7,6,5,0,2.58,-0.16,Declined,Medium
+STU-00083,Brazil,Female,19,Undergraduate,2,Education,Private,Restricted,0,3.17,Weekly,Microsoft Copilot,4,Research & summaries,17,0,4,15.6,84,7.9,5.2,5.7,7,7,0,3.22,0.05,Stable,High
+STU-00084,India,Female,19,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,0,2.98,Monthly,ChatGPT,0.3,Coding help,9,0,2,17.9,68.3,8.2,3.6,6.5,1,7,0,2.65,-0.33,Declined,High
+STU-00085,Philippines,Female,19,Undergraduate,2,Business & Economics,Private,Allowed with disclosure,0,2.23,Daily,Microsoft Copilot,9.6,Brainstorming,21,1,5,25,90,9.5,6.6,7,3,5,0,2.79,0.56,Improved,Low
+STU-00086,Australia,Female,26,Postgraduate,1,Computer Science,Public,Banned,25,3.49,Never,None,0,,0,0,2,7.8,71.7,5.2,1.7,6.1,0,7,0,3.05,-0.44,Declined,High
+STU-00087,United States,Male,20,Undergraduate,3,Law,Public,Restricted,21,2.97,Monthly,Gemini,0.6,Research & summaries,10,1,2,19.2,87.1,7.4,2.8,5.7,5,9,0,3.04,0.07,Stable,High
+STU-00088,Brazil,Male,25,Undergraduate,4,Engineering,Public,Allowed with disclosure,0,2.83,Weekly,ChatGPT,3.8,Brainstorming,9,0,3,17.9,83.9,7,1.6,7.6,3,6,0,2.99,0.16,Improved,Medium
+STU-00089,Brazil,Female,24,Undergraduate,4,Medicine & Health,Public,Restricted,13,3.38,Daily,ChatGPT,11.1,Research & summaries,20,0,3,30.7,65.5,10.8,5.7,4.9,4,10,1,2.96,-0.42,Declined,High
+STU-00090,Nigeria,Female,22,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,15,3.37,Daily,ChatGPT,8.3,Research & summaries,32,1,4,11.6,75.4,7,2.6,5.4,0,7,0,2.54,-0.83,Declined,High
+STU-00091,Germany,Male,22,Undergraduate,1,Mathematics,Private,Restricted,5,3.44,Weekly,ChatGPT,2,Research & summaries,16,1,3,11.4,89.4,2.3,0.4,6.3,0,5,0,3.49,0.05,Stable,Low
+STU-00092,Pakistan,Male,20,Undergraduate,2,Computer Science,Private,Banned,20,2.92,Weekly,ChatGPT,0.9,Research & summaries,2,0,3,15.7,70.3,6.9,2.6,5.4,1,9,0,2.38,-0.54,Declined,High
+STU-00093,United States,Female,24,Postgraduate,2,Engineering,Public,Restricted,0,3.63,Weekly,Claude,3.9,Writing assignments,25,0,1,17.5,100,6.6,2.9,6.1,3,5,0,3.85,0.22,Improved,Low
+STU-00094,India,Male,18,Undergraduate,1,Social Sciences,Public,Allowed with disclosure,0,2.85,Monthly,Perplexity,0.5,Explaining concepts,8,0,4,14.8,93.4,4,2.3,7.3,5,3,0,3.4,0.55,Improved,Low
+STU-00095,India,Female,23,Undergraduate,2,Engineering,Private,Allowed with disclosure,0,3.65,Weekly,ChatGPT,2.2,Research & summaries,27,0,3,23.8,94.4,8.8,2,5.8,5,6,0,3.51,-0.14,Stable,Medium
+STU-00096,United States,Female,25,Undergraduate,4,Engineering,Private,Restricted,0,3.22,Weekly,ChatGPT,3,Explaining concepts,15,0,3,14.6,91.5,5.7,3,6.6,3,7,0,3.24,0.02,Stable,Low
+STU-00097,United States,Female,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,0,2.27,Monthly,ChatGPT,1,Explaining concepts,0,0,3,12.7,77.3,2,0.7,8.2,5,4,0,2.58,0.31,Improved,Low
+STU-00098,United States,Female,18,Undergraduate,1,Engineering,Public,Allowed with disclosure,0,2.36,Daily,ChatGPT,11.8,Writing assignments,45,0,3,23.9,85.6,8.8,4.3,6.8,1,5,0,2.71,0.35,Improved,Low
+STU-00099,Philippines,Male,23,Postgraduate,1,Business & Economics,Public,Allowed with disclosure,0,3.59,Weekly,DeepSeek,3.5,Explaining concepts,15,0,3,11.4,96.2,11.1,4.5,6.5,1,5,0,3.45,-0.14,Stable,Low
+STU-00100,India,Male,23,Postgraduate,1,Engineering,Private,Allowed,0,2.7,Daily,Gemini,4,Translation & grammar,27,0,3,19.7,73.5,7.2,3,6,0,7,0,2.92,0.22,Improved,Medium
+STU-00101,Nigeria,Male,20,Undergraduate,3,Natural Sciences,Public,Restricted,14,3.37,Daily,ChatGPT,3.4,Writing assignments,45,0,3,23.1,87.5,4.2,1.8,7.8,5,8,0,3.17,-0.2,Declined,High
+STU-00102,Australia,Male,23,Postgraduate,1,Computer Science,Private,Allowed,0,2.52,Several times a day,DeepSeek,18.9,Coding help,48,0,4,12.3,67.3,10.3,3.6,5.6,2,5,0,2.16,-0.36,Declined,Low
+STU-00103,Germany,Female,20,Undergraduate,2,Mathematics,Private,Banned,0,2.64,Weekly,Microsoft Copilot,3.6,Exam preparation,1,0,2,22.7,79.1,4.7,2,8.1,4,6,0,3.29,0.65,Improved,Low
+STU-00104,United Kingdom,Female,18,Undergraduate,1,Engineering,Public,Allowed,24,2.27,Several times a day,Claude,24,Research & summaries,41,1,4,17.5,86.2,8.2,2,7.2,7,5,0,2.56,0.29,Improved,Low
+STU-00105,India,Female,23,Postgraduate,2,Arts & Humanities,Public,Allowed,0,3.33,Weekly,Gemini,2,Explaining concepts,9,1,1,20,73.6,10.1,5.4,5.6,5,5,0,3.27,-0.06,Stable,Low
+STU-00106,Germany,Male,20,Undergraduate,3,Natural Sciences,Public,Banned,0,3.62,Several times a day,ChatGPT,17.5,Research & summaries,19,0,4,20.8,94,7.4,4,7,2,6,0,3.9,0.28,Improved,Low
+STU-00107,Nigeria,Female,18,Undergraduate,1,Education,Private,Allowed with disclosure,0,3.05,Never,None,0,,0,0,2,8.8,100,7.1,2.1,5.6,4,5,0,3.29,0.24,Improved,Medium
+STU-00108,United States,Male,20,Undergraduate,3,Education,Public,Allowed with disclosure,0,2.37,Never,None,0,,0,0,1,10.1,80.3,8.7,5.2,7,2,3,0,2.82,0.45,Improved,Low
+STU-00109,United States,Female,20,Undergraduate,2,Natural Sciences,Public,Allowed,0,2.29,Weekly,DeepSeek,3.4,Explaining concepts,6,0,4,20.5,96.7,6.5,4.1,6.6,3,6,0,3.06,0.77,Improved,High
+STU-00110,India,Female,20,Undergraduate,3,Mathematics,Public,Restricted,0,2.88,Weekly,ChatGPT,2.2,Coding help,21,1,3,22.2,90.2,7.8,3.5,7.2,6,5,0,3.19,0.31,Improved,Medium
+STU-00111,Philippines,Female,23,Postgraduate,2,Computer Science,Private,Allowed,0,3.77,Weekly,ChatGPT,0.8,Coding help,28,0,3,17.4,77.8,6.1,2.8,6.4,0,7,0,3.41,-0.36,Declined,High
+STU-00112,Australia,Male,20,Undergraduate,3,Engineering,Public,Restricted,12,2.11,Weekly,Claude,3.5,Research & summaries,7,0,3,19.4,68.3,10,3.3,6.3,5,5,0,2.7,0.59,Improved,Low
+STU-00113,Pakistan,Female,21,Undergraduate,4,Arts & Humanities,Public,Allowed with disclosure,20,3.19,Daily,ChatGPT,4.9,Translation & grammar,15,0,1,1,85.8,5.3,2.2,6.4,2,7,0,2.97,-0.22,Declined,Medium
+STU-00114,United Kingdom,Male,28,Postgraduate,2,Computer Science,Private,Allowed with disclosure,0,3.37,Daily,Gemini,8.6,Writing assignments,47,0,3,6.4,88.8,7.5,3.1,7.6,4,6,0,2.94,-0.43,Declined,Low
+STU-00115,United States,Female,19,Undergraduate,1,Engineering,Private,Restricted,0,3.14,Weekly,ChatGPT,3.5,Research & summaries,12,0,3,23.1,81.9,8.2,3.6,6,2,6,0,3.65,0.51,Improved,Low
+STU-00116,United States,Female,21,Undergraduate,2,Law,Public,Allowed with disclosure,7,2.57,Monthly,ChatGPT,0.9,Writing assignments,21,0,2,26,90.7,5.4,2.1,5.3,2,8,1,3.13,0.56,Improved,High
+STU-00117,United States,Male,20,Undergraduate,3,Law,Public,Allowed with disclosure,0,3.02,Monthly,Claude,0.4,Research & summaries,18,0,3,15.1,91.1,4.1,1.2,7.5,7,3,0,3.31,0.29,Improved,Medium
+STU-00118,United States,Non-binary,19,Undergraduate,2,Mathematics,Public,Restricted,14,3.68,Daily,Gemini,6.9,Brainstorming,15,0,4,6.6,81.9,8,2.6,7.8,3,5,0,3.53,-0.15,Declined,Low
+STU-00119,United States,Female,19,Undergraduate,2,Social Sciences,Private,Allowed with disclosure,0,2.53,Monthly,Claude,0.9,Brainstorming,10,0,3,15.2,85.4,4.1,0.9,7.9,3,2,0,3.5,0.97,Improved,Low
+STU-00120,United Kingdom,Female,19,Undergraduate,1,Computer Science,Public,Restricted,0,3.78,Several times a day,DeepSeek,19.6,Coding help,29,1,4,17,77,9,2.7,6.4,1,4,0,3.5,-0.28,Declined,Low
+STU-00121,Nigeria,Female,20,Undergraduate,3,Arts & Humanities,Private,Restricted,0,2.68,Weekly,DeepSeek,1.2,Explaining concepts,2,0,3,7.8,68.6,8.5,2.7,6.6,1,5,0,2.7,0.02,Stable,High
+STU-00122,Philippines,Female,21,Undergraduate,2,Business & Economics,Public,Allowed with disclosure,0,3.34,Weekly,Gemini,3.6,Writing assignments,31,0,1,15.6,93.2,6.1,2.8,6.6,2,5,1,3.07,-0.27,Declined,Low
+STU-00123,Philippines,Female,19,Undergraduate,2,Natural Sciences,Public,Banned,0,3.43,Never,None,0,,0,0,1,22.3,99.3,8.6,2.6,6.3,1,6,0,3.48,0.05,Stable,Medium
+STU-00124,United Kingdom,Male,22,Postgraduate,1,Mathematics,Public,Restricted,0,2.98,Never,None,0,,0,0,3,14.5,93.8,5.8,2,7.2,2,3,0,3.29,0.31,Improved,Low
+STU-00125,Germany,Non-binary,20,Undergraduate,2,Business & Economics,Public,Banned,0,2.27,Weekly,ChatGPT,3.7,Explaining concepts,8,0,1,10.1,78.4,9,2.2,8.6,0,3,0,2.97,0.7,Improved,Low
+STU-00126,Canada,Male,20,Undergraduate,2,Business & Economics,Public,Banned,13,2.94,Daily,Microsoft Copilot,10,Translation & grammar,9,0,2,12.6,85.9,6.6,4.2,7.5,4,5,0,2.89,-0.05,Stable,Low
+STU-00127,United States,Female,19,Undergraduate,2,Engineering,Private,Allowed with disclosure,0,2.8,Daily,ChatGPT,11.1,Research & summaries,23,1,2,24.5,73,8.2,3.3,6.1,2,9,0,2.86,0.06,Stable,Medium
+STU-00128,Brazil,Male,21,Undergraduate,4,Medicine & Health,Public,Restricted,0,2.79,Several times a day,ChatGPT,10.3,Writing assignments,42,0,2,17.8,96.4,2.3,1.1,7.4,0,6,0,2.9,0.11,Stable,Medium
+STU-00129,United States,Female,28,Postgraduate,1,Social Sciences,Public,Allowed with disclosure,7,2.51,Weekly,Gemini,3.1,Writing assignments,30,1,4,14.6,73.1,5.9,1.7,4.9,1,7,0,2.44,-0.07,Stable,High
+STU-00130,United Kingdom,Male,20,Undergraduate,3,Business & Economics,Public,Allowed with disclosure,0,3.53,Several times a day,Claude,9.9,Research & summaries,32,0,3,14.7,87.7,5,2.2,6.3,4,6,0,3.18,-0.35,Declined,Medium
+STU-00131,United Kingdom,Male,22,Postgraduate,1,Social Sciences,Public,Allowed,27,3.14,Daily,Microsoft Copilot,7.2,Research & summaries,30,1,1,11.9,72.3,10.3,7.1,4.7,4,10,0,2.38,-0.76,Declined,Medium
+STU-00132,Philippines,Female,20,Undergraduate,3,Law,Public,Allowed with disclosure,0,3.33,Daily,Perplexity,6.8,Exam preparation,8,0,4,28.5,84.5,10.4,4.4,7.2,2,9,0,3.81,0.48,Improved,Medium
+STU-00133,Nigeria,Female,20,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,0,2.55,Never,None,0,,0,0,1,9.5,76.7,9.7,2.8,7.4,3,3,0,3.04,0.49,Improved,Medium
+STU-00134,India,Female,19,Undergraduate,2,Arts & Humanities,Public,Restricted,0,2.9,Monthly,Perplexity,0.7,Coding help,9,0,3,7.6,74.9,3.6,0.7,7.1,5,2,0,3.24,0.34,Improved,Medium
+STU-00135,India,Female,23,Postgraduate,1,Arts & Humanities,Private,Allowed with disclosure,29,2.84,Monthly,ChatGPT,0.7,Writing assignments,13,0,3,2.8,83.4,6.6,4.1,4.6,4,8,0,2.39,-0.45,Declined,High
+STU-00136,United States,Female,19,Undergraduate,1,Education,Private,Allowed with disclosure,8,2.86,Daily,ChatGPT,12,Explaining concepts,16,0,2,4.5,75,5.3,2.6,6.2,4,5,0,2.68,-0.18,Declined,Low
+STU-00137,India,Male,27,Postgraduate,2,Social Sciences,Public,Allowed with disclosure,0,1.99,Weekly,ChatGPT,2,Explaining concepts,12,0,3,9.1,84.5,4.5,2.3,7,2,4,0,2.74,0.75,Improved,Low
+STU-00138,Nigeria,Female,20,Undergraduate,3,Business & Economics,Public,Restricted,0,2.81,Several times a day,Gemini,21,Writing assignments,47,0,1,19.7,62.3,6.1,1.5,7.7,3,5,0,2.68,-0.13,Stable,Medium
+STU-00139,Pakistan,Prefer not to say,21,Undergraduate,4,Computer Science,Private,Allowed with disclosure,0,2.77,Daily,ChatGPT,4.8,Explaining concepts,6,1,2,16.8,93.5,9.2,5,7.2,5,4,0,2.95,0.18,Improved,Low
+STU-00140,Pakistan,Male,23,Postgraduate,1,Law,Public,Restricted,0,2.9,Never,None,0,,0,0,1,28.5,95.5,6.7,2.6,8.2,1,4,0,3.56,0.66,Improved,Low
+STU-00141,Nigeria,Female,21,Undergraduate,4,Business & Economics,Public,Banned,17,2.89,Monthly,ChatGPT,0.5,Coding help,0,0,1,13.6,78.6,7,3.2,6,0,8,0,2.85,-0.04,Stable,Medium
+STU-00142,United States,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed with disclosure,14,2.52,Weekly,Gemini,2.4,Explaining concepts,5,0,1,16,67.9,7.2,3.6,5.9,5,10,0,2.07,-0.45,Declined,High
+STU-00143,Nigeria,Female,21,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,18,3.04,Never,None,0,,0,0,1,16.9,67.9,4.1,1.7,6.9,3,6,0,3.14,0.1,Stable,High
+STU-00144,Germany,Non-binary,18,Undergraduate,1,Engineering,Private,Restricted,0,2.94,Daily,ChatGPT,10.8,Coding help,30,0,5,16.4,77.7,11.5,5.8,7.1,7,5,0,2.98,0.04,Stable,Low
+STU-00145,Nigeria,Female,21,Undergraduate,4,Mathematics,Public,Banned,29,2.34,Monthly,ChatGPT,0.5,Coding help,3,0,2,9.6,72.4,7.3,4.7,5.3,7,9,0,2.3,-0.04,Stable,High
+STU-00146,Australia,Female,29,Postgraduate,1,Computer Science,Private,Allowed,0,2.74,Several times a day,ChatGPT,14.4,Explaining concepts,24,0,5,8.7,78.1,10.9,5.6,5.5,0,8,0,2.4,-0.34,Declined,Medium
+STU-00147,United States,Male,19,Undergraduate,1,Computer Science,Private,Allowed,0,2.79,Monthly,DeepSeek,0.5,Explaining concepts,10,0,4,18.4,86.3,6.1,2.9,5.4,1,5,0,3.04,0.25,Improved,Medium
+STU-00148,Nigeria,Female,20,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,0,3.67,Monthly,Claude,1,Brainstorming,8,0,2,12.9,93.8,3.2,1,6.2,5,4,0,3.65,-0.02,Stable,Low
+STU-00149,Canada,Female,19,Undergraduate,1,Education,Public,Allowed,7,3.48,Weekly,Microsoft Copilot,3.6,Exam preparation,14,0,1,11.7,86.4,5.5,2.2,7.2,3,4,0,3.96,0.48,Improved,Low
+STU-00150,India,Female,21,Undergraduate,4,Natural Sciences,Private,Allowed with disclosure,0,3.46,Never,None,0,,0,0,3,25.7,88.9,8.1,3.4,6.6,2,4,0,3.85,0.39,Improved,Low
+STU-00151,Brazil,Female,21,Undergraduate,3,Business & Economics,Private,Allowed with disclosure,0,3.34,Several times a day,ChatGPT,17.4,Translation & grammar,18,0,2,22.5,85.8,7.1,2.8,6.4,5,5,0,3.74,0.4,Improved,Low
+STU-00152,Philippines,Non-binary,20,Undergraduate,1,Arts & Humanities,Public,Restricted,8,2.27,Monthly,ChatGPT,0.9,Research & summaries,10,0,5,1,85.4,5,2.9,6.1,1,7,0,2.13,-0.14,Stable,Medium
+STU-00153,Canada,Female,24,Undergraduate,4,Engineering,Private,Allowed,19,3.01,Weekly,Claude,1.3,Research & summaries,24,0,2,11.1,86,5.9,2.6,5.5,2,8,0,2.73,-0.28,Declined,High
+STU-00154,Nigeria,Female,21,Undergraduate,2,Education,Public,Allowed with disclosure,6,3.28,Daily,Microsoft Copilot,11.1,Explaining concepts,20,1,3,6.6,86.9,8.5,5.3,6.7,3,6,0,3.29,0.01,Stable,Low
+STU-00155,Australia,Male,18,Undergraduate,1,Computer Science,Public,Allowed,27,3.54,Daily,ChatGPT,6.1,Coding help,41,0,3,12.6,80.3,8.1,5.4,6.4,3,9,0,3.01,-0.53,Declined,High
+STU-00156,Pakistan,Male,19,Undergraduate,2,Medicine & Health,Public,Allowed with disclosure,0,3.05,Weekly,ChatGPT,3.6,Explaining concepts,7,0,3,35,78.4,4.7,2.5,7.9,5,4,0,4,0.95,Improved,Low
+STU-00157,Canada,Male,21,Undergraduate,3,Social Sciences,Private,Allowed with disclosure,0,2.74,Daily,ChatGPT,3.9,Explaining concepts,14,1,5,11.3,85.5,7.4,2.5,5,1,7,0,2.85,0.11,Stable,Medium
+STU-00158,India,Female,19,Undergraduate,2,Computer Science,Public,Restricted,23,2.79,Several times a day,ChatGPT,18.1,Explaining concepts,20,0,3,16.6,79,6.2,2.9,6.4,1,9,0,2.45,-0.34,Declined,High
+STU-00159,Brazil,Female,21,Undergraduate,2,Computer Science,Private,Allowed,0,2.01,Several times a day,ChatGPT,21.9,Writing assignments,74,0,5,14.6,77,6.2,2.2,5.1,5,9,0,1.79,-0.22,Declined,High
+STU-00160,United Kingdom,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed with disclosure,0,3.03,Daily,ChatGPT,7.7,Writing assignments,42,1,4,28.6,84.9,5.3,2,5.7,0,10,0,3.29,0.26,Improved,Low
+STU-00161,Indonesia,Male,22,Undergraduate,4,Mathematics,Public,Allowed with disclosure,25,3.15,Daily,ChatGPT,4.5,Exam preparation,14,0,4,9.2,80.5,7.4,2.8,5.9,5,8,0,2.87,-0.28,Declined,Medium
+STU-00162,Indonesia,Male,21,Undergraduate,4,Arts & Humanities,Private,Allowed with disclosure,0,3.41,Daily,ChatGPT,3.5,Explaining concepts,10,0,5,8.7,92.2,8.8,2.8,6.6,6,5,0,3.74,0.33,Improved,Low
+STU-00163,United Kingdom,Male,21,Undergraduate,4,Engineering,Public,Allowed with disclosure,10,2.26,Weekly,ChatGPT,1.6,Exam preparation,0,1,3,13.4,87.2,8.9,1.7,9.2,0,5,0,2.51,0.25,Improved,Medium
+STU-00164,Canada,Female,18,Undergraduate,1,Law,Public,Allowed with disclosure,0,3.3,Never,None,0,,0,0,3,18.5,76.4,6.7,1.7,6.5,3,3,0,3.22,-0.08,Stable,Low
+STU-00165,Pakistan,Female,20,Undergraduate,3,Mathematics,Private,Allowed,0,3.39,Never,None,0,,0,0,4,25.4,86.4,7.8,1.9,7.5,5,3,0,3.55,0.16,Improved,Low
+STU-00166,India,Female,23,Postgraduate,1,Medicine & Health,Public,Allowed with disclosure,9,2.99,Daily,ChatGPT,9.7,Research & summaries,24,1,4,23.2,83.7,8.2,5.1,7.4,0,8,0,3.36,0.37,Improved,High
+STU-00167,United Kingdom,Female,20,Undergraduate,3,Natural Sciences,Public,Banned,0,2.85,Weekly,Microsoft Copilot,3.6,Writing assignments,20,1,5,19.2,74.9,7.8,5,6,2,6,0,2.66,-0.19,Declined,Low
+STU-00168,Philippines,Male,22,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,0,3,Weekly,ChatGPT,2.8,Research & summaries,20,0,4,12.9,89.8,9.1,4.4,6,2,7,0,2.76,-0.24,Declined,High
+STU-00169,United States,Prefer not to say,20,Undergraduate,3,Arts & Humanities,Public,Allowed with disclosure,13,2.99,Monthly,ChatGPT,0.2,Exam preparation,7,0,4,6.1,81.3,7.9,2.1,4.7,1,5,0,2.85,-0.14,Stable,Medium
+STU-00170,United Kingdom,Male,20,Undergraduate,3,Education,Public,Allowed with disclosure,0,3.17,Weekly,Perplexity,1.6,Translation & grammar,10,0,3,22.4,82.8,9,1.4,7.2,1,4,0,3.57,0.4,Improved,Low
+STU-00171,Pakistan,Female,20,Undergraduate,3,Engineering,Public,Allowed with disclosure,5,2.61,Several times a day,ChatGPT,11.2,Translation & grammar,24,1,5,16.2,64.7,5.4,0.9,7,4,5,0,2.44,-0.17,Declined,Low
+STU-00172,India,Male,20,Undergraduate,3,Arts & Humanities,Private,Allowed with disclosure,0,3.74,Daily,ChatGPT,8.6,Translation & grammar,17,0,3,10.7,97.5,6,3.5,6.7,4,4,0,3.58,-0.16,Declined,Low
+STU-00173,United States,Male,22,Undergraduate,4,Computer Science,Public,Allowed with disclosure,0,2.79,Daily,ChatGPT,9.1,Coding help,37,0,5,16.8,75.7,8.5,3.7,7.6,0,6,0,2.86,0.07,Stable,Medium
+STU-00174,United Kingdom,Male,20,Undergraduate,3,Natural Sciences,Private,Allowed with disclosure,0,2.96,Weekly,Claude,2.2,Explaining concepts,7,0,5,15.9,74,4.4,1.1,7.8,1,5,0,3.57,0.61,Improved,Low
+STU-00175,Germany,Male,19,Undergraduate,1,Engineering,Public,Restricted,0,3.06,Monthly,ChatGPT,0.5,Research & summaries,3,0,4,20.8,100,2.8,0.9,7.6,0,3,0,3.52,0.46,Improved,Medium
+STU-00176,Philippines,Female,27,Postgraduate,1,Medicine & Health,Private,Allowed with disclosure,24,3.06,Daily,ChatGPT,9,Explaining concepts,14,0,3,20.4,89.5,6.8,2.6,6.1,2,8,0,3.37,0.31,Improved,High
+STU-00177,United States,Female,22,Postgraduate,1,Engineering,Public,Allowed,7,3.12,Several times a day,ChatGPT,21,Explaining concepts,26,1,3,15.3,82,7.3,3.3,6.8,6,7,0,3.03,-0.09,Stable,High
+STU-00178,Australia,Male,22,Undergraduate,2,Computer Science,Private,Allowed with disclosure,0,2.81,Daily,ChatGPT,5.8,Coding help,28,0,2,18.6,81.1,6.6,1.8,7.1,7,4,0,3.22,0.41,Improved,Low
+STU-00179,Pakistan,Female,18,Undergraduate,1,Engineering,Public,Allowed with disclosure,17,3.3,Never,None,0,,0,0,1,10.7,77.6,8.3,1.3,8.6,1,4,0,2.93,-0.37,Declined,Medium
+STU-00180,India,Male,23,Postgraduate,2,Law,Public,Allowed,18,2.31,Weekly,ChatGPT,2.7,Research & summaries,19,0,2,15.5,63.4,9.4,4.6,7.9,3,6,0,2.03,-0.28,Declined,Low
+STU-00181,United States,Male,20,Undergraduate,3,Arts & Humanities,Public,Allowed with disclosure,7,2.02,Weekly,Microsoft Copilot,1.6,Research & summaries,17,0,3,11.9,79.3,6.6,4.8,4.8,5,7,1,2.09,0.07,Stable,Medium
+STU-00182,Indonesia,Female,21,Undergraduate,3,Medicine & Health,Public,Allowed with disclosure,0,2.99,Weekly,Gemini,2,Exam preparation,9,0,2,22.6,87.4,2.8,0.9,7.7,0,6,0,3.48,0.49,Improved,Medium
+STU-00183,India,Female,18,Undergraduate,1,Arts & Humanities,Public,Allowed,0,2.17,Daily,ChatGPT,4.7,Explaining concepts,14,0,4,7.3,77.9,8.4,3.6,5.9,2,4,0,2.56,0.39,Improved,Medium
+STU-00184,United States,Male,19,Undergraduate,1,Law,Public,Restricted,0,2.86,Never,None,0,,0,0,1,10.9,89.1,5.8,3.1,7,1,6,0,2.91,0.05,Stable,Medium
+STU-00185,Germany,Female,28,Postgraduate,1,Engineering,Public,Allowed,6,3.1,Daily,ChatGPT,7.9,Explaining concepts,8,0,4,29.6,98,4.2,2.1,6.6,7,7,0,3.43,0.33,Improved,Medium
+STU-00186,Pakistan,Female,23,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,0,3.69,Daily,ChatGPT,6.6,Translation & grammar,26,0,3,15.5,90.3,3,1.4,6.6,0,4,0,3.75,0.06,Stable,Low
+STU-00187,Pakistan,Male,19,Undergraduate,2,Arts & Humanities,Private,Allowed with disclosure,17,2.9,Weekly,ChatGPT,1.3,Research & summaries,17,0,4,11.8,68.2,10,5,5.7,0,6,0,2.07,-0.83,Declined,Medium
+STU-00188,Philippines,Female,20,Undergraduate,3,Social Sciences,Private,Allowed,28,2.88,Daily,ChatGPT,11.5,Exam preparation,14,0,2,3.8,62.7,7,3.3,6.6,1,9,0,2.09,-0.79,Declined,High
+STU-00189,Canada,Female,28,Postgraduate,2,Medicine & Health,Public,Banned,0,2.38,Daily,Gemini,10.9,Exam preparation,6,0,2,20.6,85.3,7.4,2.3,7.8,6,4,0,2.91,0.53,Improved,Low
+STU-00190,Canada,Female,19,Undergraduate,2,Business & Economics,Public,Allowed,0,3.52,Weekly,Gemini,2.2,Translation & grammar,13,0,3,15.2,96.5,7.1,1.7,6.7,6,2,0,4,0.48,Improved,Low
+STU-00191,Pakistan,Female,24,Postgraduate,2,Mathematics,Public,Banned,0,3.76,Never,None,0,,0,0,1,15.2,100,2,0.5,8.7,2,2,0,3.73,-0.03,Stable,Low
+STU-00192,United States,Female,21,Undergraduate,4,Computer Science,Public,Allowed with disclosure,0,3.35,Several times a day,ChatGPT,11.5,Coding help,48,1,3,20.4,89.7,7.4,3.6,7.2,3,4,0,3.8,0.45,Improved,Low
+STU-00193,India,Male,21,Undergraduate,3,Business & Economics,Public,Allowed,14,2.88,Several times a day,Claude,9.8,Translation & grammar,34,1,3,9.1,76.9,10.6,4.4,6.9,2,5,0,2.74,-0.14,Stable,Low
+STU-00194,Brazil,Female,19,Undergraduate,2,Computer Science,Public,Allowed with disclosure,0,2.07,Daily,Gemini,11.9,Writing assignments,50,1,4,16.5,71.1,7.3,1.5,7.9,2,5,0,2.72,0.65,Improved,Low
+STU-00195,India,Female,21,Undergraduate,4,Natural Sciences,Public,Allowed with disclosure,9,2.66,Daily,Microsoft Copilot,10.6,Exam preparation,7,0,3,23.9,64.1,7.4,0.5,5.7,2,9,0,2.92,0.26,Improved,High
+STU-00196,India,Male,19,Undergraduate,1,Engineering,Public,Restricted,25,3.17,Monthly,Microsoft Copilot,0.8,Brainstorming,0,0,2,15.2,79.4,4.4,1.4,5.8,5,7,0,3.17,0,Stable,High
+STU-00197,Australia,Female,18,Undergraduate,1,Computer Science,Private,Restricted,9,2.55,Daily,ChatGPT,8.4,Writing assignments,29,0,3,18.1,74.3,7.5,4.4,4.4,1,7,0,2.56,0.01,Stable,High
+STU-00198,Brazil,Male,21,Undergraduate,3,Arts & Humanities,Private,Allowed with disclosure,0,2.63,Never,None,0,,0,0,2,11.1,81.1,3.9,0.6,7.4,1,3,0,3.37,0.74,Improved,Low
+STU-00199,Germany,Female,21,Undergraduate,4,Arts & Humanities,Private,Restricted,0,2.76,Monthly,Claude,0.7,Writing assignments,19,0,4,13.2,72.6,8.5,4.6,6.2,1,6,0,2.78,0.02,Stable,Low
+STU-00200,United States,Male,19,Undergraduate,1,Medicine & Health,Public,Allowed with disclosure,9,2.59,Several times a day,ChatGPT,20.2,Explaining concepts,11,0,5,33.1,95.6,5.7,2.5,6.8,2,8,0,3.27,0.68,Improved,Medium
+STU-00201,India,Female,22,Undergraduate,4,Engineering,Public,Allowed with disclosure,27,3.3,Daily,ChatGPT,8.2,Research & summaries,27,0,2,11.4,81.9,4.6,2.3,6.9,4,6,0,2.87,-0.43,Declined,Medium
+STU-00202,Germany,Male,19,Undergraduate,2,Social Sciences,Public,Banned,26,2.54,Several times a day,Microsoft Copilot,23.8,Explaining concepts,9,1,5,9.7,67,7.1,2.9,6.5,4,4,0,2.57,0.03,Stable,Medium
+STU-00203,India,Male,27,Postgraduate,1,Medicine & Health,Public,Banned,0,3.58,Weekly,Gemini,2.2,Research & summaries,8,0,3,32.4,100,9.5,5.4,5.6,4,7,0,3.7,0.12,Stable,Medium
+STU-00204,United Kingdom,Female,24,Postgraduate,2,Medicine & Health,Public,Allowed with disclosure,0,3.25,Weekly,Perplexity,3.4,Exam preparation,2,0,3,20.7,81.3,8.3,3.4,7.2,0,4,0,3.39,0.14,Stable,Low
+STU-00205,United States,Female,20,Undergraduate,3,Arts & Humanities,Public,Allowed,13,2.71,Weekly,ChatGPT,0.8,Exam preparation,7,0,3,4.5,63.5,6.5,2.3,5.7,6,4,0,2.3,-0.41,Declined,Low
+STU-00206,India,Male,23,Postgraduate,1,Computer Science,Public,Allowed with disclosure,0,3.16,Never,None,0,,0,0,1,16.3,83.2,7.1,4,7.3,7,4,0,3.86,0.7,Improved,Medium
+STU-00207,Pakistan,Male,20,Undergraduate,1,Engineering,Public,Allowed with disclosure,0,2.86,Daily,ChatGPT,7.2,Explaining concepts,7,1,2,12.5,85.6,3.4,1.2,6.8,2,6,0,3.27,0.41,Improved,Medium
+STU-00208,Nigeria,Male,21,Undergraduate,3,Business & Economics,Private,Restricted,0,2.92,Several times a day,ChatGPT,14.3,Research & summaries,28,0,3,13.3,86.9,11.5,3.8,7.2,2,7,0,2.78,-0.14,Stable,Medium
+STU-00209,Nigeria,Male,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,6,3.15,Several times a day,Perplexity,15.6,Coding help,37,0,4,18.8,83.4,8.4,2.8,6.6,0,8,0,3.16,0.01,Stable,Medium
+STU-00210,United Kingdom,Female,20,Undergraduate,3,Engineering,Public,Restricted,0,3.88,Monthly,Microsoft Copilot,0.6,Exam preparation,8,0,3,22,78.8,7,2,7.6,5,6,0,3.83,-0.05,Stable,Low
+STU-00211,India,Male,18,Undergraduate,1,Social Sciences,Private,Banned,30,2.68,Monthly,Perplexity,0.4,Research & summaries,5,0,1,9,88.5,8.2,2.1,6.3,3,7,0,2.8,0.12,Stable,Medium
+STU-00212,United States,Male,20,Undergraduate,3,Engineering,Public,Restricted,29,3.54,Weekly,ChatGPT,3.4,Research & summaries,20,1,2,12.2,70.9,10.5,6.3,7.1,2,8,0,3.02,-0.52,Declined,High
+STU-00213,United States,Male,19,Undergraduate,2,Social Sciences,Private,Restricted,0,3.02,Weekly,Gemini,0.8,Writing assignments,24,0,1,7.9,99.9,10.3,4.2,8.5,3,4,0,3.03,0.01,Stable,Low
+STU-00214,Pakistan,Female,22,Undergraduate,4,Business & Economics,Public,Allowed,0,2.65,Daily,Gemini,11.1,Writing assignments,49,1,3,9,100,6,2.7,6.9,1,7,0,3.2,0.55,Improved,Low
+STU-00215,India,Female,20,Undergraduate,2,Natural Sciences,Private,Allowed,20,3.33,Daily,ChatGPT,4.3,Writing assignments,51,1,4,11.8,72.1,10.2,5.2,6.3,2,8,0,2.37,-0.96,Declined,High
+STU-00216,United Kingdom,Female,29,Postgraduate,2,Business & Economics,Public,Banned,0,3.08,Daily,Gemini,6.4,Research & summaries,15,0,3,8.8,75.3,3.7,2.1,8.3,1,4,0,3.35,0.27,Improved,Low
+STU-00217,United Kingdom,Male,18,Undergraduate,1,Business & Economics,Public,Banned,0,2.45,Daily,ChatGPT,8.9,Explaining concepts,12,0,3,2.9,80.5,5.4,1.4,6,4,5,0,2.85,0.4,Improved,Low
+STU-00218,Philippines,Male,29,Postgraduate,1,Social Sciences,Public,Allowed with disclosure,28,3.23,Daily,Claude,8.3,Research & summaries,29,0,4,3.8,72,10.6,4.2,6.6,3,9,0,2.25,-0.98,Declined,High
+STU-00219,United States,Male,23,Postgraduate,1,Business & Economics,Public,Allowed with disclosure,0,3.32,Monthly,ChatGPT,0.5,Brainstorming,1,0,5,9.3,88.9,5.4,1.9,7.6,0,2,0,3.74,0.42,Improved,Medium
+STU-00220,United States,Prefer not to say,22,Undergraduate,4,Engineering,Public,Allowed with disclosure,0,2.67,Daily,ChatGPT,11.3,Explaining concepts,7,0,3,17,77,7.5,3.3,5.3,3,7,0,3.11,0.44,Improved,Medium
+STU-00221,Nigeria,Male,20,Undergraduate,3,Medicine & Health,Public,Allowed,28,3.19,Daily,ChatGPT,6.7,Coding help,38,0,2,21.6,88,6.5,1.9,5,3,10,0,3.25,0.06,Stable,High
+STU-00222,Pakistan,Female,18,Undergraduate,1,Medicine & Health,Public,Banned,0,3.37,Daily,ChatGPT,11.6,Research & summaries,13,0,4,26.4,77.2,7.6,1.8,7.4,4,5,0,3.89,0.52,Improved,Low
+STU-00223,Canada,Female,18,Undergraduate,1,Engineering,Private,Allowed with disclosure,5,3.31,Several times a day,ChatGPT,24,Exam preparation,12,0,3,23.4,81.9,12.5,2.2,6.7,4,6,0,3.14,-0.17,Declined,Medium
+STU-00224,United States,Male,22,Postgraduate,1,Computer Science,Public,Allowed,15,3.41,Weekly,DeepSeek,0.9,Research & summaries,25,0,2,21.5,81.9,8.1,2.9,7.2,0,9,0,3.16,-0.25,Declined,High
+STU-00225,Philippines,Male,20,Undergraduate,2,Medicine & Health,Public,Allowed with disclosure,0,2.44,Several times a day,ChatGPT,17.7,Brainstorming,15,1,4,30.1,75.2,9.3,4.4,5.9,2,8,0,2.53,0.09,Stable,Low
+STU-00226,India,Male,18,Undergraduate,1,Engineering,Public,Restricted,21,2.9,Several times a day,Claude,24.7,Research & summaries,27,1,4,24.9,63.7,9,4.8,4.9,2,8,0,2.57,-0.33,Declined,High
+STU-00227,Indonesia,Male,18,Undergraduate,1,Engineering,Public,Restricted,15,2.34,Weekly,DeepSeek,2.8,Research & summaries,12,0,5,17.4,70.1,9.8,6.5,4.7,3,7,0,1.92,-0.42,Declined,High
+STU-00228,India,Female,25,Postgraduate,2,Education,Public,Restricted,9,3.33,Daily,Claude,3.1,Brainstorming,9,1,5,14.3,89,8.3,2.7,6.6,0,5,0,3.73,0.4,Improved,Medium
+STU-00229,United Kingdom,Female,19,Undergraduate,2,Computer Science,Public,Banned,30,3.18,Monthly,ChatGPT,0.3,Explaining concepts,0,0,2,15.1,73.2,7.9,3.6,4.9,4,8,0,2.83,-0.35,Declined,Medium
+STU-00230,Canada,Male,21,Undergraduate,4,Engineering,Public,Banned,0,3.37,Monthly,Gemini,0.3,Writing assignments,11,0,3,25.2,99.1,8.7,1.9,7.2,5,7,0,3.95,0.58,Improved,Low
+STU-00231,Australia,Male,22,Postgraduate,1,Computer Science,Public,Restricted,15,2.93,Several times a day,Gemini,24.7,Explaining concepts,14,0,2,8.4,72.3,10.5,4.4,4.7,5,8,0,1.91,-1.02,Declined,High
+STU-00232,Indonesia,Female,22,Postgraduate,1,Natural Sciences,Private,Allowed,12,3.82,Weekly,Gemini,3.9,Writing assignments,42,0,4,17.1,94.8,7.7,3.4,6.9,3,8,0,3.13,-0.69,Declined,Medium
+STU-00233,Philippines,Female,27,Postgraduate,2,Natural Sciences,Public,Allowed,18,3.47,Daily,Gemini,6.5,Brainstorming,14,1,3,13.3,82.6,6.3,2.1,6.5,1,7,0,2.95,-0.52,Declined,Low
+STU-00234,United Kingdom,Female,19,Undergraduate,1,Engineering,Private,Allowed with disclosure,21,3.08,Monthly,Gemini,0.7,Writing assignments,16,0,4,20.4,88.9,4.8,2.2,4.4,2,8,0,2.98,-0.1,Stable,High
+STU-00235,Philippines,Female,18,Undergraduate,1,Mathematics,Public,Restricted,6,3.03,Daily,DeepSeek,4.9,Coding help,21,0,1,18.4,83.1,5.8,2.4,6.5,2,6,0,3.27,0.24,Improved,Medium
+STU-00236,India,Female,20,Undergraduate,3,Arts & Humanities,Public,Restricted,0,2.65,Weekly,ChatGPT,3.6,Exam preparation,2,0,3,9.5,67,8.8,4.2,5.6,0,5,0,2.53,-0.12,Stable,High
+STU-00237,India,Male,20,Undergraduate,3,Arts & Humanities,Public,Allowed with disclosure,20,3.39,Monthly,Gemini,0.8,Exam preparation,7,0,3,10.5,84.6,7.4,3.1,7.2,4,8,0,3.55,0.16,Improved,Medium
+STU-00238,United States,Female,21,Undergraduate,4,Engineering,Public,Banned,14,2.56,Never,None,0,,0,0,2,28.6,70,8.1,2.6,6.6,4,5,0,2.99,0.43,Improved,Low
+STU-00239,United States,Female,19,Undergraduate,2,Arts & Humanities,Public,Restricted,16,2.84,Monthly,DeepSeek,0.9,Research & summaries,0,0,3,1,72.1,7,2.9,7,6,5,0,2.86,0.02,Stable,Medium
+STU-00240,India,Male,23,Postgraduate,1,Business & Economics,Public,Allowed with disclosure,15,2.01,Daily,Gemini,9.4,Research & summaries,28,0,3,5.1,65.9,6,3,6.7,0,6,0,2.41,0.4,Improved,Medium
+STU-00241,Canada,Male,20,Undergraduate,3,Computer Science,Private,Allowed,0,2.79,Daily,Claude,11,Exam preparation,15,0,3,19.9,72.7,8.8,3.9,7.6,1,7,0,3.16,0.37,Improved,Medium
+STU-00242,India,Male,21,Undergraduate,4,Engineering,Private,Allowed,0,2.79,Weekly,ChatGPT,2.7,Writing assignments,48,0,3,18.8,68,8.2,4.9,6.8,2,8,0,2.33,-0.46,Declined,Medium
+STU-00243,Brazil,Female,19,Undergraduate,2,Medicine & Health,Private,Allowed with disclosure,0,2.7,Never,None,0,,0,0,2,29.2,81.4,7.8,4,7.2,0,9,0,3.1,0.4,Improved,High
+STU-00244,United Kingdom,Female,21,Undergraduate,2,Computer Science,Public,Banned,26,2.95,Weekly,ChatGPT,2.4,Coding help,7,0,3,20.1,94.5,8,2.5,5.1,7,7,0,3.16,0.21,Improved,High
+STU-00245,Canada,Male,18,Undergraduate,1,Arts & Humanities,Private,Allowed with disclosure,9,2.98,Weekly,Gemini,1,Exam preparation,12,0,2,14.9,78.8,5.2,2.5,6,4,4,0,2.87,-0.11,Stable,Low
+STU-00246,United Kingdom,Female,21,Undergraduate,4,Education,Public,Allowed with disclosure,0,2.63,Monthly,DeepSeek,0.6,Explaining concepts,0,0,5,7.5,96.4,2,0.3,6.4,0,5,0,3.26,0.63,Improved,Medium
+STU-00247,United States,Male,18,Undergraduate,1,Mathematics,Public,Allowed with disclosure,9,3.2,Weekly,ChatGPT,2.8,Coding help,23,0,3,24.2,94.3,8,3,5.7,3,7,0,3.59,0.39,Improved,High
+STU-00248,Nigeria,Female,19,Undergraduate,2,Social Sciences,Public,Banned,0,3.23,Daily,ChatGPT,4.4,Brainstorming,13,0,5,18,70.6,6.3,0.7,7.9,2,3,0,3.37,0.14,Stable,Low
+STU-00249,Brazil,Female,21,Undergraduate,4,Education,Private,Allowed with disclosure,8,2.47,Weekly,Claude,2.7,Exam preparation,9,0,4,3.5,67,9.4,2.2,8.2,4,3,0,2.65,0.18,Improved,Low
+STU-00250,Indonesia,Male,19,Undergraduate,2,Business & Economics,Public,Banned,5,2.69,Daily,Claude,8.9,Research & summaries,7,0,4,20.9,79.1,6,2.6,7.6,1,6,0,2.9,0.21,Improved,Medium
+STU-00251,Germany,Female,23,Postgraduate,1,Natural Sciences,Private,Allowed,14,3.51,Weekly,ChatGPT,2.6,Research & summaries,25,0,2,22.1,80.8,10.3,3,6,3,6,0,3.77,0.26,Improved,Low
+STU-00252,Indonesia,Female,21,Undergraduate,4,Mathematics,Public,Allowed with disclosure,13,3.89,Weekly,Perplexity,3.7,Coding help,32,0,1,21.3,90.6,7.5,2.3,4.9,6,10,0,3.64,-0.25,Declined,High
+STU-00253,Philippines,Female,18,Undergraduate,1,Medicine & Health,Private,Allowed with disclosure,28,3.12,Several times a day,ChatGPT,8.7,Brainstorming,29,1,4,10.7,81.1,6.3,2.9,5.4,4,8,0,2.43,-0.69,Declined,High
+STU-00254,Indonesia,Male,20,Undergraduate,3,Law,Public,Allowed with disclosure,0,2.67,Monthly,ChatGPT,0.7,Explaining concepts,0,0,4,20.5,85.5,5.7,3.4,8.6,4,2,0,3.54,0.87,Improved,Medium
+STU-00255,Germany,Female,20,Undergraduate,3,Engineering,Private,Banned,0,2.64,Never,None,0,,0,0,3,23.3,88.8,7.8,3,8.5,0,3,0,3.23,0.59,Improved,High
+STU-00256,United States,Female,22,Postgraduate,1,Arts & Humanities,Public,Restricted,0,3.06,Weekly,DeepSeek,1.5,Writing assignments,26,0,4,1.4,85.8,7.7,2.8,8.1,0,4,0,3,-0.06,Stable,Low
+STU-00257,United Kingdom,Male,21,Undergraduate,4,Business & Economics,Private,Restricted,0,3.28,Weekly,ChatGPT,3.6,Research & summaries,14,0,4,8.2,79.1,6.8,4.2,7.5,3,2,0,2.98,-0.3,Declined,Low
+STU-00258,Germany,Male,20,Undergraduate,3,Medicine & Health,Public,Allowed,25,3.05,Weekly,ChatGPT,3.4,Exam preparation,10,0,3,17.4,75.2,11.3,4.9,6.6,1,9,0,2.55,-0.5,Declined,Low
+STU-00259,Philippines,Male,21,Undergraduate,3,Education,Public,Allowed with disclosure,11,2.84,Never,None,0,,0,0,2,13.8,84.1,8.6,2.3,5.7,3,6,0,2.84,0,Stable,High
+STU-00260,Nigeria,Male,20,Undergraduate,3,Business & Economics,Private,Allowed,7,2.89,Daily,Gemini,5.8,Brainstorming,16,0,3,17.6,76.7,8.7,1.5,5.5,4,6,0,3.01,0.12,Stable,High
+STU-00261,Canada,Female,18,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,29,2.72,Weekly,DeepSeek,1.4,Research & summaries,16,0,3,1,50.9,7.2,2.2,6.5,6,7,0,2.07,-0.65,Declined,Medium
+STU-00262,United States,Male,21,Undergraduate,4,Engineering,Private,Allowed with disclosure,0,3.31,Daily,ChatGPT,11.3,Writing assignments,55,0,3,28.4,89.6,10.1,4.1,7.6,1,8,0,3.23,-0.08,Stable,High
+STU-00263,Germany,Female,28,Postgraduate,1,Business & Economics,Public,Allowed with disclosure,23,3.16,Weekly,Microsoft Copilot,0.8,Research & summaries,28,0,4,3.7,80.3,7.9,2.8,6.3,2,7,0,2.6,-0.56,Declined,Medium
+STU-00264,Germany,Female,19,Undergraduate,2,Computer Science,Public,Allowed with disclosure,0,3.4,Daily,ChatGPT,6.3,Coding help,40,0,5,17.6,94.2,8.9,3.7,5.4,3,5,0,3.45,0.05,Stable,Low
+STU-00265,Canada,Female,21,Undergraduate,3,Medicine & Health,Private,Allowed with disclosure,0,3.52,Daily,ChatGPT,11.9,Explaining concepts,19,0,3,26.6,92.3,9.6,4.5,6.6,5,7,0,3.71,0.19,Improved,Low
+STU-00266,Nigeria,Female,20,Undergraduate,2,Business & Economics,Public,Allowed with disclosure,13,2.97,Weekly,Perplexity,2.6,Exam preparation,8,0,4,11,86.2,5.2,1.1,5.1,2,5,0,3.08,0.11,Stable,High
+STU-00267,United States,Male,25,Postgraduate,1,Education,Public,Allowed with disclosure,0,2.51,Daily,ChatGPT,7.3,Research & summaries,27,0,3,5.4,76.5,9.9,2.3,6.9,1,4,0,2.89,0.38,Improved,Low
+STU-00268,Australia,Female,18,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,13,2.93,Weekly,Microsoft Copilot,1.4,Exam preparation,14,0,4,12.4,72.3,6.1,2.8,6.9,2,6,0,2.92,-0.01,Stable,Low
+STU-00269,Germany,Female,21,Undergraduate,4,Social Sciences,Public,Allowed with disclosure,21,3.82,Weekly,Microsoft Copilot,1.9,Research & summaries,28,0,4,11.3,75,8.5,1,5.9,3,6,0,3.08,-0.74,Declined,Low
+STU-00270,India,Female,21,Undergraduate,4,Arts & Humanities,Private,Allowed with disclosure,0,3.47,Weekly,Microsoft Copilot,3.7,Coding help,30,0,3,21.4,79.4,4.5,1.7,8.3,1,4,0,3.82,0.35,Improved,Low
+STU-00271,United States,Male,22,Postgraduate,1,Medicine & Health,Public,Allowed with disclosure,0,2.83,Daily,ChatGPT,6.7,Exam preparation,7,1,3,23.8,91.3,10,2.8,6.6,0,7,0,3.54,0.71,Improved,High
+STU-00272,United States,Male,22,Undergraduate,4,Computer Science,Private,Restricted,13,2.17,Several times a day,Claude,9.5,Exam preparation,16,0,3,7.4,76.4,8.5,3,6.7,6,8,0,2.18,0.01,Stable,High
+STU-00273,Philippines,Female,22,Undergraduate,3,Arts & Humanities,Public,Restricted,18,2.55,Daily,ChatGPT,5.8,Explaining concepts,12,1,3,12.9,68.9,7.9,4.3,6.4,3,5,0,2.48,-0.07,Stable,Medium
+STU-00274,Canada,Male,21,Undergraduate,3,Business & Economics,Public,Allowed with disclosure,17,2.39,Weekly,Claude,1.9,Explaining concepts,17,1,2,11.1,71.3,3,1.1,6.3,3,6,0,2.66,0.27,Improved,Medium
+STU-00275,Australia,Female,21,Undergraduate,4,Business & Economics,Public,Allowed,25,3.32,Daily,ChatGPT,4.8,Research & summaries,33,0,4,13.8,69.9,8.4,4.1,4.2,2,8,0,2.91,-0.41,Declined,High
+STU-00276,India,Male,20,Undergraduate,3,Engineering,Private,Allowed,0,2.71,Daily,ChatGPT,5.4,Explaining concepts,20,0,3,13.3,80.1,8,2.7,7.4,4,5,0,3.27,0.56,Improved,High
+STU-00277,United States,Female,27,Postgraduate,1,Computer Science,Public,Allowed with disclosure,12,3.03,Several times a day,Perplexity,14.2,Research & summaries,33,1,5,20.6,81.1,7.4,4.2,7,3,10,1,2.83,-0.2,Declined,Medium
+STU-00278,United Kingdom,Female,21,Undergraduate,3,Computer Science,Public,Restricted,28,2.68,Weekly,ChatGPT,0.7,Research & summaries,17,0,3,20.1,63.4,5.4,2.2,5.1,0,10,0,2.6,-0.08,Stable,High
+STU-00279,Philippines,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed,10,3.28,Weekly,ChatGPT,1.6,Explaining concepts,11,0,3,21.4,77.2,4.1,2.2,5.9,6,6,0,3.51,0.23,Improved,Medium
+STU-00280,Germany,Female,21,Undergraduate,3,Social Sciences,Public,Allowed,0,3.31,Daily,DeepSeek,10.6,Explaining concepts,18,0,3,15.4,89,8,4.3,7.2,3,7,0,3.54,0.23,Improved,Medium
+STU-00281,India,Male,19,Undergraduate,1,Natural Sciences,Public,Allowed with disclosure,0,2.75,Weekly,ChatGPT,2.7,Writing assignments,41,0,3,23,77.8,7.6,1.8,8.1,2,5,0,2.66,-0.09,Stable,Low
+STU-00282,Nigeria,Male,19,Undergraduate,2,Computer Science,Public,Restricted,9,3.31,Weekly,DeepSeek,1.6,Coding help,18,1,3,13.1,98.2,7,4.2,6.7,4,5,0,3.33,0.02,Stable,Low
+STU-00283,United Kingdom,Female,20,Undergraduate,2,Social Sciences,Public,Allowed,21,3.14,Weekly,Gemini,2.7,Coding help,22,0,3,10.9,93.1,3.7,1.9,6.6,0,5,1,2.93,-0.21,Declined,Medium
+STU-00284,India,Female,23,Undergraduate,3,Mathematics,Public,Allowed with disclosure,21,3.55,Several times a day,DeepSeek,22.9,Explaining concepts,24,1,4,21.7,93.1,10.7,3.2,6,2,7,0,3.36,-0.19,Declined,Medium
+STU-00285,United Kingdom,Male,29,Postgraduate,1,Medicine & Health,Public,Allowed,0,3.03,Several times a day,ChatGPT,22.7,Writing assignments,70,1,3,27.7,89,8,5.1,8.6,2,7,1,2.68,-0.35,Declined,Low
+STU-00286,Nigeria,Female,18,Undergraduate,1,Education,Public,Allowed with disclosure,6,3.56,Weekly,ChatGPT,2.7,Exam preparation,4,1,2,14.8,86.5,5.7,1.7,6.2,3,5,0,3.64,0.08,Stable,Low
+STU-00287,United States,Male,21,Undergraduate,3,Natural Sciences,Public,Banned,15,2.91,Weekly,ChatGPT,2.5,Writing assignments,21,0,3,2.8,92.9,7,3.2,6.2,2,6,0,2.72,-0.19,Declined,Medium
+STU-00288,Australia,Male,29,Postgraduate,2,Law,Public,Restricted,27,3.11,Monthly,Gemini,0.4,Research & summaries,15,0,4,20.8,80.8,7.1,3.9,6.1,2,9,0,2.55,-0.56,Declined,Medium
+STU-00289,Canada,Male,19,Undergraduate,2,Business & Economics,Private,Allowed with disclosure,17,3.6,Weekly,Gemini,1.8,Exam preparation,11,0,4,6.2,90.4,6.8,2.7,6.7,5,4,0,3.38,-0.22,Declined,Low
+STU-00290,India,Male,21,Undergraduate,4,Computer Science,Public,Allowed with disclosure,12,2.78,Daily,Perplexity,6.1,Explaining concepts,9,0,3,18.2,75.3,5.6,2.8,8.6,3,6,0,2.86,0.08,Stable,Medium
+STU-00291,Brazil,Male,19,Undergraduate,2,Business & Economics,Public,Allowed,0,3.43,Daily,Perplexity,9.4,Research & summaries,24,1,4,15.8,90.8,11,2.6,7.8,2,5,0,3.34,-0.09,Stable,Medium
+STU-00292,United States,Male,21,Undergraduate,4,Arts & Humanities,Public,Restricted,21,2.88,Never,None,0,,0,0,4,1,62.6,3.2,1.9,6,2,6,0,2.46,-0.42,Declined,Medium
+STU-00293,Germany,Male,18,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,0,3.25,Weekly,ChatGPT,2.4,Brainstorming,19,0,3,9.1,93.3,6,0.4,7.9,2,2,0,3.43,0.18,Improved,Low
+STU-00294,India,Female,19,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,0,3.08,Monthly,ChatGPT,0.7,Exam preparation,0,0,3,8.5,79.4,7.2,2.3,6.8,5,4,0,3.17,0.09,Stable,Medium
+STU-00295,Nigeria,Female,18,Undergraduate,1,Arts & Humanities,Public,Allowed with disclosure,26,2.76,Weekly,ChatGPT,2.7,Coding help,29,0,3,1,72.3,5.5,1.1,8.1,4,6,0,2.42,-0.34,Declined,Low
+STU-00296,United States,Female,18,Undergraduate,1,Education,Public,Allowed,0,2.6,Weekly,Gemini,2,Explaining concepts,9,0,4,1,69.3,5,1.9,6.4,6,3,0,3,0.4,Improved,Low
+STU-00297,Brazil,Male,23,Postgraduate,1,Medicine & Health,Private,Allowed,6,3.68,Monthly,Gemini,0.2,Exam preparation,7,0,3,32.2,78.1,7.2,4,5.2,0,10,0,3.37,-0.31,Declined,High
+STU-00298,United Kingdom,Male,20,Undergraduate,3,Social Sciences,Private,Allowed with disclosure,15,3.45,Daily,Perplexity,6.4,Research & summaries,34,0,3,11.6,89.5,8.7,4.1,6.6,2,6,0,3.27,-0.18,Declined,Low
+STU-00299,India,Male,22,Postgraduate,1,Business & Economics,Public,Restricted,0,3.17,Weekly,Microsoft Copilot,1.8,Research & summaries,16,0,2,16,80.3,3.1,1.3,8,3,4,0,3.43,0.26,Improved,Low
+STU-00300,Brazil,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed,6,2.94,Weekly,ChatGPT,2.4,Translation & grammar,19,0,4,32.1,81,7.1,1.5,7.7,0,6,0,3.4,0.46,Improved,High
+STU-00301,United States,Non-binary,20,Undergraduate,3,Arts & Humanities,Public,Restricted,19,3.83,Daily,DeepSeek,10.6,Writing assignments,40,0,4,9.2,74.6,8.4,3.7,5.4,0,5,0,2.62,-1.21,Declined,Low
+STU-00302,Philippines,Female,24,Undergraduate,3,Computer Science,Public,Allowed with disclosure,0,2.85,Several times a day,ChatGPT,23.7,Coding help,41,0,2,11.5,80.6,9.6,1.9,5.6,1,6,0,2.64,-0.21,Declined,High
+STU-00303,Nigeria,Male,20,Undergraduate,3,Computer Science,Private,Restricted,10,3.04,Daily,ChatGPT,11.2,Coding help,26,0,4,7.6,79.7,9.8,4.2,6,2,7,0,3.01,-0.03,Stable,Medium
+STU-00304,India,Female,22,Postgraduate,1,Business & Economics,Public,Restricted,23,3.06,Monthly,Gemini,0.7,Explaining concepts,3,0,2,1,65.1,7.9,1.6,6.9,0,4,0,2.52,-0.54,Declined,Medium
+STU-00305,Pakistan,Male,19,Undergraduate,2,Computer Science,Public,Allowed,13,2.72,Weekly,Gemini,2.7,Coding help,31,0,3,15.1,84.7,6.4,2.5,6.5,1,8,0,2.91,0.19,Improved,High
+STU-00306,Pakistan,Male,21,Undergraduate,1,Engineering,Private,Allowed with disclosure,0,3.61,Daily,Gemini,8.3,Writing assignments,55,0,2,22.1,83.5,6.8,3,6.2,5,8,0,3.22,-0.39,Declined,Low
+STU-00307,India,Male,19,Undergraduate,2,Social Sciences,Public,Restricted,0,3.56,Several times a day,ChatGPT,19.6,Explaining concepts,17,1,4,12.6,86.9,8.8,3.5,6.3,0,4,0,3.47,-0.09,Stable,Low
+STU-00308,United States,Male,19,Undergraduate,1,Education,Private,Restricted,15,3.21,Daily,Perplexity,11.8,Exam preparation,11,0,3,12.7,97.7,9.7,4.1,5.4,4,6,0,3.19,-0.02,Stable,High
+STU-00309,Brazil,Female,19,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,12,2.7,Weekly,Perplexity,4,Translation & grammar,11,0,1,13.9,60.8,6.9,5,4.7,2,9,0,2.43,-0.27,Declined,Medium
+STU-00310,United Kingdom,Female,20,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,0,2.43,Daily,Perplexity,9.1,Research & summaries,29,0,3,7,88.5,10.1,5.9,7.6,5,4,0,2.48,0.05,Stable,Low
+STU-00311,Brazil,Female,19,Undergraduate,1,Computer Science,Public,Allowed with disclosure,6,3.05,Daily,ChatGPT,7.7,Coding help,34,0,3,16.2,87.8,6.8,2.8,5.5,5,4,0,3.12,0.07,Stable,Medium
+STU-00312,United Kingdom,Male,20,Undergraduate,2,Medicine & Health,Public,Allowed with disclosure,14,3.29,Weekly,ChatGPT,1.3,Research & summaries,22,0,3,24.1,87.1,6.8,3.7,5.9,4,5,0,3.46,0.17,Improved,Low
+STU-00313,Pakistan,Male,21,Undergraduate,4,Engineering,Public,Allowed with disclosure,0,3.35,Weekly,Gemini,1.1,Explaining concepts,8,0,3,16.5,80.7,8.5,4.4,7.9,3,6,0,3.28,-0.07,Stable,Medium
+STU-00314,Australia,Female,19,Undergraduate,2,Arts & Humanities,Private,Allowed,0,3.17,Weekly,Microsoft Copilot,2.3,Research & summaries,15,0,3,10.8,89.1,6.5,2.6,6.9,4,3,0,3.15,-0.02,Stable,Medium
+STU-00315,United Kingdom,Male,23,Undergraduate,2,Natural Sciences,Private,Restricted,0,3.43,Daily,Microsoft Copilot,8.8,Explaining concepts,4,0,2,19.1,100,6.7,3.2,7.2,1,8,0,3.51,0.08,Stable,High
+STU-00316,United Kingdom,Male,19,Undergraduate,1,Engineering,Private,Allowed with disclosure,29,2.78,Weekly,Microsoft Copilot,3.3,Writing assignments,44,0,5,10.9,54.1,7.4,1.8,6.4,3,7,0,2.18,-0.6,Declined,Low
+STU-00317,India,Female,18,Undergraduate,1,Natural Sciences,Private,Allowed,7,3.03,Daily,Gemini,10.5,Translation & grammar,23,0,3,15.8,75.4,7.9,3.8,7.8,0,6,0,2.78,-0.25,Declined,High
+STU-00318,United States,Female,18,Undergraduate,1,Natural Sciences,Private,Allowed with disclosure,30,2.8,Weekly,Claude,3,Writing assignments,30,0,2,10.6,71.5,4.7,1.7,6.8,3,7,0,2.61,-0.19,Declined,High
+STU-00319,United States,Male,21,Undergraduate,4,Arts & Humanities,Private,Allowed,12,3.98,Monthly,ChatGPT,0.3,Research & summaries,19,0,3,12,77.4,6,3.5,6.5,4,4,0,3.26,-0.72,Declined,Low
+STU-00320,Brazil,Female,20,Undergraduate,3,Business & Economics,Public,Allowed with disclosure,0,2.87,Daily,ChatGPT,9.8,Research & summaries,30,0,4,12,88.1,6.8,3,6.9,1,6,0,3.31,0.44,Improved,Low
+STU-00321,India,Female,19,Undergraduate,2,Business & Economics,Private,Restricted,14,2.6,Daily,Gemini,7,Exam preparation,1,1,3,10,78.9,6.1,2.9,5.8,3,5,0,3,0.4,Improved,High
+STU-00322,Nigeria,Male,18,Undergraduate,1,Arts & Humanities,Public,Allowed with disclosure,10,2.39,Monthly,ChatGPT,0.4,Writing assignments,26,0,4,1.7,74.4,5.6,2.4,7.9,2,4,0,2.38,-0.01,Stable,Low
+STU-00323,Indonesia,Female,23,Postgraduate,1,Medicine & Health,Private,Allowed,0,3.08,Several times a day,ChatGPT,18.8,Explaining concepts,26,0,3,25.9,87.4,8.8,3.4,6.3,0,7,0,3.33,0.25,Improved,High
+STU-00324,United States,Male,20,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,0,3.73,Weekly,ChatGPT,3.9,Research & summaries,23,0,2,18.8,86.4,8.5,1.2,7.1,3,4,0,3.61,-0.12,Stable,Low
+STU-00325,India,Female,23,Postgraduate,1,Medicine & Health,Private,Restricted,0,3.14,Daily,ChatGPT,4.1,Research & summaries,26,0,2,23.5,78.9,8.7,3.4,7.4,6,3,0,3.22,0.08,Stable,Low
+STU-00326,India,Female,21,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,0,1.9,Several times a day,ChatGPT,18.5,Translation & grammar,30,1,4,10.6,81,9.3,3.4,5.9,0,10,0,2.02,0.12,Stable,High
+STU-00327,Germany,Female,19,Undergraduate,2,Engineering,Public,Allowed with disclosure,15,3.28,Weekly,ChatGPT,3.5,Exam preparation,12,1,4,15.7,75.1,7.7,2.9,6.9,2,7,0,2.89,-0.39,Declined,Medium
+STU-00328,United Kingdom,Female,22,Undergraduate,4,Computer Science,Private,Banned,28,2.5,Daily,DeepSeek,9.5,Coding help,11,0,3,7.7,61.7,5.6,1,7.2,4,7,0,2.58,0.08,Stable,High
+STU-00329,Nigeria,Female,21,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,15,2.59,Daily,ChatGPT,10.8,Explaining concepts,18,0,2,7.9,73.8,6.9,3.5,6.1,2,4,0,2.48,-0.11,Stable,Low
+STU-00330,United Kingdom,Female,22,Undergraduate,1,Arts & Humanities,Public,Restricted,0,3.29,Monthly,ChatGPT,0.5,Brainstorming,12,0,3,19,86.5,4.6,2.2,5.5,5,7,0,3.34,0.05,Stable,Medium
+STU-00331,Indonesia,Female,22,Undergraduate,4,Mathematics,Public,Restricted,17,3,Monthly,ChatGPT,0.8,Coding help,3,0,4,15,74,11,7.4,5.5,5,10,0,2.55,-0.45,Declined,High
+STU-00332,United Kingdom,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed,15,2.77,Never,None,0,,0,0,4,30.7,77,4.5,1,6.6,3,9,0,3.21,0.44,Improved,High
+STU-00333,Australia,Female,19,Undergraduate,2,Business & Economics,Public,Allowed with disclosure,0,3.67,Several times a day,Gemini,10,Exam preparation,15,1,4,13.8,84.9,6.5,2.1,6.8,2,6,0,3.56,-0.11,Stable,High
+STU-00334,Philippines,Male,19,Undergraduate,2,Social Sciences,Public,Restricted,17,3.82,Weekly,Gemini,2.9,Brainstorming,11,0,1,19.7,70.7,6.3,2.4,5,1,8,0,3.06,-0.76,Declined,High
+STU-00335,Germany,Male,22,Undergraduate,4,Arts & Humanities,Public,Banned,0,2.33,Several times a day,ChatGPT,20.9,Research & summaries,24,1,3,13.8,81.7,6.4,2.8,7.8,4,2,0,2.81,0.48,Improved,Low
+STU-00336,United States,Female,20,Undergraduate,2,Medicine & Health,Public,Allowed,0,3.46,Daily,DeepSeek,3.7,Explaining concepts,20,0,5,17.8,88.1,5,1.8,6.3,2,6,0,3.6,0.14,Stable,Low
+STU-00337,United States,Non-binary,19,Undergraduate,2,Business & Economics,Private,Restricted,0,3.1,Daily,ChatGPT,6.3,Explaining concepts,10,0,5,9.6,97.3,6.5,1.2,7.3,0,5,0,3.61,0.51,Improved,Medium
+STU-00338,United States,Male,24,Postgraduate,2,Mathematics,Public,Banned,18,2.84,Weekly,Gemini,0.7,Explaining concepts,9,0,4,13.9,71.6,6.8,2.4,5.9,1,7,0,2.82,-0.02,Stable,High
+STU-00339,Canada,Male,20,Undergraduate,3,Engineering,Public,Allowed with disclosure,7,3.09,Daily,ChatGPT,3.2,Exam preparation,14,0,4,18.3,90,4.8,1.3,9,3,4,0,3.53,0.44,Improved,Low
+STU-00340,Nigeria,Male,21,Undergraduate,4,Arts & Humanities,Public,Allowed with disclosure,11,2.46,Weekly,ChatGPT,2.4,Explaining concepts,12,0,2,4.6,77.5,8.2,4.1,6.4,4,5,0,1.9,-0.56,Declined,Low
+STU-00341,United States,Female,21,Undergraduate,3,Natural Sciences,Private,Restricted,9,2.58,Daily,ChatGPT,11.9,Exam preparation,7,1,2,15.2,88.4,10.1,3.5,8.3,1,3,0,3,0.42,Improved,Medium
+STU-00342,United States,Male,18,Undergraduate,1,Computer Science,Public,Allowed with disclosure,0,3,Weekly,DeepSeek,2.4,Coding help,24,0,3,21,88.2,6.5,1.7,6.8,2,5,0,3.26,0.26,Improved,Low
+STU-00343,Nigeria,Female,26,Postgraduate,2,Mathematics,Public,Allowed with disclosure,12,3.54,Daily,Gemini,3.7,Exam preparation,2,0,3,6.7,83.3,2.7,0.7,8.3,6,2,0,3.39,-0.15,Declined,Low
+STU-00344,Pakistan,Female,23,Undergraduate,2,Engineering,Public,Allowed,18,3.22,Several times a day,Claude,24.8,Writing assignments,69,1,3,8.4,83.3,7.1,2.7,6,4,7,0,2.34,-0.88,Declined,High
+STU-00345,India,Male,19,Undergraduate,2,Natural Sciences,Public,Allowed with disclosure,0,2.31,Daily,Gemini,5.1,Brainstorming,22,0,1,11.5,89.8,8.8,5.2,4.6,0,5,0,2.12,-0.19,Declined,High
+STU-00346,Indonesia,Female,19,Undergraduate,1,Computer Science,Public,Allowed,0,2.36,Daily,ChatGPT,11.1,Explaining concepts,12,1,4,21.3,84.9,8.6,5.4,7.3,6,4,0,3.1,0.74,Improved,Low
+STU-00347,Nigeria,Female,18,Undergraduate,1,Medicine & Health,Public,Allowed with disclosure,6,2.5,Monthly,ChatGPT,0.4,Exam preparation,11,0,2,31.1,83.1,3.9,1.6,5.5,2,7,0,3.02,0.52,Improved,Low
+STU-00348,United States,Male,21,Undergraduate,4,Computer Science,Public,Allowed,14,3.58,Several times a day,ChatGPT,14.4,Coding help,55,0,3,17.4,82.2,10.3,5,6.9,4,6,0,3.29,-0.29,Declined,Medium
+STU-00349,United States,Female,19,Undergraduate,2,Social Sciences,Public,Banned,20,2.59,Monthly,Gemini,0.7,Explaining concepts,4,0,2,7.6,61.1,4.6,1.1,6.7,6,3,0,2.29,-0.3,Declined,Medium
+STU-00350,Germany,Male,24,Undergraduate,3,Engineering,Public,Restricted,0,3.13,Monthly,ChatGPT,0.5,Explaining concepts,0,0,2,22.5,83.7,3.4,0.9,7.4,4,3,0,3.58,0.45,Improved,Low
+STU-00351,India,Female,20,Undergraduate,2,Computer Science,Public,Allowed with disclosure,0,2.63,Several times a day,Gemini,17,Explaining concepts,13,0,4,9,87.8,9.1,4.7,7.6,7,3,0,3.19,0.56,Improved,Low
+STU-00352,Nigeria,Male,20,Undergraduate,3,Social Sciences,Private,Allowed with disclosure,21,2.24,Weekly,Claude,2.6,Explaining concepts,2,0,5,11.9,65.6,4.4,1.1,5.5,7,6,0,2.24,0,Stable,High
+STU-00353,Nigeria,Male,20,Undergraduate,3,Engineering,Public,Allowed with disclosure,0,2.8,Daily,ChatGPT,5.5,Explaining concepts,20,0,2,15.3,92.4,6.1,1.7,6.7,3,6,0,3.03,0.23,Improved,Medium
+STU-00354,Nigeria,Female,18,Undergraduate,1,Social Sciences,Private,Restricted,5,3.7,Daily,ChatGPT,7.6,Translation & grammar,8,0,2,8.5,74.4,6.3,2.6,7.3,0,7,0,3.3,-0.4,Declined,High
+STU-00355,India,Female,19,Undergraduate,2,Computer Science,Public,Restricted,19,3.81,Several times a day,Gemini,12.7,Coding help,29,0,4,13.8,75,11.4,5.7,5.4,2,7,0,3.23,-0.58,Declined,Medium
+STU-00356,Nigeria,Male,20,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,0,3.2,Weekly,DeepSeek,1.3,Explaining concepts,4,1,4,11.1,100,10.1,5.5,5.5,3,5,0,3.44,0.24,Improved,Medium
+STU-00357,United Kingdom,Female,19,Undergraduate,2,Business & Economics,Public,Restricted,0,3.16,Weekly,ChatGPT,3.9,Explaining concepts,8,0,1,14.2,78.2,6.4,3.7,6.8,4,5,0,3.49,0.33,Improved,Low
+STU-00358,Pakistan,Prefer not to say,19,Undergraduate,2,Business & Economics,Public,Allowed with disclosure,6,3.41,Daily,ChatGPT,9.5,Exam preparation,15,0,4,12.8,87.4,7.2,2.9,6.5,1,8,0,3.35,-0.06,Stable,Medium
+STU-00359,United States,Non-binary,20,Undergraduate,2,Social Sciences,Public,Allowed with disclosure,15,2.67,Several times a day,Claude,17.2,Writing assignments,58,1,3,6.1,77,8.1,3.5,7.3,1,6,0,2.42,-0.25,Declined,Medium
+STU-00360,United States,Female,24,Postgraduate,2,Engineering,Public,Allowed,0,3.21,Weekly,Claude,1.3,Explaining concepts,15,0,1,22.2,69.8,7.9,3.1,7.5,6,5,0,3.19,-0.02,Stable,Low
+STU-00361,Canada,Female,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,12,2.55,Daily,ChatGPT,7.2,Brainstorming,19,0,3,10.9,73.6,7.3,4.4,5.5,4,9,0,2.33,-0.22,Declined,High
+STU-00362,Brazil,Male,22,Undergraduate,4,Natural Sciences,Public,Allowed,15,3.2,Weekly,ChatGPT,1,Explaining concepts,14,0,3,4.3,68.1,5.9,2.1,4.6,1,9,0,2.97,-0.23,Declined,High
+STU-00363,Nigeria,Male,20,Undergraduate,3,Medicine & Health,Public,Restricted,0,2.53,Monthly,ChatGPT,0.3,Explaining concepts,5,0,3,18.8,85.1,5.1,2.1,7.8,2,5,0,2.86,0.33,Improved,Low
+STU-00364,Indonesia,Female,22,Postgraduate,1,Business & Economics,Private,Restricted,0,2.6,Daily,ChatGPT,3.6,Writing assignments,36,1,4,14.2,69.2,5.4,2.7,6.1,5,5,0,2.62,0.02,Stable,Low
+STU-00365,United States,Non-binary,21,Undergraduate,3,Engineering,Public,Allowed with disclosure,0,3.1,Weekly,ChatGPT,3.9,Writing assignments,29,0,1,20.5,91,11.2,2.3,7.2,7,5,0,3.89,0.79,Improved,Low
+STU-00366,United States,Male,21,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,15,2.6,Weekly,ChatGPT,2.3,Translation & grammar,7,0,4,11.5,63.8,6,3,5.6,2,7,0,2.09,-0.51,Declined,Medium
+STU-00367,Pakistan,Female,20,Undergraduate,3,Medicine & Health,Public,Allowed,0,3.12,Daily,ChatGPT,7.2,Explaining concepts,9,0,2,17.5,92.3,9.9,2.1,7.8,2,4,0,3.83,0.71,Improved,Low
+STU-00368,Germany,Prefer not to say,20,Undergraduate,3,Engineering,Private,Allowed with disclosure,13,3.24,Daily,ChatGPT,6.4,Explaining concepts,8,1,3,22.7,96.4,8.8,5.3,7,5,6,0,3.6,0.36,Improved,Low
+STU-00369,Brazil,Male,20,Undergraduate,3,Medicine & Health,Public,Banned,7,3.26,Weekly,ChatGPT,1.8,Research & summaries,17,1,3,26.1,88.8,5.5,1.1,6.6,2,7,0,3.49,0.23,Improved,Medium
+STU-00370,India,Female,21,Undergraduate,4,Natural Sciences,Public,Allowed with disclosure,11,3,Daily,ChatGPT,8.5,Explaining concepts,9,0,1,11.3,86.4,9.5,4.5,5.5,1,9,0,2.59,-0.41,Declined,Medium
+STU-00371,Philippines,Male,24,Undergraduate,3,Arts & Humanities,Public,Restricted,0,3.31,Never,None,0,,0,0,4,17.4,91.5,3.1,1.7,5.1,1,6,0,3.71,0.4,Improved,High
+STU-00372,United States,Female,19,Undergraduate,2,Medicine & Health,Private,Restricted,0,3.2,Weekly,ChatGPT,2.2,Exam preparation,9,0,3,29.1,87.2,5.9,3.5,7.3,2,6,0,3.34,0.14,Stable,Low
+STU-00373,Canada,Male,20,Undergraduate,2,Computer Science,Public,Banned,30,3.15,Weekly,Claude,1.9,Coding help,20,0,3,16.2,77.4,5.3,0.7,5.6,0,8,0,2.87,-0.28,Declined,High
+STU-00374,United States,Female,20,Undergraduate,2,Medicine & Health,Public,Allowed,0,3.32,Weekly,Perplexity,1.7,Explaining concepts,10,1,3,23.7,82.4,9.1,5.8,6.9,1,6,0,3.42,0.1,Stable,Low
+STU-00375,Indonesia,Male,18,Undergraduate,1,Natural Sciences,Public,Restricted,16,2.82,Weekly,ChatGPT,2.8,Explaining concepts,3,0,2,15.3,83.4,7.4,1.9,8.7,1,5,0,3.16,0.34,Improved,Medium
+STU-00376,United States,Female,19,Undergraduate,1,Business & Economics,Public,Banned,0,2.76,Never,None,0,,0,0,2,15.4,73.8,5.1,1,9.3,2,5,0,2.99,0.23,Improved,Low
+STU-00377,Canada,Non-binary,18,Undergraduate,1,Social Sciences,Public,Restricted,0,3.06,Several times a day,Microsoft Copilot,22.7,Explaining concepts,19,1,5,1.3,91.6,7.5,2.8,6.3,2,6,0,2.71,-0.35,Declined,Medium
+STU-00378,United Kingdom,Male,18,Undergraduate,1,Arts & Humanities,Private,Restricted,0,2.57,Monthly,DeepSeek,0.9,Explaining concepts,10,0,3,13.4,84.3,6.4,3.1,7.9,7,4,1,2.91,0.34,Improved,Low
+STU-00379,India,Female,18,Undergraduate,1,Business & Economics,Private,Allowed with disclosure,0,2.93,Weekly,ChatGPT,3.6,Explaining concepts,5,0,4,20.5,78.7,5.8,2.3,8.1,3,5,0,3.41,0.48,Improved,Low
+STU-00380,United States,Female,20,Undergraduate,2,Computer Science,Public,Allowed with disclosure,0,3.64,Daily,ChatGPT,8.2,Explaining concepts,15,0,2,16.2,86.4,8.3,4.8,6,2,7,0,3.35,-0.29,Declined,Medium
+STU-00381,Nigeria,Male,19,Undergraduate,2,Natural Sciences,Public,Allowed with disclosure,8,3.35,Daily,Gemini,3.1,Exam preparation,12,1,4,14.9,64.7,7.6,3.4,5.3,2,9,0,3.1,-0.25,Declined,Medium
+STU-00382,Brazil,Female,18,Undergraduate,1,Engineering,Public,Allowed with disclosure,14,2.59,Several times a day,DeepSeek,10.9,Explaining concepts,18,1,4,11.2,88,4.8,1.6,6.8,2,5,0,3.07,0.48,Improved,Medium
+STU-00383,Philippines,Female,18,Undergraduate,1,Mathematics,Private,Restricted,7,3.37,Monthly,ChatGPT,0.4,Coding help,3,0,4,23.9,81.2,4.6,2.7,6.3,0,9,0,3.71,0.34,Improved,High
+STU-00384,Pakistan,Male,22,Postgraduate,1,Business & Economics,Public,Allowed,0,2.59,Never,None,0,,0,0,1,16.7,73.8,5.5,2.3,5.7,4,3,0,2.72,0.13,Stable,Low
+STU-00385,United States,Female,20,Undergraduate,2,Social Sciences,Private,Restricted,8,3.1,Never,None,0,,0,0,1,16.6,85.3,8.9,4.2,5.2,6,5,0,3.05,-0.05,Stable,Medium
+STU-00386,Indonesia,Male,22,Undergraduate,1,Medicine & Health,Private,Allowed with disclosure,8,2.93,Weekly,Microsoft Copilot,1.6,Explaining concepts,16,0,4,21.1,89.2,7.1,3.7,6.1,7,7,0,2.95,0.02,Stable,High
+STU-00387,United States,Male,22,Undergraduate,1,Social Sciences,Public,Restricted,0,3.21,Monthly,ChatGPT,0.4,Explaining concepts,1,0,3,8.8,79.2,8.5,2.8,7.7,1,4,0,3.25,0.04,Stable,Medium
+STU-00388,Pakistan,Female,18,Undergraduate,1,Computer Science,Private,Allowed,0,2.58,Never,None,0,,0,0,2,17.1,80,7.3,2.5,7.5,0,4,0,2.57,-0.01,Stable,Medium
+STU-00389,Australia,Female,18,Undergraduate,1,Engineering,Public,Allowed with disclosure,0,2.43,Weekly,Gemini,2.5,Exam preparation,0,0,4,17.8,80.8,6.8,2.6,7.5,1,5,0,2.84,0.41,Improved,Low
+STU-00390,Germany,Male,18,Undergraduate,1,Arts & Humanities,Public,Allowed with disclosure,11,3.65,Weekly,ChatGPT,0.9,Exam preparation,8,0,4,1.5,93.7,4.3,2.7,6.6,2,5,0,3.39,-0.26,Declined,Low
+STU-00391,United Kingdom,Male,26,Postgraduate,2,Natural Sciences,Public,Allowed,6,2.44,Weekly,Gemini,1.7,Explaining concepts,6,0,2,14.3,84.6,4.7,2.8,6.9,2,3,0,2.98,0.54,Improved,Low
+STU-00392,Germany,Female,21,Undergraduate,3,Social Sciences,Public,Restricted,22,3.5,Daily,Microsoft Copilot,6.6,Explaining concepts,9,1,4,12.9,84.2,6.2,3.9,5.4,7,7,0,3.09,-0.41,Declined,High
+STU-00393,United States,Male,22,Undergraduate,1,Natural Sciences,Public,Allowed with disclosure,0,2.37,Weekly,Perplexity,0.8,Exam preparation,2,0,3,20.9,66.4,2.2,0.8,7.3,1,5,0,2.79,0.42,Improved,Medium
+STU-00394,India,Female,23,Undergraduate,4,Natural Sciences,Public,Allowed with disclosure,0,3.72,Daily,ChatGPT,4.2,Research & summaries,35,0,5,16.4,78,7.5,1.8,7.7,2,4,0,3.66,-0.06,Stable,Low
+STU-00395,Nigeria,Female,19,Undergraduate,2,Engineering,Private,Allowed with disclosure,0,3.33,Daily,ChatGPT,9.5,Research & summaries,33,0,3,17.7,76.2,4.3,0.9,5.3,1,8,0,2.97,-0.36,Declined,High
+STU-00396,Canada,Female,18,Undergraduate,1,Natural Sciences,Public,Allowed with disclosure,15,3.09,Never,None,0,,0,0,2,9.7,76.8,6.8,2.9,7.5,0,6,0,3.01,-0.08,Stable,High
+STU-00397,United States,Female,22,Undergraduate,2,Arts & Humanities,Private,Allowed,6,3.3,Monthly,Claude,0.3,Research & summaries,11,0,3,12.9,68.8,6.5,2,7.6,3,7,0,2.86,-0.44,Declined,High
+STU-00398,India,Female,20,Undergraduate,3,Social Sciences,Private,Restricted,0,2.32,Weekly,ChatGPT,3.1,Writing assignments,25,1,3,11.6,88.7,9.1,3.6,8,2,5,0,2.52,0.2,Improved,Medium
+STU-00399,Canada,Female,23,Postgraduate,2,Computer Science,Public,Allowed,14,3.16,Weekly,Claude,1.1,Explaining concepts,6,0,3,3.7,70.4,8.3,4.6,5.5,0,9,0,2.53,-0.63,Declined,High
+STU-00400,Pakistan,Male,29,Postgraduate,1,Engineering,Public,Restricted,30,3.79,Monthly,DeepSeek,0.5,Coding help,4,0,3,21.1,63.5,8.2,2.3,6.9,4,5,0,3.46,-0.33,Declined,High
+STU-00401,India,Prefer not to say,21,Undergraduate,4,Computer Science,Private,Restricted,8,3.57,Weekly,DeepSeek,3.2,Writing assignments,31,0,3,21.1,94.2,10.2,4.6,5.8,7,6,0,3.3,-0.27,Declined,Medium
+STU-00402,India,Female,21,Undergraduate,4,Social Sciences,Public,Restricted,14,2.95,Weekly,Claude,3.7,Translation & grammar,11,0,2,17.9,70.9,6,2.7,5.8,7,6,1,2.57,-0.38,Declined,High
+STU-00403,India,Male,20,Undergraduate,3,Computer Science,Public,Restricted,14,2.69,Daily,Gemini,5.6,Research & summaries,18,1,2,6,85.1,4,1.7,5.1,2,7,0,2.44,-0.25,Declined,High
+STU-00404,Germany,Male,21,Undergraduate,4,Law,Public,Allowed,0,3.14,Never,None,0,,0,0,1,27.2,65.1,10.1,3.2,5.9,0,10,0,3.22,0.08,Stable,Medium
+STU-00405,Canada,Male,21,Undergraduate,4,Social Sciences,Public,Banned,11,3.26,Never,None,0,,0,0,1,13.5,84.6,5.4,2.2,6.1,5,5,0,3.39,0.13,Stable,Medium
+STU-00406,India,Male,20,Undergraduate,2,Engineering,Public,Banned,7,2.9,Weekly,Gemini,2.3,Explaining concepts,1,0,3,25.3,85.8,5,1.1,6.8,1,6,0,3.31,0.41,Improved,High
+STU-00407,Indonesia,Female,21,Undergraduate,4,Natural Sciences,Public,Allowed,0,3.08,Weekly,Microsoft Copilot,2.3,Writing assignments,48,0,4,13.2,73,9.6,4.1,6.3,5,8,0,2.85,-0.23,Declined,Medium
+STU-00408,Germany,Male,21,Undergraduate,4,Natural Sciences,Public,Allowed with disclosure,22,2.8,Several times a day,ChatGPT,18.3,Coding help,38,0,2,13.6,71.1,8.5,3.2,7.4,1,5,1,2.85,0.05,Stable,Low
+STU-00409,United States,Non-binary,21,Undergraduate,4,Medicine & Health,Private,Restricted,0,2.94,Daily,ChatGPT,11.8,Translation & grammar,10,1,2,30.8,90.6,4.8,2.1,7,2,7,0,3.59,0.65,Improved,Low
+STU-00410,Nigeria,Female,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,0,3.03,Weekly,ChatGPT,1.2,Research & summaries,20,0,1,14.4,85.2,4.6,1.5,6.8,1,6,0,3,-0.03,Stable,Medium
+STU-00411,India,Female,22,Undergraduate,4,Engineering,Private,Banned,0,3.32,Several times a day,ChatGPT,15.8,Writing assignments,37,1,4,27.1,74.9,8.6,4.8,5.5,1,9,0,2.96,-0.36,Declined,High
+STU-00412,United Kingdom,Female,21,Undergraduate,4,Law,Public,Allowed with disclosure,0,2.65,Daily,Gemini,9.6,Explaining concepts,11,1,3,23.3,92.8,8.6,4.7,7.1,3,6,0,2.89,0.24,Improved,Low
+STU-00413,Nigeria,Female,20,Undergraduate,3,Medicine & Health,Public,Restricted,13,3.69,Several times a day,ChatGPT,13.3,Research & summaries,34,0,3,19.6,59.4,8.8,3.2,7.8,7,4,0,3.21,-0.48,Declined,Low
+STU-00414,United Kingdom,Male,23,Undergraduate,3,Arts & Humanities,Private,Restricted,19,2.86,Weekly,Claude,2.4,Explaining concepts,14,0,3,1,80.8,8.5,1.3,7.7,2,4,0,2.81,-0.05,Stable,Low
+STU-00415,India,Female,18,Undergraduate,1,Arts & Humanities,Public,Allowed with disclosure,0,2.5,Weekly,ChatGPT,3.5,Exam preparation,14,0,3,3.5,83.9,6.6,3,5.8,6,2,0,2.59,0.09,Stable,Low
+STU-00416,Philippines,Female,20,Undergraduate,2,Social Sciences,Public,Allowed with disclosure,0,3.05,Monthly,Gemini,0.6,Exam preparation,0,0,4,17.4,86,6.2,3.2,7.2,1,3,0,3.2,0.15,Improved,Low
+STU-00417,United States,Male,29,Postgraduate,2,Arts & Humanities,Private,Restricted,0,2.7,Weekly,Perplexity,3.4,Writing assignments,26,0,3,8,83.5,7.2,3.7,7.9,0,7,0,2.3,-0.4,Declined,Low
+STU-00418,India,Female,20,Undergraduate,2,Medicine & Health,Public,Allowed with disclosure,17,2.63,Weekly,ChatGPT,0.6,Writing assignments,35,0,3,24.9,77.3,6.8,2.2,6.8,4,7,0,2.49,-0.14,Stable,Medium
+STU-00419,India,Female,18,Undergraduate,1,Medicine & Health,Public,Allowed,0,2.66,Daily,Gemini,11.3,Brainstorming,15,0,4,28.8,83.5,8.9,1.6,8.8,3,5,0,3.33,0.67,Improved,Low
+STU-00420,Indonesia,Female,19,Undergraduate,2,Arts & Humanities,Public,Restricted,21,3.19,Never,None,0,,0,0,4,13.9,66.5,5.7,1,6.2,5,6,0,2.55,-0.64,Declined,Medium
+STU-00421,India,Female,21,Undergraduate,4,Engineering,Public,Allowed with disclosure,0,3.33,Weekly,ChatGPT,3.1,Explaining concepts,17,0,3,24.1,97.7,6.6,1.1,6.4,0,7,0,3.34,0.01,Stable,High
+STU-00422,Philippines,Female,19,Undergraduate,2,Social Sciences,Private,Allowed with disclosure,0,2.97,Weekly,ChatGPT,2.6,Research & summaries,20,0,2,8.7,93.2,2.7,1.7,7.4,4,4,0,3.46,0.49,Improved,Low
+STU-00423,United States,Female,21,Undergraduate,2,Social Sciences,Public,Banned,23,3.28,Weekly,Gemini,2,Exam preparation,8,1,4,12.7,64.7,10.4,3.7,7.5,2,4,0,2.89,-0.39,Declined,Low
+STU-00424,Germany,Female,22,Postgraduate,1,Business & Economics,Private,Banned,0,3.15,Monthly,Gemini,0.5,Writing assignments,14,0,2,10.6,69.1,5.4,2.7,8.9,6,2,0,3.17,0.02,Stable,Low
+STU-00425,Nigeria,Male,19,Undergraduate,1,Medicine & Health,Public,Allowed,21,3.09,Monthly,DeepSeek,0.2,Exam preparation,8,0,2,20.9,81.7,5.6,3.2,5.1,7,8,0,2.88,-0.21,Declined,High
+STU-00426,United States,Male,20,Undergraduate,3,Arts & Humanities,Public,Banned,0,2.97,Monthly,Microsoft Copilot,0.2,Writing assignments,14,0,2,11,82.9,9.1,2.3,4.9,0,7,0,2.69,-0.28,Declined,High
+STU-00427,India,Female,19,Undergraduate,1,Social Sciences,Private,Allowed,10,2.36,Never,None,0,,0,0,1,8.6,54.4,9,4.3,6,1,7,0,1.95,-0.41,Declined,Medium
+STU-00428,Nigeria,Male,27,Postgraduate,2,Social Sciences,Private,Allowed with disclosure,28,3.46,Weekly,Microsoft Copilot,3.1,Explaining concepts,13,0,4,12.7,83.5,4.5,2.5,6.9,1,8,0,3.21,-0.25,Declined,High
+STU-00429,United States,Male,21,Undergraduate,4,Engineering,Private,Allowed,0,2.7,Monthly,ChatGPT,0.9,Writing assignments,16,0,3,21.4,83.2,4.6,1.5,6.7,2,6,0,2.92,0.22,Improved,High
+STU-00430,Australia,Female,20,Undergraduate,3,Computer Science,Public,Allowed,0,2.56,Daily,Claude,5.2,Coding help,43,0,5,15.9,73.2,11.7,3.5,7.3,3,8,0,2.65,0.09,Stable,High
+STU-00431,India,Male,20,Undergraduate,2,Engineering,Public,Allowed with disclosure,0,2.58,Never,None,0,,0,0,1,20.9,71.2,7.5,2.8,6.3,0,6,0,2.7,0.12,Stable,Low
+STU-00432,Australia,Male,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,5,3.28,Weekly,ChatGPT,2.1,Coding help,30,0,4,10.1,79.5,8.4,5.9,7.4,4,3,0,2.87,-0.41,Declined,Low
+STU-00433,United States,Female,19,Undergraduate,1,Computer Science,Public,Allowed,0,3.63,Never,None,0,,0,0,3,23.9,81.4,6.6,2.7,8.7,5,3,0,3.7,0.07,Stable,Low
+STU-00434,Canada,Female,23,Postgraduate,1,Natural Sciences,Private,Restricted,0,2.94,Daily,Gemini,9,Research & summaries,20,0,3,23.5,90.7,7.5,3.5,7.8,3,5,0,3.6,0.66,Improved,Medium
+STU-00435,United Kingdom,Female,20,Undergraduate,2,Engineering,Public,Allowed,6,2.39,Several times a day,ChatGPT,19,Research & summaries,32,0,4,15.3,75,9.8,4.7,5.9,0,8,0,2.28,-0.11,Stable,High
+STU-00436,Germany,Female,21,Undergraduate,4,Computer Science,Private,Allowed,0,3.39,Daily,Microsoft Copilot,3.2,Writing assignments,51,0,5,23.4,100,7.1,4.3,5.2,4,6,0,3.15,-0.24,Declined,Low
+STU-00437,Brazil,Male,23,Postgraduate,1,Arts & Humanities,Public,Allowed with disclosure,14,2.83,Weekly,ChatGPT,2.1,Translation & grammar,12,0,3,5.9,70.7,5.8,3.2,7,4,4,0,2.45,-0.38,Declined,Low
+STU-00438,India,Female,21,Undergraduate,4,Medicine & Health,Public,Restricted,6,3.68,Daily,ChatGPT,11.4,Research & summaries,23,0,3,26,100,9.1,5.4,8.2,1,10,0,3.58,-0.1,Stable,Medium
+STU-00439,Canada,Male,24,Postgraduate,2,Education,Public,Banned,0,3.58,Weekly,Gemini,3.4,Explaining concepts,3,0,4,17.6,88.6,4.9,2.6,8.3,0,3,0,3.98,0.4,Improved,Low
+STU-00440,Pakistan,Female,25,Undergraduate,4,Law,Private,Allowed with disclosure,9,2.26,Daily,Perplexity,9.3,Explaining concepts,9,0,2,30,71,7.1,2.5,6.9,2,9,0,2.69,0.43,Improved,Low
+STU-00441,United States,Male,29,Postgraduate,2,Computer Science,Private,Allowed with disclosure,0,3.02,Daily,ChatGPT,11.6,Research & summaries,23,0,4,5.8,78.3,7.9,3,5.9,1,6,0,2.99,-0.03,Stable,Medium
+STU-00442,Canada,Female,21,Undergraduate,4,Social Sciences,Public,Allowed,12,3.11,Daily,ChatGPT,3.4,Exam preparation,12,1,2,1.7,74.4,9,2.8,5.9,0,5,0,2.7,-0.41,Declined,Medium
+STU-00443,United States,Male,19,Undergraduate,2,Computer Science,Private,Allowed with disclosure,30,3.09,Daily,Microsoft Copilot,5.3,Exam preparation,5,1,4,12.1,86.4,7.6,4.9,5,2,9,0,2.52,-0.57,Declined,Medium
+STU-00444,Australia,Female,20,Undergraduate,3,Engineering,Private,Allowed with disclosure,0,3.29,Weekly,ChatGPT,4,Coding help,25,1,3,19,91.4,4,1.8,4.9,2,7,0,2.91,-0.38,Declined,Medium
+STU-00445,United Kingdom,Male,20,Undergraduate,1,Medicine & Health,Public,Allowed,0,3.9,Weekly,Gemini,1.3,Exam preparation,5,0,3,28,75.8,8.7,2.9,8.1,4,5,0,4,0.1,Stable,Low
+STU-00446,Pakistan,Female,19,Undergraduate,1,Business & Economics,Public,Restricted,11,2.99,Daily,ChatGPT,4.4,Explaining concepts,10,1,3,9.6,83.7,7.2,2.4,6.6,6,4,0,2.84,-0.15,Declined,Medium
+STU-00447,United States,Female,24,Postgraduate,2,Medicine & Health,Public,Allowed with disclosure,16,3.08,Weekly,ChatGPT,0.9,Explaining concepts,9,0,4,22.7,68.9,3.2,1.7,7.9,0,9,0,2.82,-0.26,Declined,High
+STU-00448,United Kingdom,Female,19,Undergraduate,2,Social Sciences,Public,Restricted,6,2.96,Weekly,Perplexity,2.6,Writing assignments,33,0,3,19.3,84.2,5,2,5.8,6,5,0,2.84,-0.12,Stable,Low
+STU-00449,United States,Male,22,Undergraduate,4,Engineering,Private,Allowed with disclosure,14,2.69,Weekly,Microsoft Copilot,1.1,Explaining concepts,2,0,3,15.7,79.5,8.2,4,7.1,0,5,0,3.19,0.5,Improved,Medium
+STU-00450,Canada,Female,19,Undergraduate,2,Engineering,Public,Allowed with disclosure,6,2.24,Monthly,Gemini,0.6,Explaining concepts,9,0,3,10.1,75.1,4.3,1.1,6.6,1,5,0,2.31,0.07,Stable,Low
+STU-00451,Philippines,Male,24,Postgraduate,1,Computer Science,Public,Banned,24,2.56,Daily,Microsoft Copilot,8.3,Coding help,10,1,4,13.4,59.3,7.7,4.8,3.9,0,8,0,2.13,-0.43,Declined,High
+STU-00452,India,Female,25,Undergraduate,4,Social Sciences,Private,Allowed with disclosure,0,2.95,Several times a day,ChatGPT,24.7,Exam preparation,9,0,3,16,91.4,11.5,6.9,6.9,6,7,0,3.04,0.09,Stable,Medium
+STU-00453,Canada,Male,23,Undergraduate,3,Engineering,Private,Allowed with disclosure,0,3.2,Never,None,0,,0,0,1,20.3,81,8,2.1,8.1,1,4,0,3.73,0.53,Improved,Low
+STU-00454,India,Female,18,Undergraduate,1,Computer Science,Public,Allowed with disclosure,9,2.48,Daily,Perplexity,7.5,Explaining concepts,17,0,3,15.6,67.9,8.3,4.8,7,2,4,0,2.81,0.33,Improved,Low
+STU-00455,Canada,Prefer not to say,20,Undergraduate,3,Computer Science,Private,Allowed,10,2.44,Weekly,ChatGPT,3.9,Research & summaries,29,0,2,18.6,80.4,5.4,1.7,5.3,2,6,0,2.63,0.19,Improved,High
+STU-00456,United Kingdom,Male,21,Undergraduate,4,Business & Economics,Public,Restricted,0,2.98,Never,None,0,,0,0,1,7.7,94.8,7.6,4.1,7,0,6,0,3.45,0.47,Improved,Medium
+STU-00457,Indonesia,Female,19,Undergraduate,1,Engineering,Public,Allowed with disclosure,14,2.63,Daily,Microsoft Copilot,9.2,Explaining concepts,13,0,3,16,82,11.3,3.5,7.6,0,8,0,2.74,0.11,Stable,Medium
+STU-00458,Pakistan,Male,24,Postgraduate,1,Computer Science,Public,Restricted,18,3,Daily,DeepSeek,6.1,Exam preparation,5,1,3,4.6,72,7.1,5.1,5.1,0,10,0,2.33,-0.67,Declined,High
+STU-00459,United States,Female,19,Undergraduate,2,Social Sciences,Public,Allowed with disclosure,0,3.47,Daily,ChatGPT,5.8,Exam preparation,14,0,3,12.4,78,10.8,4.7,6.9,1,7,0,3.02,-0.45,Declined,Medium
+STU-00460,United States,Male,22,Undergraduate,4,Business & Economics,Private,Restricted,0,3.37,Weekly,Gemini,2,Writing assignments,22,0,1,14.7,86.7,7.3,2.2,6.6,3,7,0,3.51,0.14,Stable,Low
+STU-00461,Nigeria,Female,23,Postgraduate,2,Social Sciences,Public,Allowed with disclosure,13,2.8,Never,None,0,,0,0,2,8.5,68.9,6.1,3,4.8,0,7,0,2.67,-0.13,Stable,High
+STU-00462,India,Male,19,Undergraduate,2,Medicine & Health,Private,Allowed with disclosure,0,3.49,Weekly,Perplexity,1.9,Brainstorming,12,0,1,25.7,95.5,6.4,3.3,6.7,0,8,0,3.83,0.34,Improved,Low
+STU-00463,India,Female,21,Undergraduate,1,Education,Public,Allowed,23,2.51,Monthly,ChatGPT,0.4,Research & summaries,17,0,3,1.3,87.6,10.7,4.2,7.4,0,6,0,2.44,-0.07,Stable,High
+STU-00464,Canada,Female,22,Undergraduate,1,Engineering,Public,Banned,0,2.77,Never,None,0,,0,0,2,19.1,73.2,10.1,4.6,6.4,0,6,0,3.05,0.28,Improved,Low
+STU-00465,United Kingdom,Female,19,Undergraduate,1,Arts & Humanities,Private,Restricted,13,3.18,Weekly,Gemini,0.7,Exam preparation,5,0,4,7.2,85.1,6,2.5,7.6,1,6,0,2.82,-0.36,Declined,High
+STU-00466,United States,Female,23,Postgraduate,1,Social Sciences,Public,Allowed with disclosure,13,3.51,Daily,ChatGPT,9.8,Research & summaries,35,1,2,8.1,82.7,6.5,1.8,5.7,4,7,0,2.84,-0.67,Declined,Medium
+STU-00467,Germany,Male,18,Undergraduate,1,Business & Economics,Private,Banned,0,2.92,Weekly,ChatGPT,1.9,Translation & grammar,4,0,1,25.6,89.2,4.3,1.8,7.9,1,6,0,3.21,0.29,Improved,Medium
+STU-00468,United States,Female,21,Undergraduate,4,Natural Sciences,Public,Allowed with disclosure,0,3.51,Daily,Gemini,5.3,Exam preparation,3,1,4,29.6,78.9,8.1,2.4,8.1,4,3,0,3.88,0.37,Improved,Medium
+STU-00469,Australia,Female,20,Undergraduate,2,Medicine & Health,Public,Allowed with disclosure,0,3.22,Weekly,ChatGPT,1.8,Research & summaries,16,0,3,22.4,81.1,10.3,6.5,7.4,2,7,0,3.54,0.32,Improved,Medium
+STU-00470,Canada,Non-binary,26,Postgraduate,1,Engineering,Public,Banned,22,2.74,Never,None,0,,0,0,5,13.8,75.9,7.8,2.9,6.2,3,7,0,2.54,-0.2,Declined,High
+STU-00471,Pakistan,Male,18,Undergraduate,1,Law,Public,Allowed with disclosure,0,3.32,Monthly,ChatGPT,0.8,Explaining concepts,0,0,4,21.7,79.5,7.2,3.2,5.7,2,6,0,3.56,0.24,Improved,Low
+STU-00472,United States,Male,23,Postgraduate,1,Social Sciences,Private,Allowed with disclosure,0,2.95,Several times a day,ChatGPT,9.7,Writing assignments,62,0,3,18.1,82.5,7.1,1.5,6.7,2,4,0,2.89,-0.06,Stable,Low
+STU-00473,Canada,Male,21,Undergraduate,4,Computer Science,Private,Allowed,21,2.8,Daily,Gemini,7.7,Brainstorming,21,0,3,7,62.4,6,1.1,5,3,6,0,1.96,-0.84,Declined,Medium
+STU-00474,Germany,Female,21,Undergraduate,4,Business & Economics,Public,Banned,15,3.72,Monthly,Perplexity,0.6,Translation & grammar,0,0,3,11.7,87.5,5,1.8,8.6,4,2,0,3.55,-0.17,Declined,Low
+STU-00475,Nigeria,Female,19,Undergraduate,2,Computer Science,Public,Restricted,0,2.95,Daily,ChatGPT,7.4,Research & summaries,26,0,2,22.7,66.7,8.4,2.6,7.6,2,5,0,2.85,-0.1,Stable,Low
+STU-00476,United States,Female,23,Postgraduate,1,Arts & Humanities,Public,Banned,0,3.06,Monthly,DeepSeek,0.2,Writing assignments,5,0,4,13.1,72.6,7.4,3.9,7.5,0,3,0,2.92,-0.14,Stable,Medium
+STU-00477,United States,Male,18,Undergraduate,1,Engineering,Private,Allowed with disclosure,25,2.6,Daily,Microsoft Copilot,11.8,Research & summaries,29,1,2,24.2,74.9,11.2,5.1,4.6,3,8,0,2.23,-0.37,Declined,High
+STU-00478,Brazil,Female,20,Undergraduate,3,Mathematics,Public,Restricted,0,3.55,Several times a day,ChatGPT,20.3,Coding help,34,0,3,32.5,96.3,9.6,3.3,7.2,7,6,0,3.91,0.36,Improved,Medium
+STU-00479,Germany,Male,21,Undergraduate,1,Law,Public,Restricted,14,2.23,Monthly,Claude,0.7,Exam preparation,0,0,5,17.7,84.1,3.8,1.3,4.6,0,9,0,2.5,0.27,Improved,High
+STU-00480,Pakistan,Female,21,Undergraduate,4,Computer Science,Public,Allowed,0,3.19,Daily,ChatGPT,8.7,Coding help,34,1,3,12.8,80.4,6.7,2,5.8,3,5,0,2.91,-0.28,Declined,Low
+STU-00481,Australia,Female,20,Undergraduate,2,Computer Science,Private,Allowed,0,2.82,Weekly,ChatGPT,0.5,Explaining concepts,12,0,1,17.4,77.5,8.4,3.1,5.8,0,5,0,2.9,0.08,Stable,Medium
+STU-00482,United States,Male,19,Undergraduate,2,Engineering,Public,Restricted,25,3.03,Daily,Perplexity,9.6,Exam preparation,6,0,4,14.7,85.4,7.8,2.7,6.7,0,8,0,3.19,0.16,Improved,Medium
+STU-00483,United States,Female,19,Undergraduate,2,Natural Sciences,Public,Allowed with disclosure,0,2.78,Weekly,Claude,0.8,Brainstorming,19,0,4,19.8,93.5,6,2.8,6.7,6,5,0,3.4,0.62,Improved,Low
+STU-00484,Pakistan,Male,19,Undergraduate,2,Computer Science,Public,Allowed,24,2.71,Daily,Perplexity,6.4,Exam preparation,11,0,2,14.4,91.2,2.6,0.9,5.9,4,6,0,2.72,0.01,Stable,Medium
+STU-00485,United Kingdom,Female,20,Undergraduate,3,Arts & Humanities,Public,Allowed,0,3.42,Monthly,ChatGPT,0.3,Writing assignments,16,0,4,4.5,83,9.4,4.2,7.3,0,7,0,3.04,-0.38,Declined,Medium
+STU-00486,United States,Female,19,Undergraduate,1,Education,Public,Allowed with disclosure,6,2.65,Weekly,ChatGPT,1.1,Research & summaries,25,0,4,12.3,75.8,5.3,2.8,7.3,5,6,0,2.47,-0.18,Declined,Medium
+STU-00487,Canada,Female,19,Undergraduate,2,Computer Science,Private,Restricted,30,2.22,Several times a day,ChatGPT,14.6,Explaining concepts,12,1,4,17.4,83.9,5.5,3,5.6,5,6,0,2.86,0.64,Improved,High
+STU-00488,United States,Female,21,Undergraduate,4,Medicine & Health,Public,Allowed,30,3.42,Several times a day,ChatGPT,8.4,Research & summaries,39,0,3,24.5,84.1,10.4,4.8,5.4,7,10,0,2.91,-0.51,Declined,High
+STU-00489,United States,Female,19,Undergraduate,1,Engineering,Public,Allowed with disclosure,17,3.21,Weekly,ChatGPT,1.4,Translation & grammar,19,0,3,14,76.6,7,2.6,7.4,0,7,1,3.07,-0.14,Stable,Medium
+STU-00490,Germany,Male,19,Undergraduate,2,Natural Sciences,Public,Allowed with disclosure,5,3.13,Weekly,ChatGPT,1.4,Explaining concepts,6,0,2,20.2,89,6.8,3.5,7.2,1,5,0,3.28,0.15,Improved,Low
+STU-00491,Pakistan,Female,27,Postgraduate,1,Medicine & Health,Public,Restricted,30,4,Several times a day,DeepSeek,15.7,Brainstorming,12,0,4,31.3,80.3,9.9,7.6,6.7,6,10,0,3.45,-0.55,Declined,High
+STU-00492,Nigeria,Female,19,Undergraduate,1,Engineering,Public,Restricted,21,3.5,Weekly,ChatGPT,1,Writing assignments,27,0,5,22.4,94.4,7.3,1.9,7.1,1,6,0,3.92,0.42,Improved,Low
+STU-00493,Philippines,Male,25,Undergraduate,4,Computer Science,Private,Allowed with disclosure,22,2.47,Weekly,Gemini,2.8,Research & summaries,18,0,4,15,78.6,5.7,0.6,6.9,2,5,0,2.57,0.1,Stable,Medium
+STU-00494,United States,Female,19,Undergraduate,1,Natural Sciences,Public,Restricted,0,3.73,Weekly,Claude,1.6,Coding help,17,1,3,24.9,86.8,8.5,3.4,7.5,0,7,0,3.7,-0.03,Stable,Medium
+STU-00495,Australia,Male,18,Undergraduate,1,Social Sciences,Public,Allowed with disclosure,0,2.86,Daily,Gemini,3.5,Research & summaries,27,1,4,7.1,77.9,4.3,1.9,6.5,3,3,0,2.7,-0.16,Declined,Low
+STU-00496,Brazil,Male,22,Undergraduate,3,Business & Economics,Private,Allowed with disclosure,0,2.37,Monthly,ChatGPT,0.4,Writing assignments,23,0,5,18,70,5.7,2.8,6.1,6,4,0,2.44,0.07,Stable,Low
+STU-00497,United Kingdom,Male,21,Undergraduate,1,Law,Private,Allowed with disclosure,10,3.69,Monthly,Gemini,0.5,Explaining concepts,10,0,2,25.7,82.3,5.3,2.2,8.1,3,8,0,3.94,0.25,Improved,Low
+STU-00498,India,Male,19,Undergraduate,2,Law,Public,Allowed with disclosure,14,3.67,Never,None,0,,0,0,3,27.5,90.8,3.4,1.2,6.6,0,8,0,4,0.33,Improved,High
+STU-00499,United Kingdom,Male,21,Undergraduate,4,Engineering,Private,Allowed with disclosure,20,2.55,Monthly,Claude,0.7,Research & summaries,12,0,1,12.2,69.9,6.2,2,5,2,7,0,2.34,-0.21,Declined,High
+STU-00500,Philippines,Female,19,Undergraduate,2,Law,Public,Allowed with disclosure,0,2.69,Monthly,ChatGPT,0.8,Explaining concepts,7,0,2,22,81.3,7.6,2.4,7.2,1,6,0,3.17,0.48,Improved,Medium
+STU-00501,United Kingdom,Male,19,Undergraduate,2,Computer Science,Public,Restricted,17,3.83,Daily,Gemini,10.4,Coding help,28,0,3,12.6,94,5.7,2.8,6.3,0,7,0,3.65,-0.18,Declined,Medium
+STU-00502,India,Female,23,Undergraduate,2,Engineering,Public,Allowed with disclosure,0,3.62,Never,None,0,,0,0,2,29.5,78.9,5.6,2.7,6.2,4,6,0,3.65,0.03,Stable,Low
+STU-00503,Canada,Female,21,Undergraduate,4,Mathematics,Public,Allowed,0,2.89,Weekly,ChatGPT,1.7,Coding help,24,0,3,17.4,81.2,8,2.4,7.1,0,5,0,3.05,0.16,Improved,Medium
+STU-00504,United States,Male,21,Undergraduate,4,Education,Private,Allowed,0,3.35,Weekly,ChatGPT,1.1,Exam preparation,8,0,4,18.7,90.8,7.8,2.9,5.9,0,3,0,3.47,0.12,Stable,Medium
+STU-00505,India,Female,21,Undergraduate,4,Social Sciences,Private,Allowed with disclosure,19,2.11,Daily,Gemini,7.4,Exam preparation,2,0,4,10.4,74.2,7.6,3,6.4,3,5,0,2.08,-0.03,Stable,Medium
+STU-00506,India,Male,23,Undergraduate,4,Arts & Humanities,Public,Allowed with disclosure,0,2.61,Monthly,ChatGPT,0.6,Exam preparation,2,0,2,16,64.7,6.4,3.3,5.8,1,8,0,2.7,0.09,Stable,High
+STU-00507,United States,Female,21,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,27,3.41,Monthly,ChatGPT,0.9,Explaining concepts,8,0,3,2.2,75.6,7.1,3,5.3,6,5,0,2.48,-0.93,Declined,Medium
+STU-00508,Pakistan,Female,23,Postgraduate,2,Engineering,Public,Allowed,0,2.36,Weekly,Microsoft Copilot,3.1,Explaining concepts,17,0,4,16.8,76.6,8.2,5,8,0,4,0,2.69,0.33,Improved,Low
+STU-00509,India,Male,19,Undergraduate,2,Medicine & Health,Public,Allowed,8,3.13,Weekly,Perplexity,1.7,Explaining concepts,16,0,3,19.4,66.5,6,2.3,5.3,2,7,0,3.38,0.25,Improved,Medium
+STU-00510,United States,Female,21,Undergraduate,4,Social Sciences,Public,Restricted,0,2.51,Weekly,Claude,1.7,Research & summaries,7,0,2,15.7,84.9,6.4,2,6.3,5,8,0,2.85,0.34,Improved,High
+STU-00511,Pakistan,Female,24,Postgraduate,2,Engineering,Public,Restricted,0,3.26,Daily,ChatGPT,9.5,Exam preparation,3,0,3,19.3,87.7,11.5,3.7,5.5,4,5,0,3.62,0.36,Improved,Medium
+STU-00512,United States,Male,19,Undergraduate,2,Law,Public,Allowed with disclosure,14,2.98,Weekly,DeepSeek,1.6,Research & summaries,27,0,4,8.4,82.9,3.7,1.3,6.2,4,7,0,2.94,-0.04,Stable,Low
+STU-00513,India,Female,20,Undergraduate,2,Medicine & Health,Public,Allowed,0,2.62,Daily,Claude,3.8,Brainstorming,14,0,3,28.2,77.5,9.5,4.9,4.8,4,10,0,3.06,0.44,Improved,Medium
+STU-00514,Philippines,Female,19,Undergraduate,2,Education,Public,Restricted,12,3.6,Weekly,ChatGPT,1.7,Writing assignments,34,0,2,13.3,95.5,4.1,2,6.9,3,5,0,3.69,0.09,Stable,Low
+STU-00515,United States,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed with disclosure,9,2.25,Monthly,Claude,0.8,Explaining concepts,8,0,4,17.6,79.1,6.2,1.9,7.4,4,4,0,2.6,0.35,Improved,Low
+STU-00516,Philippines,Female,18,Undergraduate,1,Medicine & Health,Private,Banned,0,2.96,Monthly,ChatGPT,0.8,Writing assignments,12,0,3,23.6,86,5.9,1.3,6.1,2,5,0,3.42,0.46,Improved,Low
+STU-00517,Nigeria,Female,22,Undergraduate,4,Arts & Humanities,Public,Restricted,23,2.98,Weekly,Gemini,1.1,Exam preparation,13,0,3,7.1,83.8,11.4,3.5,6.2,5,5,0,3.14,0.16,Improved,Low
+STU-00518,India,Female,21,Undergraduate,4,Engineering,Private,Allowed,0,2.68,Never,None,0,,0,0,1,14.5,69.1,9.6,4.1,7.1,5,7,0,3.14,0.46,Improved,Low
+STU-00519,Canada,Male,18,Undergraduate,1,Medicine & Health,Private,Allowed with disclosure,7,3.74,Never,None,0,,0,0,1,13.9,77.6,6.8,2.6,5.8,6,8,0,3.05,-0.69,Declined,High
+STU-00520,United Kingdom,Female,21,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,0,2.76,Several times a day,ChatGPT,12.4,Exam preparation,8,1,3,17.5,81.3,6.1,3.3,6.9,0,6,0,2.88,0.12,Stable,High
+STU-00521,United States,Male,19,Undergraduate,2,Computer Science,Private,Restricted,10,3.51,Daily,Gemini,9.7,Explaining concepts,3,1,3,14,83.9,9.2,3.5,7,0,4,0,3.57,0.06,Stable,Low
+STU-00522,United States,Female,20,Undergraduate,3,Medicine & Health,Private,Allowed with disclosure,0,2.9,Several times a day,ChatGPT,22.1,Writing assignments,68,0,4,24.7,86.8,6.4,1.8,5.8,4,5,0,3,0.1,Stable,Medium
+STU-00523,Philippines,Female,21,Undergraduate,4,Education,Public,Allowed with disclosure,9,2.26,Weekly,Microsoft Copilot,0.6,Writing assignments,43,1,4,13.1,69.2,6,2.1,7.3,2,5,0,2.18,-0.08,Stable,Medium
+STU-00524,India,Female,21,Undergraduate,3,Computer Science,Private,Restricted,10,2.77,Daily,Gemini,3.5,Explaining concepts,14,0,3,5.4,85.1,6.8,1.6,7.6,0,5,0,2.76,-0.01,Stable,Low
+STU-00525,India,Female,19,Undergraduate,1,Medicine & Health,Private,Allowed,0,2.89,Daily,Claude,6.9,Explaining concepts,18,0,4,20.3,84,7.3,3.4,6,0,7,0,3.38,0.49,Improved,Medium
+STU-00526,Nigeria,Female,20,Undergraduate,2,Engineering,Public,Restricted,9,2.76,Daily,DeepSeek,9.2,Explaining concepts,16,0,2,21.3,81.1,8,1.7,6.8,2,7,0,3,0.24,Improved,Medium
+STU-00527,Indonesia,Male,21,Undergraduate,3,Medicine & Health,Public,Allowed with disclosure,5,2.92,Daily,Gemini,8.2,Translation & grammar,19,1,2,31.3,89,8,4.5,5.1,7,7,0,2.92,0,Stable,Medium
+STU-00528,India,Female,18,Undergraduate,1,Education,Public,Allowed,6,3.78,Weekly,ChatGPT,2.3,Explaining concepts,8,1,5,10.5,83.4,4,1.1,7.4,2,6,0,3.44,-0.34,Declined,Low
+STU-00529,Nigeria,Female,19,Undergraduate,2,Computer Science,Private,Restricted,0,2.94,Daily,ChatGPT,7.7,Coding help,19,0,3,20.2,95.4,7.5,4.1,5.7,4,5,0,3.6,0.66,Improved,Medium
+STU-00530,Canada,Male,19,Undergraduate,1,Medicine & Health,Public,Allowed,0,2.72,Weekly,ChatGPT,2.4,Writing assignments,43,0,3,23.9,72.8,6,2.2,7,0,9,0,2.84,0.12,Stable,High
+STU-00531,Indonesia,Male,20,Undergraduate,3,Arts & Humanities,Public,Allowed,0,2.8,Weekly,ChatGPT,3.9,Research & summaries,20,0,4,16.3,82.8,6.9,3,7.9,0,6,0,3.31,0.51,Improved,High
+STU-00532,Indonesia,Male,24,Undergraduate,4,Social Sciences,Private,Allowed,11,3.09,Monthly,ChatGPT,0.9,Research & summaries,9,0,3,13.5,74,5.6,2.4,5.9,1,6,0,2.92,-0.17,Declined,Medium
+STU-00533,Brazil,Female,20,Undergraduate,3,Engineering,Public,Banned,15,2.82,Daily,ChatGPT,9.3,Writing assignments,22,0,5,15,70.6,8.3,2.2,6.8,2,7,0,2.49,-0.33,Declined,Medium
+STU-00534,United Kingdom,Male,23,Postgraduate,1,Medicine & Health,Public,Allowed with disclosure,0,2.35,Weekly,Microsoft Copilot,3.4,Writing assignments,43,0,3,29.6,80.2,6.5,2.5,5.9,3,7,0,2.61,0.26,Improved,Medium
+STU-00535,Philippines,Male,21,Undergraduate,4,Computer Science,Public,Restricted,11,3.35,Several times a day,ChatGPT,11.4,Coding help,37,1,5,21.9,80.3,5.5,1.4,7.4,0,5,1,3.96,0.61,Improved,Medium
+STU-00536,India,Female,20,Undergraduate,2,Social Sciences,Public,Allowed,22,3.09,Daily,ChatGPT,8.2,Coding help,32,0,3,16.3,68.5,2.3,1.6,6.8,2,5,0,2.99,-0.1,Stable,Low
+STU-00537,United Kingdom,Male,19,Undergraduate,2,Medicine & Health,Public,Allowed with disclosure,12,2.75,Daily,Gemini,8.2,Research & summaries,32,0,3,25,82.9,6.2,2.2,6.5,0,8,0,2.84,0.09,Stable,High
+STU-00538,Philippines,Female,21,Undergraduate,4,Engineering,Public,Allowed with disclosure,0,2.54,Weekly,DeepSeek,1,Explaining concepts,6,0,4,17.7,72.7,5.5,1.9,9,1,7,0,3.09,0.55,Improved,Low
+STU-00539,India,Female,20,Undergraduate,2,Engineering,Private,Allowed with disclosure,0,3.17,Daily,Claude,11.7,Research & summaries,23,1,4,23.4,97.2,6.7,3.5,6.2,1,8,0,3.61,0.44,Improved,Low
+STU-00540,Germany,Male,18,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,14,2.87,Monthly,Microsoft Copilot,0.2,Explaining concepts,0,0,4,7.5,91.6,3.5,2,6.9,0,5,0,3.18,0.31,Improved,Medium
+STU-00541,Brazil,Female,18,Undergraduate,1,Business & Economics,Public,Banned,0,3.61,Weekly,Claude,3.9,Writing assignments,20,0,5,8,78.6,7.5,1.5,6.3,4,3,0,3.47,-0.14,Stable,Medium
+STU-00542,Germany,Female,19,Undergraduate,2,Medicine & Health,Public,Allowed,0,3.06,Never,None,0,,0,0,3,27.9,86.8,3.7,1.7,7.7,3,6,0,3.8,0.74,Improved,Medium
+STU-00543,Nigeria,Female,21,Undergraduate,3,Computer Science,Public,Allowed with disclosure,10,2.87,Daily,Gemini,6.9,Coding help,37,0,2,18,94,7.9,3.8,6,4,5,0,3.08,0.21,Improved,Low
+STU-00544,Germany,Female,21,Undergraduate,2,Social Sciences,Public,Allowed with disclosure,0,4,Daily,ChatGPT,10.6,Writing assignments,48,1,3,17.4,88.8,9.6,1.9,5.9,7,6,0,3.67,-0.33,Declined,Medium
+STU-00545,India,Female,25,Postgraduate,2,Medicine & Health,Public,Restricted,14,2.78,Monthly,ChatGPT,0.6,Explaining concepts,0,0,3,24.7,75.2,5.3,2.3,6.6,0,6,0,3.2,0.42,Improved,Medium
+STU-00546,United States,Female,19,Undergraduate,2,Business & Economics,Private,Allowed,0,2.27,Daily,ChatGPT,5.1,Writing assignments,64,1,3,16.8,91,8.9,3.3,5.3,1,8,0,2.2,-0.07,Stable,Medium
+STU-00547,Pakistan,Male,21,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,0,3.2,Daily,Claude,8.3,Writing assignments,52,0,3,16.1,85.3,6.6,1.8,6.8,0,7,0,2.93,-0.27,Declined,High
+STU-00548,United States,Male,20,Undergraduate,3,Medicine & Health,Public,Allowed with disclosure,24,3.16,Daily,Claude,4.1,Brainstorming,12,0,4,20.6,72,6.3,2.4,5.9,4,8,0,3.32,0.16,Improved,High
+STU-00549,Australia,Female,20,Undergraduate,2,Education,Public,Allowed with disclosure,0,3.22,Weekly,ChatGPT,3.2,Exam preparation,6,0,3,7.9,80,5.6,1.2,7.6,4,1,0,3.63,0.41,Improved,Low
+STU-00550,United States,Male,18,Undergraduate,1,Social Sciences,Public,Allowed with disclosure,0,2.46,Weekly,Perplexity,2,Research & summaries,22,0,2,12.1,93.1,9,4.1,7.1,3,4,0,2.71,0.25,Improved,Low
+STU-00551,United States,Male,21,Undergraduate,4,Engineering,Public,Restricted,15,3.42,Several times a day,ChatGPT,11.4,Exam preparation,10,1,4,11.7,83.2,11.4,5.2,6.2,0,7,0,3.44,0.02,Stable,Medium
+STU-00552,Canada,Non-binary,22,Undergraduate,4,Engineering,Public,Allowed,26,3.63,Several times a day,ChatGPT,17,Research & summaries,47,1,4,20.7,89.6,10.2,3.8,6,0,10,0,3.3,-0.33,Declined,Medium
+STU-00553,Australia,Female,19,Undergraduate,1,Social Sciences,Private,Restricted,10,2.92,Daily,ChatGPT,4,Exam preparation,9,0,3,7.1,80.2,4.7,1.4,6.7,5,6,0,2.57,-0.35,Declined,Low
+STU-00554,Philippines,Male,19,Undergraduate,2,Arts & Humanities,Private,Restricted,0,2.69,Several times a day,ChatGPT,24.6,Writing assignments,51,0,3,11.3,80.4,8.9,4.2,7.5,6,3,0,2.57,-0.12,Stable,Medium
+STU-00555,Pakistan,Female,22,Undergraduate,3,Education,Public,Allowed with disclosure,8,3.08,Several times a day,ChatGPT,15.5,Writing assignments,68,1,4,12.6,96.4,3.9,1.2,8.8,6,2,0,3.15,0.07,Stable,Low
+STU-00556,United States,Female,18,Undergraduate,1,Law,Public,Banned,0,3.16,Never,None,0,,0,0,1,25.5,69.6,8.8,3.9,6.2,5,6,0,3.1,-0.06,Stable,High
+STU-00557,Australia,Male,20,Undergraduate,2,Engineering,Private,Allowed,26,2.4,Monthly,Claude,0.9,Exam preparation,0,0,4,10.5,86.7,9.1,2.7,5.5,2,6,0,2.32,-0.08,Stable,High
+STU-00558,Nigeria,Male,21,Undergraduate,4,Arts & Humanities,Public,Allowed,26,3.15,Monthly,ChatGPT,0.3,Explaining concepts,12,0,1,11,66,8,2,7.4,5,5,0,2.6,-0.55,Declined,Low
+STU-00559,Australia,Female,22,Undergraduate,2,Education,Public,Allowed with disclosure,9,3.42,Weekly,DeepSeek,1.3,Explaining concepts,3,0,4,14.1,94.3,9,2.9,6.6,4,7,0,3.74,0.32,Improved,Medium
+STU-00560,United Kingdom,Male,20,Undergraduate,2,Medicine & Health,Private,Restricted,5,2.84,Daily,Claude,3.1,Explaining concepts,11,0,4,29.1,72.1,2,0.7,5.1,2,7,0,3.31,0.47,Improved,Medium
+STU-00561,Canada,Male,20,Undergraduate,1,Business & Economics,Private,Allowed,20,3.45,Daily,Claude,9.4,Writing assignments,49,0,2,15.4,73.2,9.7,5.8,5.3,0,6,0,2.8,-0.65,Declined,High
+STU-00562,India,Female,20,Undergraduate,3,Arts & Humanities,Public,Restricted,17,3.11,Weekly,Claude,1.1,Writing assignments,21,0,4,2.5,59.4,8.1,4.1,5.8,3,5,0,2.46,-0.65,Declined,High
+STU-00563,Brazil,Female,19,Undergraduate,2,Computer Science,Public,Allowed with disclosure,0,2.56,Several times a day,ChatGPT,13.8,Research & summaries,29,1,5,11.6,89,8.8,3.7,7,2,5,0,2.83,0.27,Improved,Medium
+STU-00564,Brazil,Male,23,Undergraduate,3,Mathematics,Public,Allowed with disclosure,6,2.71,Daily,ChatGPT,4.5,Explaining concepts,12,0,4,9,88.4,3.4,2.1,6.1,3,7,0,2.98,0.27,Improved,High
+STU-00565,United Kingdom,Female,18,Undergraduate,1,Education,Public,Restricted,0,3.1,Weekly,ChatGPT,3.6,Coding help,22,0,4,13.6,66.2,3.9,1,6.9,4,4,0,3.22,0.12,Stable,Low
+STU-00566,Indonesia,Female,19,Undergraduate,1,Education,Public,Allowed with disclosure,19,2.49,Several times a day,Claude,11.4,Research & summaries,34,1,3,2.6,81.7,10.3,6,5.3,1,7,0,1.99,-0.5,Declined,Medium
+STU-00567,Canada,Female,22,Undergraduate,4,Medicine & Health,Public,Banned,0,3.51,Daily,Microsoft Copilot,10.6,Brainstorming,15,0,4,19.9,100,11.5,6,6.5,3,9,0,3.28,-0.23,Declined,Low
+STU-00568,Indonesia,Female,18,Undergraduate,1,Medicine & Health,Public,Allowed,0,3.58,Weekly,Microsoft Copilot,3,Research & summaries,30,0,4,31.5,86.3,11.3,2.7,5.9,4,8,0,3.51,-0.07,Stable,Medium
+STU-00569,Germany,Female,23,Postgraduate,2,Engineering,Public,Allowed with disclosure,12,2.18,Weekly,Microsoft Copilot,0.6,Explaining concepts,12,0,3,9.8,94.8,8.8,4.1,4.5,1,9,0,2.46,0.28,Improved,Medium
+STU-00570,Pakistan,Female,19,Undergraduate,2,Medicine & Health,Private,Restricted,0,3.15,Weekly,Claude,3.3,Exam preparation,3,0,5,14.9,91.2,6.3,3.2,6.5,5,5,0,3.36,0.21,Improved,Low
+STU-00571,United Kingdom,Male,21,Undergraduate,4,Engineering,Private,Allowed with disclosure,0,3.07,Daily,ChatGPT,9.1,Research & summaries,31,0,4,23.3,71.9,7.3,3.3,5.5,4,7,0,2.79,-0.28,Declined,Low
+STU-00572,Germany,Female,20,Undergraduate,3,Computer Science,Private,Restricted,5,4,Weekly,ChatGPT,2,Coding help,15,0,3,22.8,89.2,6.5,3.6,6.5,3,7,1,3.96,-0.04,Stable,Low
+STU-00573,Canada,Female,20,Undergraduate,3,Mathematics,Private,Allowed,0,2.76,Several times a day,ChatGPT,16,Coding help,41,1,4,12.2,72.8,12.4,8.1,7,2,6,0,2.6,-0.16,Declined,Medium
+STU-00574,Nigeria,Female,22,Undergraduate,4,Social Sciences,Public,Allowed with disclosure,0,2.63,Never,None,0,,0,0,4,20.4,87.7,4.7,1.5,6.7,3,6,0,3.25,0.62,Improved,Medium
+STU-00575,Nigeria,Female,18,Undergraduate,1,Social Sciences,Private,Allowed with disclosure,0,3.44,Daily,Perplexity,9.4,Explaining concepts,16,0,5,15.9,78.4,10.7,4.9,6.6,5,4,0,3.51,0.07,Stable,Low
+STU-00576,India,Male,27,Postgraduate,1,Mathematics,Public,Restricted,20,3.19,Weekly,Claude,3,Explaining concepts,8,0,3,26.2,84,6.8,3.5,6.4,1,7,0,3.56,0.37,Improved,Medium
+STU-00577,United States,Female,22,Postgraduate,1,Computer Science,Private,Restricted,11,3.04,Weekly,Claude,2.4,Research & summaries,21,0,4,15.9,81.8,6.9,2.1,7.4,1,6,0,3.35,0.31,Improved,High
+STU-00578,Pakistan,Male,18,Undergraduate,1,Business & Economics,Public,Restricted,0,3.27,Weekly,DeepSeek,1,Explaining concepts,8,1,3,14.7,87.7,7.7,2.7,6,3,6,0,3.26,-0.01,Stable,High
+STU-00579,Pakistan,Male,18,Undergraduate,1,Computer Science,Public,Allowed with disclosure,0,2.82,Several times a day,Perplexity,19.3,Research & summaries,31,0,2,25.8,86.9,12.2,5.2,7.4,2,6,0,3.23,0.41,Improved,Medium
+STU-00580,United States,Male,22,Postgraduate,1,Engineering,Public,Allowed with disclosure,14,2.94,Weekly,ChatGPT,1.6,Translation & grammar,17,0,3,15.5,70.1,6.9,4,6,3,8,0,3,0.06,Stable,High
+STU-00581,India,Male,19,Undergraduate,1,Medicine & Health,Public,Restricted,18,3.46,Weekly,ChatGPT,2.2,Exam preparation,3,0,4,23.6,91.4,9.3,2.3,6.3,5,7,0,3.74,0.28,Improved,Medium
+STU-00582,India,Female,19,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,0,3.17,Never,None,0,,0,0,3,14.5,85.4,5.3,2.8,8,0,6,0,3.44,0.27,Improved,Medium
+STU-00583,United Kingdom,Female,18,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,21,3.28,Monthly,Perplexity,0.4,Writing assignments,16,0,1,5.1,74.8,7,3.1,5.3,4,6,0,2.7,-0.58,Declined,Medium
+STU-00584,Philippines,Female,19,Undergraduate,1,Computer Science,Public,Allowed with disclosure,20,3.67,Weekly,Gemini,1.8,Research & summaries,19,1,3,8.7,97.1,7.3,4.7,5.5,2,8,0,3.17,-0.5,Declined,Medium
+STU-00585,India,Female,23,Postgraduate,2,Computer Science,Public,Restricted,0,3.12,Daily,Claude,4.3,Explaining concepts,10,0,3,11.7,85.4,10.4,4.3,6.6,0,4,0,3.43,0.31,Improved,Low
+STU-00586,India,Male,25,Postgraduate,1,Education,Public,Restricted,0,2.49,Several times a day,Microsoft Copilot,20.1,Research & summaries,28,1,4,3.2,75.5,10,2.8,7.8,0,3,1,2.5,0.01,Stable,Low
+STU-00587,Canada,Male,19,Undergraduate,1,Computer Science,Public,Allowed,0,2.69,Weekly,ChatGPT,3.1,Explaining concepts,9,0,3,18,94.8,6.8,1.8,5.3,3,8,0,2.52,-0.17,Declined,High
+STU-00588,Pakistan,Female,18,Undergraduate,1,Arts & Humanities,Public,Restricted,5,3.06,Monthly,ChatGPT,0.3,Explaining concepts,8,0,3,7.9,72.6,6.4,1.3,6.2,7,4,0,2.69,-0.37,Declined,Medium
+STU-00589,India,Male,21,Undergraduate,1,Engineering,Public,Allowed,8,3.37,Daily,Perplexity,10.3,Explaining concepts,9,1,3,25.5,100,11.2,5.8,5.8,2,7,0,3.73,0.36,Improved,Medium
+STU-00590,Brazil,Female,21,Undergraduate,3,Engineering,Public,Allowed with disclosure,0,3.02,Daily,ChatGPT,7.7,Explaining concepts,11,0,3,26.9,74.5,5.8,2.1,7.9,7,4,0,3.85,0.83,Improved,Low
+STU-00591,Nigeria,Female,25,Postgraduate,2,Engineering,Private,Restricted,0,2.71,Daily,ChatGPT,11.3,Brainstorming,17,0,5,19.2,82.9,8.9,3.3,7.9,3,4,0,3.13,0.42,Improved,Low
+STU-00592,India,Male,18,Undergraduate,1,Computer Science,Public,Allowed,0,2.91,Daily,ChatGPT,4.4,Writing assignments,52,0,3,19.1,66.1,4.8,2.6,7.7,0,9,0,2.79,-0.12,Stable,High
+STU-00593,India,Female,18,Undergraduate,1,Computer Science,Private,Allowed with disclosure,0,3.32,Daily,Perplexity,9.4,Coding help,37,0,4,16.1,77.8,3,1.5,7.2,1,7,0,3.09,-0.23,Declined,Medium
+STU-00594,United States,Male,20,Undergraduate,1,Business & Economics,Private,Allowed,10,2.87,Several times a day,ChatGPT,8.5,Exam preparation,15,0,3,3,87,7.6,3.4,6.2,5,3,0,2.97,0.1,Stable,Low
+STU-00595,Germany,Female,22,Undergraduate,4,Education,Public,Allowed with disclosure,0,2.83,Monthly,Gemini,0.6,Explaining concepts,3,0,3,18.2,78.2,11,2.7,5.2,3,4,0,3.42,0.59,Improved,Low
+STU-00596,United States,Female,19,Undergraduate,2,Engineering,Public,Allowed,0,2.83,Monthly,ChatGPT,0.6,Exam preparation,5,0,3,26.8,97.3,2.5,1,8.2,4,4,0,3.46,0.63,Improved,Low
+STU-00597,United Kingdom,Male,21,Undergraduate,4,Medicine & Health,Private,Allowed,0,2.63,Weekly,ChatGPT,1.5,Explaining concepts,13,0,2,24.9,72.7,4.9,2,9.2,0,7,0,2.89,0.26,Improved,Medium
+STU-00598,United States,Male,22,Undergraduate,4,Computer Science,Public,Allowed with disclosure,11,2.89,Monthly,ChatGPT,0.3,Explaining concepts,6,1,4,12.4,79.6,2.2,0.7,6,4,4,0,3.35,0.46,Improved,Low
+STU-00599,Germany,Female,21,Undergraduate,4,Arts & Humanities,Private,Allowed with disclosure,0,2.34,Monthly,DeepSeek,0.3,Explaining concepts,10,0,4,7.9,67.8,8.6,2.4,6.6,4,4,0,2.6,0.26,Improved,Low
+STU-00600,Nigeria,Male,18,Undergraduate,1,Computer Science,Public,Allowed with disclosure,18,3.31,Daily,Gemini,3.6,Writing assignments,52,0,3,8.2,82.7,11.2,5.1,6.8,1,9,0,2.77,-0.54,Declined,High
+STU-00601,Germany,Female,21,Undergraduate,3,Medicine & Health,Public,Restricted,19,3.29,Daily,ChatGPT,6.7,Writing assignments,40,1,3,14.6,79.3,5.5,1.9,5.1,0,9,0,2.43,-0.86,Declined,High
+STU-00602,Nigeria,Female,18,Undergraduate,1,Social Sciences,Public,Allowed with disclosure,0,2.66,Daily,DeepSeek,4.2,Explaining concepts,19,0,2,16.7,80.6,3.7,1,5.8,1,8,0,2.53,-0.13,Stable,High
+STU-00603,Nigeria,Male,25,Postgraduate,2,Computer Science,Public,Allowed with disclosure,0,3.24,Weekly,Gemini,1.3,Coding help,31,0,4,14,100,4.5,2.3,6.7,4,7,0,3.2,-0.04,Stable,Low
+STU-00604,Nigeria,Female,23,Undergraduate,3,Law,Public,Allowed,19,2.77,Monthly,ChatGPT,0.5,Translation & grammar,12,0,3,15.1,85.7,7,2.9,7.8,1,6,0,3.13,0.36,Improved,Medium
+STU-00605,Nigeria,Female,21,Undergraduate,4,Mathematics,Public,Allowed with disclosure,0,3.68,Several times a day,Gemini,12.8,Coding help,38,0,4,12.9,93.8,10.3,5.4,5.7,4,8,0,3.01,-0.67,Declined,Low
+STU-00606,Pakistan,Male,19,Undergraduate,1,Engineering,Private,Allowed with disclosure,15,2.62,Daily,ChatGPT,8.2,Research & summaries,30,0,2,5.8,81.2,8.3,2.8,4.9,2,7,0,2.57,-0.05,Stable,High
+STU-00607,India,Female,19,Undergraduate,2,Law,Public,Allowed with disclosure,0,2.6,Monthly,Perplexity,0.3,Exam preparation,7,0,2,11.6,79.6,5,2.2,6.1,1,8,0,2.88,0.28,Improved,Medium
+STU-00608,Philippines,Female,23,Postgraduate,1,Computer Science,Public,Banned,24,2.63,Daily,Microsoft Copilot,3.1,Explaining concepts,0,0,3,16.9,87.9,4.2,1,6.9,0,7,0,2.83,0.2,Improved,High
+STU-00609,United Kingdom,Male,22,Undergraduate,4,Natural Sciences,Private,Restricted,0,4,Monthly,ChatGPT,1,Research & summaries,12,0,3,28.2,79.7,4.8,1.1,8.9,4,6,0,4,0,Stable,Medium
+STU-00610,Germany,Male,22,Undergraduate,3,Education,Private,Allowed,10,3.49,Several times a day,ChatGPT,19.9,Explaining concepts,21,0,3,16.8,95.2,8.6,2.7,5.6,4,9,0,3.29,-0.2,Declined,High
+STU-00611,United States,Female,19,Undergraduate,2,Natural Sciences,Private,Restricted,0,2.66,Weekly,Gemini,2,Writing assignments,30,0,4,20,71.3,7,3.8,7,5,4,0,2.62,-0.04,Stable,Low
+STU-00612,United States,Male,19,Undergraduate,2,Arts & Humanities,Private,Allowed with disclosure,0,2.89,Weekly,Claude,3.8,Research & summaries,15,0,3,12.5,87.6,6.3,2.3,7.3,5,6,0,3.14,0.25,Improved,Low
+STU-00613,United States,Male,18,Undergraduate,1,Medicine & Health,Public,Restricted,24,2.87,Daily,ChatGPT,11.7,Explaining concepts,7,1,2,31.7,78,8.6,3.7,7.5,3,7,0,3.2,0.33,Improved,High
+STU-00614,Pakistan,Female,20,Undergraduate,2,Engineering,Public,Restricted,0,3.02,Weekly,ChatGPT,2.1,Coding help,12,0,3,19.6,69.8,5.1,1.2,6.8,0,5,0,3.35,0.33,Improved,Low
+STU-00615,United States,Female,19,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,23,2.87,Weekly,Claude,2.5,Research & summaries,13,0,1,10.1,71.2,8.5,3.7,5.1,3,7,0,2.6,-0.27,Declined,High
+STU-00616,United States,Female,18,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,0,2.57,Weekly,Claude,2.7,Writing assignments,30,0,2,13.1,94.8,9.5,5.3,5.8,2,9,0,2.38,-0.19,Declined,High
+STU-00617,Pakistan,Female,24,Undergraduate,3,Education,Public,Allowed with disclosure,6,3.12,Never,None,0,,0,0,1,13.3,72.8,4.5,2.3,7.3,3,6,0,3.32,0.2,Improved,Medium
+STU-00618,United Kingdom,Male,22,Postgraduate,1,Computer Science,Private,Restricted,0,3.23,Daily,ChatGPT,6.4,Writing assignments,42,0,3,14,74.3,7,3.3,5.3,6,8,0,2.8,-0.43,Declined,Medium
+STU-00619,Nigeria,Male,21,Undergraduate,4,Computer Science,Private,Banned,10,2.76,Weekly,ChatGPT,1.2,Coding help,13,0,4,11.6,74.1,6.7,3.7,5.4,1,7,0,2.57,-0.19,Declined,Medium
+STU-00620,United States,Male,18,Undergraduate,1,Law,Private,Allowed with disclosure,7,3.43,Monthly,ChatGPT,0.4,Translation & grammar,6,0,3,22.7,72.6,8.4,5.2,5.9,0,9,0,2.87,-0.56,Declined,Medium
+STU-00621,India,Male,19,Undergraduate,2,Engineering,Public,Allowed,0,2.83,Weekly,ChatGPT,3.1,Writing assignments,49,0,3,27,89.2,5.6,1.8,6.8,0,10,0,3.05,0.22,Improved,High
+STU-00622,Canada,Male,28,Postgraduate,2,Medicine & Health,Private,Allowed with disclosure,6,3.24,Weekly,ChatGPT,1.1,Writing assignments,35,0,3,14.2,91.4,5.5,1.8,6.4,5,6,0,2.98,-0.26,Declined,Low
+STU-00623,Nigeria,Male,20,Undergraduate,3,Arts & Humanities,Private,Restricted,0,2.49,Daily,ChatGPT,3.8,Coding help,31,0,3,16.9,88.8,9,4.2,7.3,0,6,0,2.75,0.26,Improved,High
+STU-00624,United Kingdom,Male,20,Undergraduate,3,Engineering,Public,Allowed,0,3.34,Weekly,Microsoft Copilot,3.8,Writing assignments,36,0,1,14.1,81.1,9.6,2.7,6.5,2,5,0,3.08,-0.26,Declined,Low
+STU-00625,United States,Male,18,Undergraduate,1,Business & Economics,Public,Restricted,0,2.13,Weekly,Gemini,0.5,Writing assignments,31,0,2,10.7,86.2,9.9,6.2,6.8,5,5,0,2.51,0.38,Improved,Low
+STU-00626,United Kingdom,Male,21,Undergraduate,3,Business & Economics,Public,Restricted,10,3.35,Daily,Microsoft Copilot,7,Explaining concepts,3,0,4,5.9,89.4,6,3.1,6.8,2,7,0,3.31,-0.04,Stable,Medium
+STU-00627,United Kingdom,Female,18,Undergraduate,1,Arts & Humanities,Public,Restricted,29,2.34,Monthly,ChatGPT,0.6,Exam preparation,8,0,1,5.4,65.2,10.6,5.6,5.8,0,5,0,1.94,-0.4,Declined,Medium
+STU-00628,Philippines,Female,20,Undergraduate,3,Engineering,Public,Banned,17,2.72,Monthly,Gemini,0.7,Explaining concepts,0,1,1,21.9,78.6,5,1.3,5.6,3,9,0,2.8,0.08,Stable,Medium
+STU-00629,Canada,Female,21,Undergraduate,1,Medicine & Health,Public,Banned,6,2.95,Daily,Microsoft Copilot,3.5,Research & summaries,10,1,2,26.3,80.1,6.9,1.4,6.1,0,8,0,3.1,0.15,Improved,High
+STU-00630,United Kingdom,Male,20,Undergraduate,3,Natural Sciences,Public,Banned,0,2.64,Monthly,ChatGPT,0.4,Research & summaries,3,0,4,18.2,86.3,5.9,1.6,7.2,1,5,0,3.19,0.55,Improved,Low
+STU-00631,India,Female,21,Undergraduate,2,Arts & Humanities,Public,Restricted,14,2.88,Several times a day,ChatGPT,23.2,Brainstorming,9,0,5,6.3,97,6.8,2.2,4.7,4,4,0,2.69,-0.19,Declined,Medium
+STU-00632,India,Female,18,Undergraduate,1,Arts & Humanities,Private,Restricted,13,3.57,Weekly,ChatGPT,3,Coding help,12,1,2,4.2,74.6,4.5,1.9,6.6,1,5,0,3.32,-0.25,Declined,Medium
+STU-00633,United States,Male,18,Undergraduate,1,Social Sciences,Public,Allowed,0,2.58,Weekly,ChatGPT,2.4,Explaining concepts,6,0,1,17.3,73.3,8.4,2.9,7.6,3,4,0,3.1,0.52,Improved,Low
+STU-00634,Pakistan,Male,30,Postgraduate,2,Engineering,Public,Allowed,29,2.52,Weekly,Claude,1.4,Exam preparation,4,0,3,14.7,80.6,2.7,1.6,5.9,3,7,0,2.44,-0.08,Stable,Low
+STU-00635,United States,Female,23,Undergraduate,2,Computer Science,Public,Allowed with disclosure,0,2.25,Daily,Microsoft Copilot,5.9,Coding help,32,0,3,15.6,66.5,8.2,2.4,6.6,0,6,0,2.49,0.24,Improved,Medium
+STU-00636,Nigeria,Male,27,Postgraduate,1,Business & Economics,Public,Allowed,5,2.82,Daily,Claude,4.5,Brainstorming,12,0,1,8.6,77.7,7.3,4,6,4,5,0,2.66,-0.16,Declined,Medium
+STU-00637,India,Female,30,Postgraduate,2,Medicine & Health,Public,Allowed with disclosure,29,3.99,Weekly,DeepSeek,4,Explaining concepts,6,0,4,15.4,71.6,2.8,0.7,6.5,1,7,0,3.7,-0.29,Declined,High
+STU-00638,Australia,Female,23,Postgraduate,1,Computer Science,Private,Allowed,14,2.59,Several times a day,Gemini,19.7,Exam preparation,13,0,4,16.1,73.8,9.9,3.1,5.5,0,5,0,2.6,0.01,Stable,High
+STU-00639,Nigeria,Female,18,Undergraduate,1,Arts & Humanities,Public,Allowed with disclosure,0,3.59,Weekly,ChatGPT,0.7,Translation & grammar,12,0,1,8.4,97.1,6.8,2.5,5.6,0,6,0,3.38,-0.21,Declined,Low
+STU-00640,India,Female,21,Undergraduate,1,Engineering,Public,Allowed with disclosure,0,3.58,Daily,Gemini,6.3,Explaining concepts,17,1,3,18.1,84.6,5.1,2.4,8.3,5,6,0,3.96,0.38,Improved,Medium
+STU-00641,Nigeria,Male,19,Undergraduate,1,Computer Science,Public,Allowed,5,2.93,Weekly,Microsoft Copilot,0.8,Writing assignments,49,0,1,18.4,83.2,8.2,3.2,5.8,1,6,0,2.78,-0.15,Declined,High
+STU-00642,India,Female,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,0,2.4,Weekly,DeepSeek,1.4,Writing assignments,40,0,3,23.4,81.1,3.9,0.9,7.7,0,8,0,2.62,0.22,Improved,Medium
+STU-00643,United Kingdom,Female,18,Undergraduate,1,Arts & Humanities,Public,Allowed,0,2.68,Weekly,ChatGPT,2,Coding help,21,1,4,9.9,90.8,6.4,2.5,6.7,3,6,0,2.95,0.27,Improved,Low
+STU-00644,United States,Male,20,Undergraduate,3,Business & Economics,Public,Restricted,26,3.34,Weekly,DeepSeek,3.4,Explaining concepts,7,0,4,6.3,73.6,5.2,1.5,5.2,2,5,0,2.54,-0.8,Declined,Medium
+STU-00645,Canada,Female,18,Undergraduate,1,Computer Science,Public,Banned,17,2.71,Monthly,ChatGPT,0.6,Brainstorming,6,0,3,13.4,56.2,4.7,1.8,5,1,7,0,2.39,-0.32,Declined,High
+STU-00646,United States,Female,21,Undergraduate,4,Law,Public,Restricted,27,2.55,Daily,ChatGPT,11.2,Explaining concepts,10,0,4,15.6,78.2,9.5,3.6,5.1,2,8,0,2.4,-0.15,Declined,High
+STU-00647,United States,Male,19,Undergraduate,1,Social Sciences,Private,Allowed with disclosure,0,2.83,Never,None,0,,0,0,1,3.7,82.2,4.8,1.5,9.1,0,4,0,3.1,0.27,Improved,Medium
+STU-00648,Philippines,Male,20,Undergraduate,3,Business & Economics,Public,Allowed with disclosure,0,2.58,Monthly,ChatGPT,0.8,Explaining concepts,10,0,4,23.6,75,6.5,4.6,6.6,1,7,0,3.3,0.72,Improved,High
+STU-00649,United Kingdom,Female,19,Undergraduate,2,Engineering,Public,Allowed with disclosure,0,2.52,Monthly,Perplexity,0.8,Writing assignments,18,0,4,21.1,73.7,6.1,1.9,7.3,3,3,0,2.98,0.46,Improved,Low
+STU-00650,Canada,Male,21,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,0,2.64,Monthly,ChatGPT,0.9,Explaining concepts,0,0,4,18.7,90.6,6.4,2.8,7,1,3,0,3.16,0.52,Improved,Low
+STU-00651,Australia,Male,27,Postgraduate,1,Natural Sciences,Private,Allowed with disclosure,0,2.75,Several times a day,ChatGPT,11.9,Exam preparation,5,1,5,15.2,98.9,6.3,2.7,6.8,2,6,0,3.51,0.76,Improved,Low
+STU-00652,United States,Male,22,Undergraduate,4,Education,Public,Allowed with disclosure,0,3.03,Weekly,ChatGPT,2.1,Writing assignments,28,0,5,6.4,94.1,6.5,3,5.9,0,6,0,3.07,0.04,Stable,High
+STU-00653,India,Male,25,Undergraduate,4,Business & Economics,Public,Restricted,12,2.85,Daily,Claude,10.6,Translation & grammar,9,0,3,16.5,74.4,9.7,5,5.8,0,8,0,2.55,-0.3,Declined,Medium
+STU-00654,Australia,Female,21,Undergraduate,3,Computer Science,Private,Restricted,0,3.04,Daily,ChatGPT,5.8,Coding help,18,1,4,17.9,75.5,3.8,0.7,8.5,4,4,0,3.28,0.24,Improved,Low
+STU-00655,Nigeria,Female,20,Undergraduate,3,Arts & Humanities,Public,Restricted,0,2.15,Several times a day,ChatGPT,13.9,Exam preparation,11,1,4,8.5,69.6,8.1,2.3,9,4,2,0,2.27,0.12,Stable,Low
+STU-00656,Pakistan,Male,21,Undergraduate,4,Business & Economics,Private,Allowed,30,3.16,Weekly,Claude,1.6,Research & summaries,17,0,4,6.6,92.5,4.5,2.4,7.2,2,9,0,2.8,-0.36,Declined,High
+STU-00657,India,Male,21,Undergraduate,3,Social Sciences,Public,Banned,0,3.48,Never,None,0,,0,0,1,17.9,91.2,9.3,3.8,6.5,1,7,0,3.61,0.13,Stable,High
+STU-00658,Canada,Male,24,Postgraduate,2,Business & Economics,Public,Allowed,0,3.01,Monthly,Gemini,0.9,Explaining concepts,6,0,3,18.5,80,8.1,3.3,9.3,3,2,0,3.24,0.23,Improved,Low
+STU-00659,Pakistan,Male,21,Undergraduate,4,Engineering,Public,Banned,8,3.55,Never,None,0,,0,0,3,23.4,88.1,7.8,2.9,7.7,4,5,0,3.7,0.15,Improved,Low
+STU-00660,Germany,Male,23,Postgraduate,1,Computer Science,Public,Allowed with disclosure,25,2.76,Daily,DeepSeek,11.3,Coding help,35,0,4,6.5,83.6,8.7,2.8,7.1,6,4,0,2.59,-0.17,Declined,Medium
+STU-00661,India,Prefer not to say,25,Postgraduate,1,Medicine & Health,Private,Allowed with disclosure,12,2.53,Daily,Microsoft Copilot,9.2,Exam preparation,16,0,5,22.8,80.3,6.1,3.5,7.4,6,7,0,2.54,0.01,Stable,Medium
+STU-00662,United Kingdom,Male,18,Undergraduate,1,Arts & Humanities,Public,Banned,17,3.61,Weekly,Gemini,2.2,Writing assignments,13,0,4,9.6,74.2,6.8,2.1,6.7,3,6,0,3.15,-0.46,Declined,Medium
+STU-00663,Germany,Female,26,Postgraduate,2,Computer Science,Public,Allowed,0,3.81,Weekly,Gemini,2.4,Brainstorming,21,1,3,17.1,76.2,2.3,0.9,6.4,3,5,0,3.44,-0.37,Declined,Low
+STU-00664,Australia,Male,21,Undergraduate,4,Engineering,Public,Allowed with disclosure,0,3.79,Weekly,ChatGPT,3.5,Exam preparation,0,0,5,27.3,84.6,8.6,4.7,6.8,6,8,0,4,0.21,Improved,Medium
+STU-00665,Germany,Male,18,Undergraduate,1,Natural Sciences,Private,Allowed with disclosure,0,3.07,Daily,ChatGPT,6.7,Explaining concepts,12,0,3,20.7,95.3,3.7,2.2,6,1,6,0,3.3,0.23,Improved,Medium
+STU-00666,United States,Male,19,Undergraduate,1,Computer Science,Public,Allowed with disclosure,0,2.66,Several times a day,Gemini,14.8,Research & summaries,37,0,4,10.7,71.6,7.2,3.3,9.1,0,2,0,2.79,0.13,Stable,Low
+STU-00667,United Kingdom,Male,18,Undergraduate,1,Arts & Humanities,Private,Allowed with disclosure,7,2.69,Weekly,ChatGPT,3.1,Explaining concepts,6,0,3,8.2,77.6,3.6,1.2,8.1,1,5,0,2.5,-0.19,Declined,Medium
+STU-00668,United States,Female,19,Undergraduate,2,Social Sciences,Public,Allowed with disclosure,25,3.06,Daily,ChatGPT,9.3,Research & summaries,35,1,2,10.6,68.2,7.6,2.8,7.7,1,6,0,2.51,-0.55,Declined,High
+STU-00669,United Kingdom,Male,18,Undergraduate,1,Arts & Humanities,Private,Allowed with disclosure,0,3.59,Daily,Claude,7.3,Translation & grammar,18,0,3,18.3,90.1,6.4,2.5,6.8,1,3,0,3.77,0.18,Improved,Medium
+STU-00670,Brazil,Male,21,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,9,3.36,Monthly,Perplexity,0.9,Brainstorming,8,0,2,9,78.5,6.9,4.2,4.7,1,8,0,2.85,-0.51,Declined,Medium
+STU-00671,United States,Female,19,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,0,2.57,Monthly,ChatGPT,0.8,Translation & grammar,12,0,4,13.8,82,5.8,3.5,7.9,5,4,0,2.93,0.36,Improved,Low
+STU-00672,Germany,Male,21,Undergraduate,4,Natural Sciences,Private,Allowed,0,2.45,Weekly,Gemini,2.7,Writing assignments,37,0,3,18.7,73.8,4.7,1.8,7,0,7,0,2.34,-0.11,Stable,Medium
+STU-00673,India,Male,21,Undergraduate,4,Business & Economics,Private,Restricted,0,2.81,Monthly,Microsoft Copilot,0.3,Explaining concepts,2,0,5,13.2,87.4,6.8,1.1,8.7,2,2,0,3.16,0.35,Improved,Low
+STU-00674,Germany,Female,19,Undergraduate,1,Natural Sciences,Public,Restricted,7,3.04,Daily,ChatGPT,4.8,Exam preparation,9,0,3,7.9,100,9,2.5,4.9,4,10,0,2.98,-0.06,Stable,Medium
+STU-00675,Australia,Female,21,Undergraduate,4,Computer Science,Private,Allowed with disclosure,0,2.55,Daily,Microsoft Copilot,9,Coding help,39,0,2,16.7,65.4,5.9,1.2,6.7,7,5,0,2.96,0.41,Improved,Low
+STU-00676,United States,Female,20,Undergraduate,3,Natural Sciences,Public,Allowed,7,3.2,Weekly,Perplexity,2.2,Exam preparation,11,0,3,10.2,68.8,10.2,5.4,8.6,3,6,0,2.79,-0.41,Declined,Low
+STU-00677,Germany,Male,18,Undergraduate,1,Law,Public,Allowed,0,2.99,Never,None,0,,0,0,1,11.2,71.9,10.1,3.4,5.3,2,6,0,3.03,0.04,Stable,Low
+STU-00678,Philippines,Female,20,Undergraduate,3,Engineering,Public,Allowed with disclosure,13,3.42,Monthly,Perplexity,0.6,Explaining concepts,3,0,5,28.3,86.5,9.9,2.8,5.9,4,8,0,3.42,0,Stable,High
+STU-00679,Nigeria,Female,18,Undergraduate,1,Natural Sciences,Private,Allowed with disclosure,28,2.34,Daily,Claude,8.2,Research & summaries,30,1,2,8.8,65,8,4.1,6.7,5,7,0,2.01,-0.33,Declined,High
+STU-00680,Indonesia,Prefer not to say,18,Undergraduate,1,Business & Economics,Private,Restricted,6,2.38,Several times a day,Gemini,22.1,Coding help,31,0,2,10.9,83.5,4.6,2.3,5.3,2,4,0,2.23,-0.15,Declined,Medium
+STU-00681,Canada,Female,21,Undergraduate,4,Computer Science,Public,Allowed with disclosure,7,2.62,Monthly,ChatGPT,0.3,Exam preparation,0,1,3,25.6,77.2,6.4,2,7.1,6,6,0,2.94,0.32,Improved,High
+STU-00682,United States,Female,19,Undergraduate,2,Computer Science,Public,Restricted,0,1.89,Daily,ChatGPT,12,Coding help,18,0,3,19.5,77.7,8.6,3.6,7.4,2,5,0,2.84,0.95,Improved,Low
+STU-00683,Germany,Female,21,Undergraduate,4,Mathematics,Public,Allowed,13,2.75,Weekly,ChatGPT,1.3,Explaining concepts,3,0,4,16.5,99.3,7.2,3.7,4.8,0,10,0,2.65,-0.1,Stable,Medium
+STU-00684,United Kingdom,Male,18,Undergraduate,1,Arts & Humanities,Public,Allowed with disclosure,0,2.4,Daily,Gemini,8.4,Research & summaries,28,0,3,7.6,66.4,7,1.9,7.1,1,5,0,2.74,0.34,Improved,Medium
+STU-00685,Philippines,Female,19,Undergraduate,2,Social Sciences,Private,Allowed with disclosure,10,2.52,Several times a day,ChatGPT,24.3,Explaining concepts,12,1,3,1.6,79,5.2,2.6,8.2,2,2,0,2.52,0,Stable,Low
+STU-00686,United Kingdom,Female,22,Undergraduate,4,Engineering,Public,Allowed,19,2.86,Daily,Microsoft Copilot,3.6,Writing assignments,51,0,3,15.8,76,7.6,3.1,7.4,1,8,0,2.8,-0.06,Stable,High
+STU-00687,United Kingdom,Female,18,Undergraduate,1,Business & Economics,Public,Restricted,0,3.04,Daily,ChatGPT,5.5,Exam preparation,11,0,4,9,87.9,4.8,1.9,7.6,1,5,0,3.58,0.54,Improved,Medium
+STU-00688,United States,Male,24,Postgraduate,2,Engineering,Private,Restricted,0,2.71,Daily,ChatGPT,10.1,Brainstorming,14,1,4,16.1,72.4,7.5,3.4,8,1,3,0,2.65,-0.06,Stable,Low
+STU-00689,Indonesia,Male,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,6,2.71,Daily,DeepSeek,10,Coding help,38,0,2,4.2,62.9,12,2.4,5.4,1,6,0,2.68,-0.03,Stable,High
+STU-00690,United States,Male,19,Undergraduate,2,Mathematics,Public,Banned,25,3.48,Monthly,ChatGPT,1,Research & summaries,1,0,3,3.7,63.6,7.5,2.1,6.2,0,6,0,2.98,-0.5,Declined,Medium
+STU-00691,United States,Female,24,Undergraduate,3,Medicine & Health,Public,Allowed with disclosure,0,3.04,Weekly,ChatGPT,3.8,Research & summaries,18,0,4,32.4,94,8.9,2.2,7,7,5,0,4,0.96,Improved,Low
+STU-00692,United Kingdom,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed with disclosure,6,3.25,Weekly,ChatGPT,3.6,Research & summaries,22,0,3,14.7,72.2,7.7,3.5,6,3,9,0,3.12,-0.13,Stable,Low
+STU-00693,United States,Male,25,Undergraduate,4,Engineering,Private,Allowed with disclosure,9,3.62,Daily,DeepSeek,6.2,Explaining concepts,17,0,4,28.3,88.1,7.5,3.2,7.2,3,7,0,4,0.38,Improved,Low
+STU-00694,India,Female,18,Undergraduate,1,Computer Science,Public,Allowed,10,2.9,Daily,Gemini,7.5,Exam preparation,17,0,3,18.9,77.1,8.8,3.5,7.4,4,6,0,2.88,-0.02,Stable,Low
+STU-00695,Pakistan,Male,20,Undergraduate,3,Natural Sciences,Public,Allowed with disclosure,0,3.61,Daily,ChatGPT,11.7,Exam preparation,15,1,4,17.4,99,9.8,2.6,7.9,5,4,0,4,0.39,Improved,Low
+STU-00696,United States,Female,18,Undergraduate,1,Education,Public,Restricted,22,3.05,Weekly,ChatGPT,1.5,Writing assignments,28,0,5,4.5,68,4.2,1.1,7.3,5,3,0,3.08,0.03,Stable,Low
+STU-00697,Brazil,Male,22,Undergraduate,4,Natural Sciences,Private,Allowed with disclosure,9,3.19,Daily,ChatGPT,4.6,Translation & grammar,24,0,3,11.8,71.1,6.6,4.6,5.3,0,8,0,2.7,-0.49,Declined,High
+STU-00698,Indonesia,Male,28,Postgraduate,1,Computer Science,Public,Allowed with disclosure,21,2.93,Daily,Gemini,4,Explaining concepts,18,0,3,9.2,79.5,4.3,2.1,6.5,1,7,0,3.07,0.14,Stable,Medium
+STU-00699,Germany,Female,18,Undergraduate,1,Natural Sciences,Public,Allowed with disclosure,11,3.56,Weekly,ChatGPT,0.8,Exam preparation,14,0,2,21.1,79.1,6.2,2.7,5.9,7,8,0,3.79,0.23,Improved,High
+STU-00700,Canada,Female,20,Undergraduate,3,Natural Sciences,Public,Allowed with disclosure,0,2.93,Weekly,Gemini,3.5,Coding help,29,1,3,22.3,87.2,8.5,4,6.8,1,5,0,3.1,0.17,Improved,Low
+STU-00701,India,Male,19,Undergraduate,2,Natural Sciences,Public,Allowed,19,2.56,Daily,ChatGPT,7.8,Explaining concepts,7,0,4,9.8,74.2,8.2,5,5.2,0,8,0,2.35,-0.21,Declined,Low
+STU-00702,India,Female,20,Undergraduate,2,Computer Science,Public,Allowed with disclosure,25,2.99,Several times a day,ChatGPT,15.3,Brainstorming,21,0,5,12.5,75,8.1,0.8,5,3,8,0,2.81,-0.18,Declined,High
+STU-00703,Canada,Female,19,Undergraduate,1,Medicine & Health,Private,Allowed with disclosure,0,3,Weekly,ChatGPT,3.7,Explaining concepts,4,0,2,28.6,70.5,6.9,3.6,6.4,1,6,0,3.55,0.55,Improved,Low
+STU-00704,Brazil,Female,19,Undergraduate,1,Medicine & Health,Public,Restricted,7,3.15,Daily,ChatGPT,8.4,Explaining concepts,16,0,3,29.6,100,4.8,2.4,5.5,5,8,0,3.36,0.21,Improved,High
+STU-00705,Nigeria,Female,19,Undergraduate,1,Computer Science,Public,Allowed with disclosure,0,3.08,Weekly,ChatGPT,1.1,Exam preparation,4,0,5,21.9,74.2,5.6,3.8,7,0,5,0,3.02,-0.06,Stable,Low
+STU-00706,United Kingdom,Male,19,Undergraduate,2,Medicine & Health,Public,Allowed,0,2.5,Weekly,ChatGPT,1.6,Explaining concepts,12,0,4,27.7,72.4,6.1,1.8,7.1,0,8,0,2.98,0.48,Improved,Medium
+STU-00707,India,Female,22,Undergraduate,4,Social Sciences,Public,Allowed with disclosure,8,3.19,Daily,ChatGPT,7.6,Writing assignments,50,0,4,15.4,68,11.4,4.7,6.4,2,7,0,2.39,-0.8,Declined,Low
+STU-00708,Brazil,Female,21,Undergraduate,4,Natural Sciences,Private,Restricted,26,3.25,Weekly,ChatGPT,1.9,Explaining concepts,8,0,3,9.6,84.7,6.7,3.2,6.3,2,7,0,3.03,-0.22,Declined,High
+STU-00709,United States,Male,24,Undergraduate,3,Arts & Humanities,Public,Allowed,0,2.93,Weekly,Microsoft Copilot,0.9,Explaining concepts,19,0,2,2.5,69.5,6.8,2.1,9.3,2,1,0,2.69,-0.24,Declined,Medium
+STU-00710,Brazil,Male,18,Undergraduate,1,Education,Public,Allowed with disclosure,5,3.04,Weekly,Gemini,3.7,Explaining concepts,3,0,3,5.1,73.9,5.2,2.1,7.8,4,2,0,3.03,-0.01,Stable,Low
+STU-00711,Nigeria,Female,18,Undergraduate,1,Engineering,Public,Allowed with disclosure,9,2.2,Weekly,ChatGPT,1,Writing assignments,33,0,2,9.5,75.7,8.3,3.6,6.8,5,7,0,2.05,-0.15,Declined,Medium
+STU-00712,United Kingdom,Female,18,Undergraduate,1,Social Sciences,Public,Banned,0,2.62,Weekly,Gemini,2.7,Exam preparation,5,0,4,3,81.6,3.1,1.4,7.8,4,1,0,2.96,0.34,Improved,Low
+STU-00713,Canada,Female,21,Undergraduate,3,Arts & Humanities,Private,Allowed,16,2.96,Weekly,ChatGPT,3.3,Exam preparation,0,0,2,9.5,75.6,9.3,4.2,6.5,7,5,0,3.13,0.17,Improved,Medium
+STU-00714,United Kingdom,Male,23,Undergraduate,3,Business & Economics,Private,Restricted,0,2.78,Never,None,0,,0,0,5,14.4,84,9.6,5.9,6.2,3,5,0,3.05,0.27,Improved,Medium
+STU-00715,India,Male,22,Undergraduate,3,Natural Sciences,Public,Restricted,0,2.78,Never,None,0,,0,0,2,20.9,82.2,6.4,2.2,7.4,4,2,0,3.81,1.03,Improved,Low
+STU-00716,India,Male,22,Undergraduate,4,Computer Science,Public,Restricted,12,3.51,Daily,Claude,4.6,Research & summaries,22,0,2,7.5,85,7.7,2.3,5.1,2,7,0,2.98,-0.53,Declined,Medium
+STU-00717,United States,Male,19,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,16,2.56,Monthly,Microsoft Copilot,0.5,Explaining concepts,3,0,4,1,68.3,4.8,1.9,6.4,3,6,0,2.23,-0.33,Declined,Medium
+STU-00718,United States,Female,20,Undergraduate,3,Law,Public,Allowed,10,2.2,Daily,ChatGPT,5.2,Explaining concepts,19,0,3,16.1,71.1,6.7,3,6.2,3,8,0,2.49,0.29,Improved,Medium
+STU-00719,Germany,Male,21,Undergraduate,4,Computer Science,Public,Restricted,0,2.59,Several times a day,ChatGPT,16,Brainstorming,16,1,4,10.9,76.6,8.2,4.1,8.6,5,5,0,2.67,0.08,Stable,Low
+STU-00720,India,Female,18,Undergraduate,1,Business & Economics,Private,Allowed with disclosure,0,3.42,Several times a day,ChatGPT,23.2,Research & summaries,32,0,4,11.2,83.1,11.5,2,7.3,7,3,0,2.99,-0.43,Declined,Low
+STU-00721,United Kingdom,Male,21,Undergraduate,3,Computer Science,Private,Allowed with disclosure,0,3.23,Several times a day,Perplexity,20.9,Exam preparation,14,1,3,23,100,6.5,2.6,6.2,5,4,0,3.38,0.15,Improved,Medium
+STU-00722,Brazil,Male,21,Undergraduate,4,Mathematics,Public,Allowed with disclosure,27,3.33,Weekly,ChatGPT,3,Research & summaries,28,0,3,6.7,71.9,8.6,5.1,8,3,10,0,2.59,-0.74,Declined,High
+STU-00723,United States,Female,18,Undergraduate,1,Arts & Humanities,Public,Restricted,16,3.84,Monthly,ChatGPT,0.3,Translation & grammar,5,0,1,1,93,5,2.1,7.4,3,3,0,3.69,-0.15,Declined,Low
+STU-00724,Germany,Female,23,Postgraduate,2,Arts & Humanities,Private,Allowed,0,2.52,Monthly,Perplexity,0.8,Brainstorming,8,0,3,20.1,88.4,3.8,1.2,7.1,1,4,0,3.14,0.62,Improved,Low
+STU-00725,United Kingdom,Female,18,Undergraduate,1,Engineering,Public,Allowed with disclosure,0,3.2,Several times a day,DeepSeek,11.6,Exam preparation,6,0,5,14.5,98.9,9.2,1.9,7.1,4,6,0,3.26,0.06,Stable,Low
+STU-00726,Philippines,Male,21,Undergraduate,1,Medicine & Health,Private,Allowed,29,2.33,Daily,ChatGPT,10.2,Coding help,31,1,3,23.3,80.2,6.1,2.6,5.5,5,7,0,2.5,0.17,Improved,High
+STU-00727,India,Male,29,Postgraduate,1,Engineering,Public,Restricted,0,3.2,Daily,Gemini,10.1,Writing assignments,33,0,4,25.6,89,7.1,3.8,8,0,6,0,3.44,0.24,Improved,Low
+STU-00728,Pakistan,Male,20,Undergraduate,2,Natural Sciences,Public,Banned,0,2.88,Weekly,ChatGPT,1.5,Exam preparation,0,0,3,20.1,86.3,7.2,2.8,6.8,3,8,0,3.25,0.37,Improved,Medium
+STU-00729,Pakistan,Female,19,Undergraduate,2,Business & Economics,Private,Allowed,15,3.11,Weekly,ChatGPT,2.1,Explaining concepts,7,0,2,6.4,97.7,2.4,0.9,7.2,0,4,0,3.21,0.1,Stable,Low
+STU-00730,United States,Male,21,Undergraduate,4,Arts & Humanities,Public,Restricted,0,3.54,Daily,Gemini,6.4,Explaining concepts,13,0,3,15.1,77,8,4.4,7,4,2,0,3.52,-0.02,Stable,Low
+STU-00731,Indonesia,Female,21,Undergraduate,3,Medicine & Health,Public,Allowed with disclosure,0,1.87,Weekly,ChatGPT,3.9,Exam preparation,11,0,2,24.3,71.4,4.9,1.8,5.9,3,7,0,2.46,0.59,Improved,High
+STU-00732,Germany,Male,21,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,26,3.59,Daily,Gemini,7.5,Exam preparation,14,0,2,10.1,64.7,9.2,2.5,4.8,3,9,0,2.53,-1.06,Declined,High
+STU-00733,India,Male,20,Undergraduate,1,Natural Sciences,Private,Restricted,0,2.97,Several times a day,Claude,20.1,Translation & grammar,12,0,5,18.2,79.5,11.5,4.4,7.5,0,5,0,2.93,-0.04,Stable,Low
+STU-00734,Canada,Female,19,Undergraduate,1,Natural Sciences,Public,Banned,30,3.06,Daily,ChatGPT,5.2,Explaining concepts,1,1,4,14.6,73.7,7.4,3,5.7,2,7,0,2.96,-0.1,Stable,Medium
+STU-00735,India,Male,20,Undergraduate,3,Medicine & Health,Private,Restricted,13,2.05,Daily,Gemini,8.2,Writing assignments,41,0,3,27.3,61.3,6.6,1.9,4.3,0,9,0,1.63,-0.42,Declined,High
+STU-00736,Philippines,Male,18,Undergraduate,1,Mathematics,Public,Allowed with disclosure,13,2.63,Daily,ChatGPT,9.6,Coding help,35,0,3,22.2,85.3,6.2,2.7,6.1,0,6,0,3.18,0.55,Improved,Medium
+STU-00737,Brazil,Male,23,Undergraduate,2,Computer Science,Public,Restricted,0,3.39,Weekly,ChatGPT,1.8,Explaining concepts,1,0,3,30.6,86.3,6.2,3,7.2,4,7,0,3.71,0.32,Improved,Low
+STU-00738,India,Female,23,Undergraduate,2,Business & Economics,Private,Restricted,0,2.88,Monthly,ChatGPT,0.5,Writing assignments,11,0,3,13.1,95.9,4.4,2.4,6.3,3,6,0,3.03,0.15,Improved,Low
+STU-00739,Indonesia,Female,22,Undergraduate,3,Engineering,Private,Allowed,0,2.96,Never,None,0,,0,0,4,17.7,72,8.4,4.1,5,3,6,0,2.62,-0.34,Declined,High
+STU-00740,United Kingdom,Female,23,Undergraduate,4,Natural Sciences,Public,Allowed with disclosure,6,2.7,Several times a day,Claude,9.7,Explaining concepts,10,1,4,14.1,77.7,9.4,4.4,7,3,5,0,3.12,0.42,Improved,High
+STU-00741,India,Female,20,Undergraduate,2,Medicine & Health,Public,Restricted,0,3.32,Monthly,Claude,0.3,Exam preparation,0,0,3,17.1,98.9,6.8,3.7,6.9,1,5,0,3.41,0.09,Stable,Low
+STU-00742,Nigeria,Female,18,Undergraduate,1,Computer Science,Public,Allowed with disclosure,15,2.52,Daily,ChatGPT,4.1,Research & summaries,30,0,4,10.6,88.5,8.9,2,5.7,6,5,0,2.87,0.35,Improved,Medium
+STU-00743,Pakistan,Female,21,Undergraduate,4,Engineering,Private,Banned,0,3.62,Daily,ChatGPT,8.3,Exam preparation,5,1,1,19.3,93.5,8.4,2.4,7.4,4,8,0,3.97,0.35,Improved,Medium
+STU-00744,United States,Female,22,Postgraduate,1,Education,Public,Allowed with disclosure,21,3.11,Daily,ChatGPT,11.1,Explaining concepts,18,1,3,4.5,69.7,9,3.2,6.4,5,6,0,2.56,-0.55,Declined,High
+STU-00745,United Kingdom,Male,22,Postgraduate,1,Education,Public,Allowed with disclosure,21,2.66,Daily,ChatGPT,10.9,Research & summaries,20,0,4,5,81.9,4.4,1.7,6.9,1,6,0,2.68,0.02,Stable,High
+STU-00746,Nigeria,Male,19,Undergraduate,1,Engineering,Public,Restricted,0,3.74,Weekly,ChatGPT,2.1,Writing assignments,33,0,3,18,87.4,6.3,3.2,5.3,1,6,0,3.57,-0.17,Declined,Medium
+STU-00747,Philippines,Female,21,Undergraduate,4,Engineering,Public,Allowed,0,3.53,Weekly,Microsoft Copilot,1.1,Writing assignments,46,0,3,24.5,63.9,7.8,4.7,5.7,2,10,0,3.12,-0.41,Declined,Medium
+STU-00748,Pakistan,Male,20,Undergraduate,1,Engineering,Private,Allowed,0,3.27,Several times a day,ChatGPT,23.8,Brainstorming,17,1,3,21.9,100,6.8,3,6.8,3,5,0,3.46,0.19,Improved,Low
+STU-00749,Canada,Male,23,Postgraduate,1,Medicine & Health,Public,Restricted,0,2.86,Several times a day,ChatGPT,20.9,Writing assignments,51,0,5,20.4,93.9,6.3,3.8,7.8,0,7,0,2.82,-0.04,Stable,Low
+STU-00750,United Kingdom,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed with disclosure,0,2.61,Monthly,Gemini,0.3,Writing assignments,25,0,3,18.4,86.8,7.1,3,6.9,4,7,0,2.71,0.1,Stable,Low
+STU-00751,United Kingdom,Male,18,Undergraduate,1,Engineering,Public,Restricted,22,3.65,Never,None,0,,0,0,3,9,85.9,5.2,3.8,5.5,0,7,0,2.82,-0.83,Declined,High
+STU-00752,India,Female,21,Undergraduate,2,Medicine & Health,Public,Restricted,0,3.21,Weekly,ChatGPT,1.4,Research & summaries,12,0,2,32.1,85.6,8.9,4.4,7.2,1,5,0,3.66,0.45,Improved,Low
+STU-00753,Nigeria,Female,21,Undergraduate,4,Mathematics,Private,Restricted,0,2.86,Daily,Claude,3.1,Coding help,19,0,3,7.7,92.7,9.2,5.3,6.5,3,5,0,2.68,-0.18,Declined,Low
+STU-00754,United States,Male,24,Undergraduate,4,Computer Science,Public,Restricted,0,3.27,Daily,DeepSeek,8.1,Research & summaries,23,0,4,20.8,91.5,4.8,1.5,8,1,6,0,3.5,0.23,Improved,Low
+STU-00755,India,Male,24,Postgraduate,2,Social Sciences,Public,Allowed,0,2.39,Daily,ChatGPT,5.9,Writing assignments,55,0,1,1,87.3,6.8,3.4,5.8,3,5,0,2.52,0.13,Stable,Medium
+STU-00756,Pakistan,Male,18,Undergraduate,1,Mathematics,Private,Allowed,0,3.37,Weekly,Perplexity,1.6,Coding help,26,0,3,14.4,82.7,6.6,2.8,6.1,2,5,0,3.04,-0.33,Declined,Low
+STU-00757,Philippines,Male,22,Undergraduate,2,Law,Public,Allowed,5,3.37,Daily,ChatGPT,7.6,Explaining concepts,17,1,4,24.4,89.2,9.6,5.9,6.6,1,8,0,3.39,0.02,Stable,High
+STU-00758,Germany,Male,18,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,5,2.47,Daily,ChatGPT,11.9,Research & summaries,26,0,2,19.9,79.6,4.3,1.4,6.7,2,4,0,3.1,0.63,Improved,High
+STU-00759,Brazil,Male,22,Postgraduate,1,Medicine & Health,Public,Allowed with disclosure,0,3.15,Weekly,ChatGPT,3,Research & summaries,25,0,3,16.6,84.4,5.9,4,6.6,4,7,0,3.23,0.08,Stable,Low
+STU-00760,Germany,Female,22,Postgraduate,1,Natural Sciences,Private,Allowed,0,2.33,Weekly,ChatGPT,3.7,Explaining concepts,15,1,5,18.4,85.8,9.2,1.2,5.8,0,7,0,3.03,0.7,Improved,Low
+STU-00761,Pakistan,Female,18,Undergraduate,1,Medicine & Health,Public,Banned,0,3.57,Several times a day,ChatGPT,14.2,Writing assignments,35,1,5,27.7,73.7,12.3,4.7,7,1,6,0,3.44,-0.13,Stable,Medium
+STU-00762,Philippines,Male,25,Postgraduate,1,Education,Public,Allowed with disclosure,0,3.05,Weekly,ChatGPT,0.7,Explaining concepts,15,0,1,22.2,89.1,8.9,2.4,7.3,4,6,0,3.73,0.68,Improved,Medium
+STU-00763,Nigeria,Female,21,Undergraduate,3,Engineering,Public,Allowed with disclosure,8,3.08,Monthly,ChatGPT,0.6,Research & summaries,4,0,3,14.9,65.2,5.1,3,7.4,0,4,0,3.1,0.02,Stable,Medium
+STU-00764,India,Female,18,Undergraduate,1,Engineering,Private,Allowed with disclosure,10,3.43,Monthly,ChatGPT,0.3,Research & summaries,4,0,5,17.5,66.4,9.1,4.5,6.9,5,7,0,3.14,-0.29,Declined,Medium
+STU-00765,United Kingdom,Female,19,Undergraduate,2,Law,Private,Allowed,19,2.63,Weekly,ChatGPT,3.4,Exam preparation,14,0,5,22.5,66.8,9.6,1.7,4.9,2,9,0,2.58,-0.05,Stable,High
+STU-00766,India,Female,21,Undergraduate,4,Mathematics,Public,Allowed,0,3.44,Daily,Gemini,5,Writing assignments,59,1,5,21.1,82.5,4.3,1.4,7.4,1,8,0,3.36,-0.08,Stable,Low
+STU-00767,India,Male,24,Postgraduate,2,Medicine & Health,Public,Allowed,0,3.15,Daily,ChatGPT,9.8,Writing assignments,53,1,2,20.7,81.8,8,3.4,6.5,3,7,0,2.85,-0.3,Declined,Low
+STU-00768,Australia,Female,21,Undergraduate,4,Medicine & Health,Public,Allowed with disclosure,5,2.64,Daily,Gemini,11.7,Translation & grammar,25,0,3,9.1,89.1,6.3,2.9,7.7,1,9,0,2.58,-0.06,Stable,High
+STU-00769,Canada,Female,18,Undergraduate,1,Social Sciences,Public,Allowed,0,2.95,Weekly,ChatGPT,2.6,Explaining concepts,11,0,4,13.4,87.2,7.2,4.1,6.7,4,4,0,3.39,0.44,Improved,Low
+STU-00770,United States,Female,24,Postgraduate,2,Computer Science,Public,Allowed,11,3.34,Several times a day,ChatGPT,14.4,Writing assignments,73,0,2,15.1,94.9,7.7,1,7.1,0,8,0,2.71,-0.63,Declined,High
+STU-00771,Pakistan,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed with disclosure,9,3,Daily,ChatGPT,4.5,Writing assignments,46,1,3,29.5,86.3,7.3,2,5.7,0,8,0,3.17,0.17,Improved,Medium
+STU-00772,India,Female,20,Undergraduate,1,Mathematics,Public,Allowed,0,2.26,Monthly,ChatGPT,0.6,Explaining concepts,5,0,1,25.4,84.8,6.9,3.8,6.6,6,5,0,2.99,0.73,Improved,Low
+STU-00773,United States,Female,20,Undergraduate,3,Computer Science,Public,Restricted,0,2.5,Weekly,ChatGPT,2.3,Coding help,15,0,4,24.2,93.1,4.4,1.6,7.7,3,5,0,3.47,0.97,Improved,Low
+STU-00774,Canada,Male,18,Undergraduate,1,Law,Public,Restricted,7,2.98,Weekly,ChatGPT,1.7,Exam preparation,0,1,3,14.5,62.3,7.9,2.6,7.2,0,5,0,3.02,0.04,Stable,Low
+STU-00775,India,Female,19,Undergraduate,2,Medicine & Health,Public,Allowed with disclosure,10,3.42,Daily,ChatGPT,7.4,Writing assignments,43,0,4,25.5,75.5,8.4,3.8,5.6,1,8,0,2.86,-0.56,Declined,High
+STU-00776,United Kingdom,Female,21,Undergraduate,3,Social Sciences,Public,Allowed,23,2.91,Several times a day,ChatGPT,11.2,Writing assignments,71,0,5,9.5,63.1,11.6,3,6.4,3,7,0,1.96,-0.95,Declined,High
+STU-00777,India,Female,30,Postgraduate,2,Natural Sciences,Public,Banned,20,2.71,Weekly,DeepSeek,2,Research & summaries,9,0,1,7.1,61.1,4.4,1.5,5.5,5,6,0,2.77,0.06,Stable,Low
+STU-00778,India,Male,19,Undergraduate,2,Natural Sciences,Public,Allowed with disclosure,0,3.71,Daily,ChatGPT,6.4,Exam preparation,7,0,3,26.5,86.6,10.6,5.4,5.9,6,8,0,3.52,-0.19,Declined,Medium
+STU-00779,United States,Female,18,Undergraduate,1,Law,Public,Banned,7,3.6,Several times a day,DeepSeek,9.5,Explaining concepts,15,1,3,17.2,75,3.9,2.1,8.7,0,5,0,3.71,0.11,Stable,Medium
+STU-00780,Germany,Female,23,Undergraduate,3,Arts & Humanities,Public,Allowed,20,3.64,Never,None,0,,0,0,1,5.5,99.3,9.1,3.8,6.5,2,6,0,3.58,-0.06,Stable,High
+STU-00781,India,Female,20,Undergraduate,3,Engineering,Private,Restricted,0,2.42,Daily,Gemini,6,Research & summaries,20,0,3,22.7,83.9,3.3,1.2,7.3,3,5,0,3.19,0.77,Improved,Medium
+STU-00782,India,Female,18,Undergraduate,1,Computer Science,Public,Allowed,30,2.83,Several times a day,ChatGPT,12.3,Coding help,48,1,4,15.6,65.2,6.2,3.3,5.6,3,10,0,2.32,-0.51,Declined,High
+STU-00783,Australia,Male,19,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,13,3.46,Never,None,0,,0,0,1,16.1,67.8,6.8,1.4,5.8,5,6,0,3.45,-0.01,Stable,Medium
+STU-00784,Nigeria,Female,19,Undergraduate,2,Computer Science,Private,Allowed with disclosure,0,3.48,Daily,ChatGPT,10,Explaining concepts,14,0,3,24.4,93.3,7,2.2,6.5,3,6,0,4,0.52,Improved,Low
+STU-00785,Nigeria,Male,20,Undergraduate,3,Social Sciences,Private,Allowed,0,2.86,Weekly,ChatGPT,2.4,Brainstorming,7,1,4,21.1,99.4,6.3,2.2,7.9,2,3,0,3.62,0.76,Improved,Medium
+STU-00786,United States,Male,25,Postgraduate,1,Medicine & Health,Public,Allowed,16,2.49,Weekly,Perplexity,2.9,Exam preparation,6,0,1,11.9,72,8.9,3,6.7,1,4,0,2.72,0.23,Improved,Medium
+STU-00787,Canada,Female,25,Undergraduate,4,Business & Economics,Public,Restricted,20,2.51,Daily,Claude,10.7,Writing assignments,33,0,4,9.8,76.3,4.9,2.4,5.5,4,6,1,2.18,-0.33,Declined,Medium
+STU-00788,United States,Male,27,Postgraduate,1,Natural Sciences,Public,Allowed with disclosure,0,2.91,Weekly,ChatGPT,0.8,Brainstorming,11,0,2,24.7,70.3,7.8,2,6.3,0,6,0,3.27,0.36,Improved,Low
+STU-00789,Germany,Female,19,Undergraduate,2,Law,Public,Allowed with disclosure,14,3.47,Never,None,0,,0,0,1,15.5,87.5,5.9,3.5,7.4,0,6,0,3.31,-0.16,Declined,Medium
+STU-00790,Indonesia,Female,20,Undergraduate,3,Business & Economics,Public,Allowed with disclosure,0,2.84,Several times a day,ChatGPT,21.8,Exam preparation,14,0,3,13.2,80.3,11.3,6.4,6.9,1,6,0,2.84,0,Stable,Low
+STU-00791,Germany,Female,19,Undergraduate,2,Medicine & Health,Public,Allowed with disclosure,0,2.96,Several times a day,ChatGPT,22.3,Research & summaries,36,0,4,30.5,76.1,7.9,2.1,7,2,6,0,2.88,-0.08,Stable,Low
+STU-00792,India,Female,21,Undergraduate,2,Arts & Humanities,Public,Allowed,5,3.35,Weekly,Gemini,2.2,Brainstorming,9,0,4,20.5,86.1,9.8,5.8,4.8,0,5,0,3.14,-0.21,Declined,Medium
+STU-00793,Pakistan,Female,19,Undergraduate,2,Natural Sciences,Private,Restricted,0,3.03,Daily,Claude,8.6,Explaining concepts,8,0,3,10.2,95,9.7,3.1,6.2,3,5,0,3.13,0.1,Stable,Low
+STU-00794,Indonesia,Male,20,Undergraduate,3,Mathematics,Public,Allowed,0,3.76,Several times a day,Perplexity,15.8,Writing assignments,72,1,5,25,100,9,3.7,7.4,2,8,0,3.6,-0.16,Declined,Medium
+STU-00795,United States,Male,18,Undergraduate,1,Law,Public,Allowed with disclosure,0,3.05,Never,None,0,,0,0,2,17.5,93.4,7.9,3.2,7.2,0,5,0,3.35,0.3,Improved,Medium
+STU-00796,Canada,Male,18,Undergraduate,1,Arts & Humanities,Public,Allowed with disclosure,9,2.92,Several times a day,Claude,17.7,Exam preparation,6,0,2,10,87,6.9,1.4,7.4,3,2,0,3.26,0.34,Improved,Low
+STU-00797,Indonesia,Female,24,Undergraduate,4,Arts & Humanities,Public,Banned,0,3.99,Daily,ChatGPT,7.3,Explaining concepts,1,1,4,13.2,93.3,6.6,2.6,6.7,0,8,0,4,0.01,Stable,High
+STU-00798,United States,Male,18,Undergraduate,1,Business & Economics,Public,Allowed,10,2.88,Weekly,ChatGPT,3.3,Explaining concepts,16,0,2,16.4,65,2,0.6,8.1,2,4,0,2.98,0.1,Stable,Low
+STU-00799,United Kingdom,Male,26,Postgraduate,1,Natural Sciences,Public,Restricted,12,3.72,Several times a day,ChatGPT,14.9,Writing assignments,49,0,3,18.4,70.1,7.9,4.7,4.8,2,8,0,2.93,-0.79,Declined,High
+STU-00800,India,Male,21,Undergraduate,4,Mathematics,Private,Restricted,0,3.69,Daily,ChatGPT,10,Coding help,19,1,1,22.1,77.6,7.7,1.8,6.2,3,9,0,3.63,-0.06,Stable,High
+STU-00801,Canada,Male,21,Undergraduate,4,Engineering,Public,Banned,0,2.84,Daily,Microsoft Copilot,10.9,Explaining concepts,14,0,2,23.8,79.9,10.1,3.8,7.6,4,6,0,3.43,0.59,Improved,Medium
+STU-00802,United States,Male,20,Undergraduate,3,Medicine & Health,Private,Restricted,0,3.23,Weekly,ChatGPT,2.1,Exam preparation,4,0,2,23,90.6,8.5,4,5.6,3,5,0,3.84,0.61,Improved,Low
+STU-00803,United States,Male,21,Undergraduate,2,Business & Economics,Private,Restricted,8,3.19,Weekly,Perplexity,3.6,Exam preparation,4,0,3,8,87.3,8.8,2.9,7.4,2,6,0,3.13,-0.06,Stable,Low
+STU-00804,Canada,Female,20,Undergraduate,3,Mathematics,Public,Restricted,0,3.08,Daily,ChatGPT,11.2,Coding help,32,1,3,22.4,82,8.4,2.4,7.3,3,4,0,3.21,0.13,Stable,Low
+STU-00805,Canada,Female,21,Undergraduate,3,Business & Economics,Public,Allowed with disclosure,0,3.35,Daily,ChatGPT,9.8,Coding help,27,0,3,8.7,90.5,8.2,4.2,8.5,4,4,0,3.12,-0.23,Declined,Low
+STU-00806,United Kingdom,Male,21,Undergraduate,3,Business & Economics,Public,Banned,14,2.84,Monthly,Gemini,0.8,Exam preparation,9,0,2,20,96.6,5.2,1.9,6.2,5,5,1,3.19,0.35,Improved,Medium
+STU-00807,Nigeria,Female,21,Undergraduate,4,Computer Science,Public,Allowed with disclosure,14,2.05,Several times a day,ChatGPT,18.7,Explaining concepts,13,1,4,21,77.6,9.1,4.9,7.8,2,9,0,2.27,0.22,Improved,High
+STU-00808,Australia,Female,24,Postgraduate,2,Medicine & Health,Private,Allowed with disclosure,0,3.02,Daily,Perplexity,9.7,Explaining concepts,14,0,4,20.4,76.8,9.3,5.6,5.8,5,7,0,3.18,0.16,Improved,Medium
+STU-00809,Pakistan,Male,21,Undergraduate,3,Natural Sciences,Private,Restricted,26,3.15,Several times a day,ChatGPT,13.8,Writing assignments,50,1,5,8,82.6,8.7,2.8,5.8,0,7,0,2.64,-0.51,Declined,Low
+STU-00810,Nigeria,Female,21,Undergraduate,4,Education,Public,Banned,0,3.3,Several times a day,ChatGPT,18.8,Coding help,14,0,5,8.3,84.4,8.4,1.8,8,5,2,0,3.14,-0.16,Declined,Medium
+STU-00811,Indonesia,Male,21,Undergraduate,4,Social Sciences,Public,Allowed with disclosure,0,3.8,Weekly,ChatGPT,3.9,Writing assignments,40,0,2,17.1,100,4.7,3,6.5,0,6,0,3.17,-0.63,Declined,Low
+STU-00812,United States,Female,20,Undergraduate,3,Mathematics,Private,Restricted,0,3.33,Monthly,Microsoft Copilot,0.6,Coding help,15,0,3,19.1,84.2,5.6,2.6,8.2,1,4,0,3.6,0.27,Improved,Low
+STU-00813,United States,Male,21,Undergraduate,3,Business & Economics,Public,Restricted,0,3.33,Monthly,ChatGPT,0.6,Explaining concepts,1,0,4,11.6,80.3,3.4,0.9,6.4,0,4,0,3.23,-0.1,Stable,Medium
+STU-00814,Australia,Female,21,Undergraduate,4,Arts & Humanities,Public,Banned,0,2.62,Never,None,0,,0,0,3,3.7,76.5,6.2,2.2,6,6,5,0,2.91,0.29,Improved,Low
+STU-00815,Australia,Non-binary,18,Undergraduate,1,Natural Sciences,Public,Allowed with disclosure,0,2.81,Weekly,ChatGPT,2.2,Exam preparation,3,0,3,16.4,75.7,8.7,3.7,7.7,4,6,0,3.01,0.2,Improved,Low
+STU-00816,Philippines,Male,19,Undergraduate,1,Computer Science,Private,Allowed,0,2.99,Daily,ChatGPT,9.9,Coding help,34,1,3,16.7,83,11,3.4,5.9,1,8,0,3.23,0.24,Improved,Medium
+STU-00817,India,Male,23,Postgraduate,1,Computer Science,Private,Allowed with disclosure,12,3.26,Weekly,Perplexity,2.8,Explaining concepts,10,0,4,10.9,72.8,8.2,3.6,7.2,2,5,0,3.33,0.07,Stable,Medium
+STU-00818,Canada,Male,20,Undergraduate,3,Arts & Humanities,Public,Allowed,0,3.1,Weekly,ChatGPT,3,Writing assignments,34,0,2,11.9,91.1,4.1,1.6,8.6,2,5,1,2.85,-0.25,Declined,Medium
+STU-00819,United States,Male,21,Undergraduate,3,Computer Science,Public,Restricted,0,2.44,Monthly,Claude,1,Explaining concepts,0,0,3,22.7,81.4,8.7,5.5,7.4,5,6,0,3.1,0.66,Improved,Medium
+STU-00820,United Kingdom,Male,18,Undergraduate,1,Engineering,Private,Allowed,0,3.21,Daily,ChatGPT,4.3,Explaining concepts,9,1,3,22.5,100,7.3,3.6,5.6,1,6,0,3.92,0.71,Improved,Medium
+STU-00821,Philippines,Female,21,Undergraduate,4,Natural Sciences,Private,Allowed,7,3.9,Daily,ChatGPT,4.9,Brainstorming,21,1,1,17.2,90.7,7.8,3.4,4.7,6,7,0,3.53,-0.37,Declined,High
+STU-00822,Germany,Female,29,Postgraduate,1,Medicine & Health,Public,Allowed with disclosure,10,2.8,Monthly,Perplexity,1,Explaining concepts,11,0,4,19.3,78.6,4.6,1.1,7,1,8,0,2.86,0.06,Stable,High
+STU-00823,Pakistan,Male,19,Undergraduate,2,Social Sciences,Public,Banned,19,3.96,Monthly,ChatGPT,0.3,Research & summaries,3,0,3,14.7,84.9,6,2.2,6.3,0,6,0,3.62,-0.34,Declined,Low
+STU-00824,Nigeria,Male,18,Undergraduate,1,Medicine & Health,Private,Allowed,0,3.74,Several times a day,Microsoft Copilot,16.8,Exam preparation,21,0,3,29.5,100,8.1,4.1,6.8,5,7,0,4,0.26,Improved,Medium
+STU-00825,Australia,Female,23,Undergraduate,3,Engineering,Private,Restricted,21,2.55,Weekly,ChatGPT,1.5,Writing assignments,33,0,4,6.5,77,3.4,1.7,8.3,2,7,0,2.18,-0.37,Declined,Medium
+STU-00826,Nigeria,Female,21,Undergraduate,4,Business & Economics,Private,Allowed with disclosure,9,3.4,Several times a day,Claude,23.1,Writing assignments,69,1,2,11.9,99.6,10.8,6.7,5.1,4,8,0,2.39,-1.01,Declined,High
+STU-00827,Australia,Female,21,Undergraduate,4,Computer Science,Public,Banned,21,2.73,Monthly,DeepSeek,0.4,Brainstorming,11,0,2,21.5,73.3,7.5,3.3,5.4,1,7,0,2.74,0.01,Stable,High
+STU-00828,Nigeria,Male,21,Undergraduate,4,Law,Private,Restricted,0,2.57,Weekly,ChatGPT,0.9,Writing assignments,33,0,2,18.2,89.5,5.2,1.6,6.9,3,4,0,2.75,0.18,Improved,Low
+STU-00829,Philippines,Female,21,Undergraduate,4,Engineering,Private,Allowed with disclosure,0,2.83,Never,None,0,,0,0,4,22.4,96.4,7.2,2.2,8,0,5,0,3.33,0.5,Improved,Medium
+STU-00830,United States,Male,18,Undergraduate,1,Engineering,Public,Restricted,0,3.29,Weekly,Gemini,1.3,Research & summaries,9,0,2,21.9,95.1,6.6,2.6,6.5,5,7,0,3.53,0.24,Improved,Low
+STU-00831,India,Male,20,Undergraduate,3,Mathematics,Public,Allowed,0,2.72,Weekly,Microsoft Copilot,1.8,Coding help,30,1,4,18,81.4,8.9,2.8,5.3,0,7,0,2.9,0.18,Improved,Medium
+STU-00832,Germany,Male,18,Undergraduate,1,Medicine & Health,Private,Allowed,0,2.7,Weekly,ChatGPT,2,Research & summaries,30,0,4,25.2,70.1,9.6,4.4,7,0,9,0,2.63,-0.07,Stable,High
+STU-00833,India,Male,19,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,6,3.66,Several times a day,Gemini,21.2,Explaining concepts,24,0,4,12.4,77,10.9,6.3,4.9,2,7,0,2.91,-0.75,Declined,High
+STU-00834,Nigeria,Male,19,Undergraduate,1,Computer Science,Public,Allowed with disclosure,30,3.47,Several times a day,DeepSeek,10.9,Research & summaries,29,0,3,16.1,64.7,7,3.7,6.3,2,8,0,2.96,-0.51,Declined,Medium
+STU-00835,United States,Male,19,Undergraduate,1,Computer Science,Private,Allowed with disclosure,0,2.45,Several times a day,Claude,10.8,Coding help,42,0,4,9.3,100,9,3.7,8.2,1,5,0,2.95,0.5,Improved,Medium
+STU-00836,United States,Female,23,Undergraduate,4,Business & Economics,Private,Allowed,0,2.58,Weekly,ChatGPT,0.9,Research & summaries,29,0,5,14.2,90.5,5.8,2.4,5.7,1,7,0,2.6,0.02,Stable,Low
+STU-00837,United Kingdom,Male,21,Undergraduate,3,Business & Economics,Public,Restricted,11,2.99,Monthly,ChatGPT,0.8,Exam preparation,0,0,3,1.1,92.1,7.1,3.1,6.8,2,6,0,2.71,-0.28,Declined,Low
+STU-00838,Brazil,Female,21,Undergraduate,4,Social Sciences,Public,Allowed with disclosure,15,3.16,Several times a day,Gemini,13.3,Research & summaries,36,1,5,11.6,88.5,7.2,2.9,6.5,6,6,0,2.84,-0.32,Declined,Medium
+STU-00839,United States,Female,20,Undergraduate,3,Engineering,Public,Banned,0,3.44,Daily,Perplexity,7.7,Translation & grammar,10,0,4,15.9,100,6.1,4,7.1,4,5,0,3.37,-0.07,Stable,Medium
+STU-00840,India,Male,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,0,3.34,Weekly,ChatGPT,1.8,Writing assignments,34,0,4,29,91.6,6.9,2.8,7.6,4,6,0,3.69,0.35,Improved,Medium
+STU-00841,Canada,Male,22,Postgraduate,1,Computer Science,Public,Allowed with disclosure,0,3.44,Weekly,ChatGPT,3.8,Explaining concepts,14,0,3,8.7,91.1,4.9,2.2,7.3,1,5,0,3.85,0.41,Improved,Medium
+STU-00842,Australia,Male,19,Undergraduate,2,Engineering,Private,Banned,0,3.14,Weekly,Gemini,1.4,Explaining concepts,0,0,2,25.2,84.5,4.9,1.9,6.7,1,4,0,3.75,0.61,Improved,Low
+STU-00843,India,Female,22,Undergraduate,4,Law,Private,Allowed,0,2.67,Weekly,ChatGPT,1.6,Coding help,25,0,3,20.1,92.1,8.9,2.9,7.3,3,6,0,2.99,0.32,Improved,Low
+STU-00844,United Kingdom,Male,19,Undergraduate,1,Natural Sciences,Public,Allowed,15,3.68,Weekly,ChatGPT,1.3,Research & summaries,24,0,1,20,77.7,7.9,2.9,4.4,3,8,0,3.02,-0.66,Declined,High
+STU-00845,Australia,Female,23,Undergraduate,2,Mathematics,Private,Restricted,0,2.36,Several times a day,ChatGPT,18,Writing assignments,46,0,4,10.4,67.4,9,2.7,7.7,4,3,0,2.04,-0.32,Declined,Low
+STU-00846,United States,Male,21,Undergraduate,2,Natural Sciences,Public,Allowed,21,2.71,Never,None,0,,0,0,1,13.6,94.3,8.6,3,7.5,4,4,0,3.09,0.38,Improved,Low
+STU-00847,Nigeria,Prefer not to say,20,Undergraduate,3,Computer Science,Private,Allowed with disclosure,8,2.88,Daily,ChatGPT,3.2,Explaining concepts,11,1,3,15.5,77.2,11.9,5.3,5.9,2,8,0,2.63,-0.25,Declined,High
+STU-00848,United States,Male,19,Undergraduate,1,Arts & Humanities,Public,Restricted,0,3.85,Weekly,ChatGPT,0.6,Writing assignments,24,0,4,23.5,83.9,5.3,1.7,8.2,7,2,0,3.79,-0.06,Stable,Low
+STU-00849,Canada,Male,23,Postgraduate,1,Law,Private,Allowed with disclosure,0,2.37,Monthly,Claude,0.8,Explaining concepts,5,0,3,25.1,87.1,8.9,1,7.9,5,5,0,2.92,0.55,Improved,Medium
+STU-00850,Germany,Male,21,Undergraduate,4,Education,Public,Allowed,27,2.63,Weekly,Gemini,1.5,Explaining concepts,10,0,4,8.7,59.5,7.7,3.2,6.1,4,6,0,2.47,-0.16,Declined,Low
+STU-00851,Germany,Male,19,Undergraduate,1,Computer Science,Private,Banned,0,3.93,Never,None,0,,0,0,2,14.5,79.1,10.6,2.7,8.3,0,3,0,3.84,-0.09,Stable,Low
+STU-00852,United Kingdom,Female,18,Undergraduate,1,Engineering,Public,Allowed,0,2.92,Weekly,Microsoft Copilot,1.6,Writing assignments,39,0,2,14.4,83.4,4.6,2.1,6.6,2,7,0,2.45,-0.47,Declined,Low
+STU-00853,United Kingdom,Female,18,Undergraduate,1,Mathematics,Private,Allowed with disclosure,0,2.62,Monthly,Gemini,0.2,Coding help,18,0,4,16.7,94.6,6.2,1.8,7.7,1,4,0,3.03,0.41,Improved,Low
+STU-00854,United States,Female,23,Postgraduate,1,Business & Economics,Public,Banned,7,2.85,Several times a day,ChatGPT,20.9,Brainstorming,11,1,3,13.4,70.5,10.2,2.9,6.7,4,5,0,2.65,-0.2,Declined,Low
+STU-00855,Australia,Female,22,Undergraduate,4,Mathematics,Public,Allowed,0,3.19,Daily,Gemini,6.7,Research & summaries,37,0,3,19.9,84.9,6.9,2.9,8.2,3,6,0,3.43,0.24,Improved,Low
+STU-00856,United States,Male,20,Undergraduate,3,Engineering,Private,Allowed with disclosure,0,2.93,Weekly,ChatGPT,3.3,Research & summaries,17,0,3,14.5,65.6,7.7,1.5,8.2,3,7,0,3.18,0.25,Improved,Medium
+STU-00857,Pakistan,Female,24,Postgraduate,1,Social Sciences,Public,Allowed with disclosure,0,3.39,Monthly,Perplexity,0.5,Writing assignments,22,0,3,10.1,81.5,4.4,1.2,7.6,2,4,0,3.67,0.28,Improved,Low
+STU-00858,India,Female,22,Undergraduate,2,Engineering,Public,Restricted,14,3.8,Daily,ChatGPT,10.3,Coding help,17,0,1,18.2,100,3.6,1.2,6.2,2,7,0,3.94,0.14,Stable,Medium
+STU-00859,Australia,Male,20,Undergraduate,2,Arts & Humanities,Private,Allowed,8,2.79,Daily,Claude,10.1,Explaining concepts,22,0,2,9.2,99.8,5.1,1.9,7.7,2,4,0,2.91,0.12,Stable,Medium
+STU-00860,Germany,Male,21,Undergraduate,3,Arts & Humanities,Public,Restricted,0,3.54,Never,None,0,,0,0,1,10,84.9,11,4.9,5.4,5,4,0,3.22,-0.32,Declined,Medium
+STU-00861,United States,Male,20,Undergraduate,2,Computer Science,Public,Restricted,18,2.6,Several times a day,ChatGPT,20.3,Brainstorming,12,0,5,9.9,70.5,9.3,2.7,6.5,2,6,0,2.16,-0.44,Declined,Medium
+STU-00862,United States,Female,19,Undergraduate,1,Computer Science,Public,Banned,0,2.14,Daily,Microsoft Copilot,6,Coding help,14,1,2,14,82.1,6.6,2.7,7,2,4,0,2.9,0.76,Improved,Low
+STU-00863,Australia,Female,21,Undergraduate,1,Mathematics,Public,Restricted,18,3.01,Weekly,Claude,2,Coding help,11,0,4,12.8,79.9,9.1,4.1,6.5,6,8,0,2.82,-0.19,Declined,Low
+STU-00864,United Kingdom,Female,27,Postgraduate,1,Business & Economics,Private,Allowed with disclosure,9,2.92,Daily,DeepSeek,3.2,Coding help,27,0,3,7.5,64.4,7.3,2.9,5.8,3,5,0,2.55,-0.37,Declined,Low
+STU-00865,Germany,Prefer not to say,27,Postgraduate,1,Education,Public,Allowed,7,3.29,Monthly,DeepSeek,0.3,Explaining concepts,6,0,3,6.4,82,3.4,0.9,5.9,2,4,0,2.97,-0.32,Declined,High
+STU-00866,United Kingdom,Female,20,Undergraduate,2,Computer Science,Public,Allowed with disclosure,17,3.51,Daily,Gemini,4.1,Explaining concepts,16,0,3,10.3,71.3,8.3,3.8,6,0,7,0,3.12,-0.39,Declined,Medium
+STU-00867,Canada,Male,21,Undergraduate,4,Social Sciences,Public,Restricted,0,2.81,Weekly,Gemini,3.5,Writing assignments,30,0,3,17.4,90,6.3,1.5,7.3,2,4,0,3.33,0.52,Improved,Low
+STU-00868,India,Female,19,Undergraduate,2,Social Sciences,Public,Allowed with disclosure,21,3.15,Weekly,Microsoft Copilot,0.5,Brainstorming,5,0,3,7.6,83.1,4.5,2.5,7.3,3,6,0,3,-0.15,Declined,Low
+STU-00869,India,Male,21,Undergraduate,2,Education,Private,Banned,15,2.57,Daily,Microsoft Copilot,9.7,Research & summaries,12,0,3,5.9,62.5,6.8,2.2,8.1,4,2,0,2.65,0.08,Stable,Low
+STU-00870,Canada,Male,20,Undergraduate,1,Business & Economics,Public,Allowed with disclosure,0,3.07,Weekly,ChatGPT,1,Research & summaries,16,0,1,11.5,84.8,4.9,2.1,6.6,0,5,0,2.86,-0.21,Declined,Low
+STU-00871,India,Female,18,Undergraduate,1,Law,Private,Allowed,0,2.62,Several times a day,DeepSeek,20.3,Writing assignments,70,0,4,13.4,72.3,6.1,1.9,8.1,6,4,0,2.27,-0.35,Declined,Low
+STU-00872,Australia,Male,20,Undergraduate,3,Medicine & Health,Private,Allowed with disclosure,0,3.28,Monthly,ChatGPT,0.9,Research & summaries,17,0,4,33.7,71.7,7.1,3.7,6,6,7,0,3.6,0.32,Improved,Medium
+STU-00873,United States,Female,23,Undergraduate,3,Medicine & Health,Public,Allowed with disclosure,29,3.61,Weekly,ChatGPT,3.4,Explaining concepts,2,1,3,21,73.7,6.5,2.1,6.2,2,8,0,3.58,-0.03,Stable,Low
+STU-00874,United States,Male,21,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,9,3.11,Never,None,0,,0,0,2,12.4,78.1,3.7,1.4,6.7,3,7,0,3.23,0.12,Stable,High
+STU-00875,United States,Male,18,Undergraduate,1,Engineering,Private,Restricted,16,2.38,Weekly,Perplexity,3.3,Translation & grammar,18,0,5,10.9,80.2,3.3,1.1,5.5,1,6,0,2.35,-0.03,Stable,Low
+STU-00876,United States,Prefer not to say,19,Undergraduate,2,Natural Sciences,Public,Banned,14,3.64,Never,None,0,,0,0,4,16.8,86,4.9,1.6,7.2,0,5,0,3.5,-0.14,Stable,Low
+STU-00877,Australia,Non-binary,27,Postgraduate,1,Business & Economics,Public,Banned,5,2.95,Weekly,Microsoft Copilot,3.1,Brainstorming,12,0,2,18.5,68.6,5,3.6,7,2,6,0,3.22,0.27,Improved,Low
+STU-00878,Nigeria,Male,21,Undergraduate,4,Engineering,Private,Allowed,17,3.15,Monthly,Perplexity,0.5,Brainstorming,0,0,3,21,80.9,6.1,4.3,7,0,9,0,3.23,0.08,Stable,High
+STU-00879,Nigeria,Male,20,Undergraduate,2,Social Sciences,Private,Restricted,25,2.63,Weekly,Microsoft Copilot,1.8,Explaining concepts,0,0,2,12.7,56,8.2,3.7,6.5,3,7,0,2.62,-0.01,Stable,Medium
+STU-00880,Nigeria,Male,19,Undergraduate,2,Mathematics,Private,Restricted,0,2.75,Daily,ChatGPT,9.1,Brainstorming,14,1,3,9.4,92.3,8.2,2.6,5.1,5,3,0,2.96,0.21,Improved,Low
+STU-00881,Brazil,Female,21,Undergraduate,4,Engineering,Public,Restricted,0,1.83,Several times a day,Gemini,25,Coding help,31,1,3,18.5,73.7,10.5,4.3,7.4,3,7,0,2.3,0.47,Improved,Medium
+STU-00882,United States,Female,18,Undergraduate,1,Natural Sciences,Public,Restricted,0,2.15,Daily,ChatGPT,7.6,Coding help,29,1,2,25,84.3,9.5,2.5,6.8,0,7,0,2.94,0.79,Improved,Medium
+STU-00883,Nigeria,Female,18,Undergraduate,1,Natural Sciences,Public,Allowed with disclosure,0,2.98,Daily,ChatGPT,3.8,Research & summaries,34,0,2,13.4,100,6.5,0.9,9,1,5,0,3.12,0.14,Stable,Medium
+STU-00884,Nigeria,Female,20,Undergraduate,3,Engineering,Private,Restricted,10,2.63,Several times a day,ChatGPT,14.8,Coding help,24,1,5,20.9,96.8,7.1,2.9,5.2,0,9,1,3.27,0.64,Improved,Medium
+STU-00885,Pakistan,Male,28,Postgraduate,2,Medicine & Health,Public,Allowed,25,2.85,Never,None,0,,0,0,1,16.1,64.4,5.9,2.3,6,3,9,0,2.39,-0.46,Declined,Medium
+STU-00886,Brazil,Female,21,Undergraduate,4,Business & Economics,Public,Allowed,28,2.13,Monthly,ChatGPT,0.5,Brainstorming,5,0,4,4.5,79.3,7.9,2.5,6.6,3,8,0,2.08,-0.05,Stable,Medium
+STU-00887,Germany,Female,23,Postgraduate,2,Engineering,Public,Allowed with disclosure,7,3.33,Weekly,Microsoft Copilot,3.9,Translation & grammar,20,0,4,6.7,76.6,7.2,3.2,6.9,7,7,0,2.73,-0.6,Declined,Medium
+STU-00888,Pakistan,Female,23,Undergraduate,2,Computer Science,Public,Allowed with disclosure,14,3.53,Several times a day,ChatGPT,10.3,Exam preparation,17,1,4,13.8,93.5,6.8,3,6.1,0,8,0,3.49,-0.04,Stable,High
+STU-00889,United States,Female,18,Undergraduate,1,Social Sciences,Public,Restricted,0,3.27,Never,None,0,,0,0,2,13.2,81.9,4,2.1,4.9,2,6,0,2.76,-0.51,Declined,High
+STU-00890,Indonesia,Female,22,Undergraduate,3,Computer Science,Public,Allowed with disclosure,17,3.31,Daily,ChatGPT,6.2,Research & summaries,27,1,3,15.9,90.4,3.9,1.5,7.2,4,5,1,3.07,-0.24,Declined,Low
+STU-00891,Nigeria,Male,21,Undergraduate,4,Engineering,Public,Allowed with disclosure,18,3.61,Weekly,Microsoft Copilot,1.4,Exam preparation,11,0,2,16.2,77.3,6.7,2,6.6,5,7,0,3.58,-0.03,Stable,High
+STU-00892,Pakistan,Male,20,Undergraduate,3,Medicine & Health,Public,Restricted,13,2.73,Daily,ChatGPT,10.7,Writing assignments,41,0,4,19.1,81.4,8.5,3.5,4.8,3,10,0,1.9,-0.83,Declined,High
+STU-00893,Philippines,Female,18,Undergraduate,1,Computer Science,Public,Allowed with disclosure,0,3.02,Several times a day,Claude,18.8,Research & summaries,40,1,3,18.5,94.7,6,2.4,5.9,2,4,0,3.03,0.01,Stable,Medium
+STU-00894,United States,Female,18,Undergraduate,1,Computer Science,Private,Allowed,26,3.48,Daily,Gemini,3.5,Exam preparation,4,0,2,12.3,89.7,7.8,3.3,7.2,2,7,0,3.28,-0.2,Declined,High
+STU-00895,United Kingdom,Female,21,Undergraduate,3,Computer Science,Private,Allowed with disclosure,0,2.87,Monthly,ChatGPT,0.8,Explaining concepts,4,0,2,16.9,73.3,5.7,2.4,7.7,2,4,0,3.49,0.62,Improved,Low
+STU-00896,United States,Female,19,Undergraduate,2,Engineering,Private,Allowed,9,2.88,Daily,ChatGPT,7.4,Translation & grammar,28,1,3,18.8,82.8,5.7,2.5,6.4,4,7,0,2.92,0.04,Stable,Medium
+STU-00897,United Kingdom,Female,20,Undergraduate,3,Social Sciences,Private,Allowed,8,3.68,Daily,ChatGPT,9,Writing assignments,64,1,4,13.5,79.3,8.9,4.9,7.2,3,7,0,2.7,-0.98,Declined,High
+STU-00898,United States,Female,19,Undergraduate,1,Natural Sciences,Public,Allowed with disclosure,0,3,Weekly,Claude,1,Explaining concepts,14,0,3,21.4,79.6,9.4,2.6,5.2,0,5,0,2.8,-0.2,Declined,Medium
+STU-00899,Nigeria,Female,24,Postgraduate,2,Natural Sciences,Private,Allowed,15,2.77,Several times a day,Gemini,15.8,Explaining concepts,19,1,3,17.3,83.3,6,2.6,8.4,2,4,0,2.85,0.08,Stable,Low
+STU-00900,India,Male,19,Undergraduate,2,Medicine & Health,Private,Allowed,5,3.64,Daily,Gemini,3.7,Research & summaries,32,0,3,25.2,88.9,8.3,4.5,6.6,0,9,0,3.52,-0.12,Stable,High
+STU-00901,Philippines,Male,19,Undergraduate,2,Social Sciences,Public,Banned,0,3.34,Weekly,ChatGPT,0.6,Translation & grammar,14,0,4,16.9,80.7,9,5.6,6.6,1,5,0,3.69,0.35,Improved,High
+STU-00902,India,Male,21,Undergraduate,4,Business & Economics,Private,Allowed with disclosure,7,3.27,Monthly,ChatGPT,0.9,Explaining concepts,11,1,4,5.5,84.1,8.3,4.3,5.5,0,8,0,2.42,-0.85,Declined,High
+STU-00903,United Kingdom,Male,18,Undergraduate,1,Social Sciences,Private,Allowed,0,3.72,Monthly,Claude,0.8,Explaining concepts,4,0,2,15.3,92.3,9.3,4.3,5.5,2,6,0,3.66,-0.06,Stable,High
+STU-00904,India,Female,22,Undergraduate,4,Natural Sciences,Private,Allowed,0,3.25,Monthly,ChatGPT,0.3,Exam preparation,9,0,1,10.2,96.6,10.2,4.5,7.2,0,6,0,3.13,-0.12,Stable,Low
+STU-00905,India,Female,23,Postgraduate,1,Engineering,Public,Banned,0,2.98,Daily,Gemini,11.1,Brainstorming,12,0,3,18.4,73.9,6.8,3.2,6.3,1,4,0,3.1,0.12,Stable,Low
+STU-00906,Canada,Male,22,Postgraduate,1,Medicine & Health,Public,Banned,0,2.43,Daily,Perplexity,4.1,Exam preparation,12,0,3,32.4,79.1,5.8,2.3,7.5,1,5,0,3.12,0.69,Improved,Medium
+STU-00907,Germany,Female,21,Undergraduate,4,Arts & Humanities,Private,Allowed,21,2.85,Weekly,DeepSeek,1.6,Translation & grammar,13,0,5,4.9,73.9,8.7,1.6,6.5,7,5,0,2.32,-0.53,Declined,Medium
+STU-00908,Nigeria,Female,22,Undergraduate,2,Computer Science,Private,Banned,9,2.67,Daily,DeepSeek,8.7,Writing assignments,22,0,3,23.6,69.8,9.4,6.3,6,0,6,0,2.81,0.14,Stable,Medium
+STU-00909,United Kingdom,Male,21,Undergraduate,3,Business & Economics,Public,Banned,6,2.95,Monthly,Gemini,0.9,Coding help,13,0,4,1,76.5,6.1,2.3,8.4,6,1,0,2.94,-0.01,Stable,Low
+STU-00910,Pakistan,Female,21,Undergraduate,4,Engineering,Public,Allowed with disclosure,7,3.1,Weekly,ChatGPT,1.2,Explaining concepts,8,0,3,14.8,80.5,11.3,6.1,6.3,1,6,0,2.91,-0.19,Declined,Medium
+STU-00911,United Kingdom,Male,22,Undergraduate,2,Arts & Humanities,Private,Restricted,0,3.43,Daily,ChatGPT,9.5,Research & summaries,15,0,4,13.4,92.5,3.5,1,6.6,4,4,0,3.97,0.54,Improved,Low
+STU-00912,United States,Male,19,Undergraduate,2,Engineering,Private,Restricted,0,3.19,Several times a day,ChatGPT,20.1,Exam preparation,8,0,5,19.8,64.5,10.7,6.8,6.7,4,8,0,3.07,-0.12,Stable,Low
+STU-00913,United States,Male,18,Undergraduate,1,Medicine & Health,Public,Allowed with disclosure,14,2.93,Weekly,Gemini,1.6,Coding help,22,0,2,21.6,96.2,7.8,2.1,6.9,4,8,0,3.38,0.45,Improved,Medium
+STU-00914,India,Prefer not to say,20,Undergraduate,3,Social Sciences,Public,Banned,0,3.47,Weekly,ChatGPT,2.5,Writing assignments,12,0,1,7.8,81.2,9.5,4.5,5.1,4,8,0,2.61,-0.86,Declined,Medium
+STU-00915,Pakistan,Female,22,Undergraduate,4,Computer Science,Private,Restricted,0,3.19,Never,None,0,,0,0,1,25.2,88.5,8.4,3.2,6.7,3,6,0,3.53,0.34,Improved,Medium
+STU-00916,Australia,Female,21,Undergraduate,4,Computer Science,Public,Allowed,13,3.8,Daily,DeepSeek,8.1,Explaining concepts,16,1,2,15.1,91.5,7.5,2.9,6.7,1,6,0,3.72,-0.08,Stable,Medium
+STU-00917,India,Non-binary,23,Postgraduate,2,Business & Economics,Public,Allowed with disclosure,13,3.11,Monthly,Claude,1,Research & summaries,18,0,2,16.7,84.9,7.3,2.8,6.9,3,4,0,3.61,0.5,Improved,Medium
+STU-00918,India,Prefer not to say,18,Undergraduate,1,Social Sciences,Public,Banned,0,2.53,Never,None,0,,0,0,2,18.6,87.2,4.3,2.3,7.5,1,5,0,3.26,0.73,Improved,Medium
+STU-00919,India,Male,21,Undergraduate,4,Medicine & Health,Public,Restricted,0,3.11,Weekly,Microsoft Copilot,3,Writing assignments,24,0,3,24.9,86.3,5.7,3.1,7,3,5,0,3.4,0.29,Improved,Low
+STU-00920,United States,Female,23,Undergraduate,4,Business & Economics,Public,Allowed,0,2.62,Daily,DeepSeek,7.8,Writing assignments,57,0,5,7.6,89.7,3.8,2.3,7.7,0,6,0,2.57,-0.05,Stable,Low
+STU-00921,Germany,Female,21,Undergraduate,4,Computer Science,Private,Banned,8,3.5,Never,None,0,,0,0,2,19.6,87.7,5.3,2.5,6,0,6,0,3.6,0.1,Stable,Medium
+STU-00922,Germany,Male,22,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,14,3.31,Weekly,Gemini,1.9,Explaining concepts,13,0,2,15,79,7.2,3.7,7.2,3,5,0,3.39,0.08,Stable,Low
+STU-00923,Pakistan,Female,23,Postgraduate,2,Business & Economics,Public,Allowed with disclosure,0,2.73,Several times a day,ChatGPT,19.7,Writing assignments,60,0,3,3.8,87.5,9,4.7,5.5,5,7,0,2.12,-0.61,Declined,Low
+STU-00924,India,Male,28,Postgraduate,2,Natural Sciences,Public,Allowed with disclosure,0,2.7,Several times a day,ChatGPT,11.4,Writing assignments,58,0,3,13.4,87.1,10.8,4.4,7,1,9,0,2.19,-0.51,Declined,Medium
+STU-00925,India,Male,20,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,0,3.28,Weekly,ChatGPT,1.5,Translation & grammar,15,0,3,14.7,73.3,4.3,1.5,7.8,2,6,0,3.11,-0.17,Declined,Medium
+STU-00926,United States,Female,22,Postgraduate,1,Law,Public,Allowed,0,2.93,Daily,Microsoft Copilot,5.7,Brainstorming,22,0,4,14,91.5,6.5,4.6,8,7,1,0,3.12,0.19,Improved,Medium
+STU-00927,Germany,Female,20,Undergraduate,2,Medicine & Health,Public,Banned,0,2.79,Daily,Gemini,8,Writing assignments,24,1,4,26.9,91.2,8.7,2.7,6.1,3,7,0,3.24,0.45,Improved,Medium
+STU-00928,United States,Male,20,Undergraduate,3,Business & Economics,Public,Allowed with disclosure,0,2.53,Weekly,ChatGPT,1.3,Research & summaries,13,1,1,9,82.3,9,4.7,7.8,7,1,0,2.62,0.09,Stable,Low
+STU-00929,Australia,Male,19,Undergraduate,2,Business & Economics,Private,Restricted,15,2.84,Never,None,0,,0,0,2,6.7,77.8,6.5,2.6,7,6,4,0,2.79,-0.05,Stable,Medium
+STU-00930,Nigeria,Male,23,Undergraduate,4,Mathematics,Private,Allowed,0,3.14,Daily,DeepSeek,8.2,Explaining concepts,20,0,3,16.1,93.4,6.6,3.4,5.3,2,4,0,3.21,0.07,Stable,Medium
+STU-00931,Australia,Female,19,Undergraduate,2,Medicine & Health,Public,Allowed,0,3.03,Monthly,ChatGPT,0.4,Writing assignments,19,0,5,23.4,69.4,2.7,1.3,7.3,4,5,0,3.18,0.15,Improved,Low
+STU-00932,Germany,Male,26,Postgraduate,1,Arts & Humanities,Public,Restricted,0,2.93,Daily,ChatGPT,11.9,Explaining concepts,13,1,2,9.1,76.3,8.5,5.4,6.7,1,3,0,3.21,0.28,Improved,Low
+STU-00933,Canada,Male,20,Undergraduate,3,Engineering,Private,Allowed with disclosure,0,2.8,Daily,ChatGPT,10.9,Brainstorming,11,1,3,23.7,75.3,10.2,3.2,7.1,0,7,0,3.1,0.3,Improved,High
+STU-00934,United Kingdom,Male,23,Undergraduate,2,Mathematics,Public,Allowed with disclosure,0,2.89,Daily,Microsoft Copilot,6.3,Exam preparation,10,0,3,17.1,71.5,11,5,6.6,6,7,0,2.93,0.04,Stable,Medium
+STU-00935,Canada,Male,30,Postgraduate,2,Engineering,Public,Allowed,0,3.07,Daily,ChatGPT,8.7,Brainstorming,25,0,4,20.2,83,8.7,1.9,5.9,1,7,0,3.25,0.18,Improved,High
+STU-00936,Canada,Female,24,Postgraduate,2,Business & Economics,Public,Allowed,18,3.08,Weekly,ChatGPT,0.6,Explaining concepts,13,0,3,14.7,78.9,4.6,1.6,6.3,3,6,0,3.01,-0.07,Stable,Medium
+STU-00937,United States,Female,20,Undergraduate,3,Engineering,Public,Restricted,20,3.11,Weekly,ChatGPT,1.5,Translation & grammar,17,0,2,14.5,71.6,7,2.8,7.4,0,7,1,3.1,-0.01,Stable,Medium
+STU-00938,India,Female,18,Undergraduate,1,Education,Public,Allowed with disclosure,0,2.98,Monthly,Claude,0.6,Brainstorming,8,0,3,14.7,83.9,5.9,3.9,6.7,6,3,0,3.65,0.67,Improved,Low
+STU-00939,Germany,Female,21,Undergraduate,4,Computer Science,Private,Allowed with disclosure,0,2.92,Several times a day,Microsoft Copilot,8.7,Writing assignments,60,0,4,16.6,96.8,7,3.9,7.2,0,7,0,3.24,0.32,Improved,Medium
+STU-00940,United States,Male,23,Postgraduate,1,Education,Private,Allowed with disclosure,13,3.53,Daily,ChatGPT,7.9,Explaining concepts,9,0,3,18.5,85.4,6.7,4.2,6.5,2,6,0,3.59,0.06,Stable,Medium
+STU-00941,India,Female,18,Undergraduate,1,Engineering,Public,Allowed with disclosure,0,2.83,Monthly,ChatGPT,0.9,Writing assignments,24,0,3,20,93.4,6.7,3.1,6.6,4,5,0,3.16,0.33,Improved,Low
+STU-00942,United States,Female,20,Undergraduate,3,Arts & Humanities,Public,Restricted,0,2.91,Daily,Claude,11.5,Exam preparation,8,0,2,4.9,85.3,8.1,4.3,7.4,3,4,0,2.99,0.08,Stable,Low
+STU-00943,United States,Female,22,Undergraduate,4,Education,Public,Restricted,28,2.72,Never,None,0,,0,0,1,4.4,70.3,5.5,2.8,7.6,0,5,0,2.38,-0.34,Declined,Medium
+STU-00944,India,Female,21,Undergraduate,3,Engineering,Public,Allowed with disclosure,15,2.34,Weekly,ChatGPT,3.1,Writing assignments,30,0,3,13.8,80.4,6.2,2.2,6.5,0,5,0,2.34,0,Stable,Low
+STU-00945,Indonesia,Male,19,Undergraduate,2,Education,Public,Allowed with disclosure,19,2.75,Weekly,ChatGPT,4,Writing assignments,33,0,2,7.5,68.9,4.8,2.8,6.2,4,6,0,2.17,-0.58,Declined,Medium
+STU-00946,India,Male,19,Undergraduate,1,Social Sciences,Public,Allowed,0,3.55,Weekly,Claude,1.7,Writing assignments,38,0,2,14.8,94.7,9,3.2,6.1,7,6,0,3.58,0.03,Stable,Medium
+STU-00947,India,Male,21,Undergraduate,4,Engineering,Public,Restricted,18,3.26,Daily,Perplexity,4.6,Exam preparation,4,1,5,17.2,90.9,5.2,2.3,4.7,3,9,0,3.15,-0.11,Stable,High
+STU-00948,United Kingdom,Male,21,Undergraduate,4,Computer Science,Public,Allowed with disclosure,19,2.45,Daily,ChatGPT,9.9,Coding help,27,1,3,11.5,82.1,4.6,1.1,5.7,3,8,0,2.67,0.22,Improved,High
+STU-00949,Pakistan,Female,20,Undergraduate,2,Social Sciences,Public,Allowed,0,2.79,Monthly,Gemini,0.9,Writing assignments,17,1,3,10,90.8,7.1,2,6.2,0,6,0,2.98,0.19,Improved,Medium
+STU-00950,Germany,Male,19,Undergraduate,1,Social Sciences,Public,Allowed,0,3.56,Monthly,Perplexity,0.8,Explaining concepts,4,0,4,9,96.7,7.2,2.1,5.7,6,6,0,3.58,0.02,Stable,High
+STU-00951,Canada,Male,18,Undergraduate,1,Social Sciences,Public,Banned,0,2.42,Daily,Gemini,9.1,Explaining concepts,13,0,3,11.4,75.3,6.1,2.1,6.5,4,6,0,2.77,0.35,Improved,Medium
+STU-00952,India,Male,18,Undergraduate,1,Computer Science,Public,Allowed with disclosure,7,3.02,Several times a day,ChatGPT,17.9,Writing assignments,58,1,5,13.4,86.6,11.2,4.7,6.1,0,8,0,2.4,-0.62,Declined,High
+STU-00953,Nigeria,Male,24,Postgraduate,2,Law,Public,Restricted,5,2.72,Weekly,Gemini,0.7,Explaining concepts,4,0,4,23.7,69.9,6.3,3.8,7,0,5,0,2.68,-0.04,Stable,Medium
+STU-00954,Nigeria,Male,24,Undergraduate,3,Medicine & Health,Public,Allowed with disclosure,15,3.15,Daily,Microsoft Copilot,7.7,Explaining concepts,16,0,2,13.9,80.3,6.1,3.2,7.1,2,4,0,3.25,0.1,Stable,Medium
+STU-00955,Nigeria,Female,19,Undergraduate,2,Engineering,Private,Allowed,0,2.93,Several times a day,ChatGPT,19.6,Explaining concepts,22,1,4,20,85.9,9.1,2.6,8,2,5,0,3.52,0.59,Improved,Low
+STU-00956,Brazil,Female,20,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,27,2.23,Daily,ChatGPT,11.1,Coding help,32,0,3,1,66.5,8,2.6,5.1,1,8,0,1.96,-0.27,Declined,High
+STU-00957,Nigeria,Female,21,Undergraduate,4,Arts & Humanities,Public,Banned,9,2.71,Never,None,0,,0,0,2,2.1,67.1,7.1,2.7,6.8,2,6,0,2.4,-0.31,Declined,Medium
+STU-00958,India,Male,21,Undergraduate,4,Business & Economics,Public,Allowed,0,4,Daily,ChatGPT,3.4,Explaining concepts,14,0,3,23.1,78.9,4.8,2.5,7.7,3,8,0,3.79,-0.21,Declined,High
+STU-00959,Indonesia,Female,21,Undergraduate,3,Business & Economics,Public,Restricted,29,3.23,Weekly,DeepSeek,1.8,Exam preparation,8,0,4,3.4,84.3,9.1,6.1,7.5,4,6,0,2.79,-0.44,Declined,Medium
+STU-00960,United States,Male,20,Undergraduate,3,Arts & Humanities,Private,Allowed with disclosure,13,2.97,Daily,DeepSeek,5.6,Brainstorming,16,0,3,8.2,83.4,6.6,2.4,8,0,6,0,2.9,-0.07,Stable,Medium
+STU-00961,India,Male,19,Undergraduate,1,Mathematics,Public,Allowed,0,2.69,Several times a day,ChatGPT,11.5,Coding help,43,0,3,5.6,73.4,6.2,3.9,6.8,3,5,0,2.47,-0.22,Declined,Low
+STU-00962,Nigeria,Female,21,Undergraduate,4,Business & Economics,Public,Restricted,0,2.19,Daily,ChatGPT,4.3,Research & summaries,13,1,3,18.1,83.5,11,3.4,6,5,7,0,2.8,0.61,Improved,Medium
+STU-00963,United States,Female,18,Undergraduate,1,Mathematics,Public,Allowed with disclosure,0,3.26,Monthly,ChatGPT,1,Explaining concepts,12,0,4,16.1,82.9,4.3,2.2,7.1,3,5,0,3.41,0.15,Improved,Low
+STU-00964,Brazil,Female,20,Undergraduate,2,Natural Sciences,Public,Allowed with disclosure,0,2.8,Monthly,ChatGPT,0.5,Writing assignments,19,1,3,11.8,76.3,8.6,5.4,8.1,1,6,0,2.79,-0.01,Stable,Medium
+STU-00965,Pakistan,Female,20,Undergraduate,3,Education,Public,Allowed with disclosure,0,2.75,Daily,Microsoft Copilot,11.7,Writing assignments,49,0,5,13.4,69.4,4.5,1.6,7.1,0,7,0,2.5,-0.25,Declined,Medium
+STU-00966,Nigeria,Male,20,Undergraduate,2,Engineering,Public,Allowed,27,3.49,Daily,ChatGPT,9,Coding help,43,0,4,19.1,72.6,9.2,5.8,4.1,1,10,0,2.52,-0.97,Declined,High
+STU-00967,India,Male,20,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,0,3.3,Daily,Microsoft Copilot,5.7,Explaining concepts,19,0,3,12.5,82.5,6.9,2.1,6.9,6,4,0,3.58,0.28,Improved,Low
+STU-00968,United States,Male,23,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,5,3.28,Monthly,ChatGPT,0.7,Exam preparation,2,0,3,5,89.7,4.8,1.9,7.4,2,4,0,3.56,0.28,Improved,Low
+STU-00969,India,Male,24,Undergraduate,4,Natural Sciences,Public,Restricted,13,3.76,Weekly,ChatGPT,1.9,Exam preparation,6,0,4,12.5,80.7,5.3,1.3,8.3,0,4,0,3.65,-0.11,Stable,Medium
+STU-00970,United States,Male,23,Postgraduate,1,Computer Science,Private,Allowed,9,3.26,Weekly,ChatGPT,2.4,Research & summaries,21,0,4,19.8,97.2,7.1,1.9,8.6,0,5,0,3.36,0.1,Stable,Medium
+STU-00971,United Kingdom,Female,20,Undergraduate,3,Engineering,Public,Allowed with disclosure,30,2.14,Daily,Perplexity,9.5,Brainstorming,18,0,3,4.1,61.4,5.4,2.7,5.6,3,7,0,1.6,-0.54,Declined,Medium
+STU-00972,India,Male,20,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,0,3.34,Daily,ChatGPT,6.5,Writing assignments,56,1,4,4.6,98.7,4.8,2.1,7.9,1,2,0,3.28,-0.06,Stable,Low
+STU-00973,Canada,Male,20,Undergraduate,2,Social Sciences,Public,Allowed with disclosure,12,3.23,Weekly,ChatGPT,1.6,Coding help,17,0,3,14.2,97.1,4.3,2.2,6.2,1,6,0,3.57,0.34,Improved,High
+STU-00974,United Kingdom,Female,18,Undergraduate,1,Arts & Humanities,Public,Allowed,0,3.37,Weekly,ChatGPT,1.3,Exam preparation,12,0,3,9.9,99.1,9.4,1.7,7,2,4,0,3.44,0.07,Stable,Low
+STU-00975,United States,Male,20,Undergraduate,2,Medicine & Health,Public,Allowed with disclosure,0,2.52,Weekly,ChatGPT,3.6,Research & summaries,23,0,3,27.2,86.9,7.2,1.9,6.7,3,6,0,3.52,1,Improved,Low
+STU-00976,India,Female,23,Postgraduate,2,Medicine & Health,Public,Allowed with disclosure,27,3.81,Several times a day,ChatGPT,8.9,Translation & grammar,23,0,2,13.9,80.2,8.9,3.3,8.4,3,6,0,3.04,-0.77,Declined,Medium
+STU-00977,Canada,Male,20,Undergraduate,3,Computer Science,Public,Allowed with disclosure,0,2.44,Daily,Perplexity,5.7,Research & summaries,25,0,3,27.7,95.5,6.6,2.3,6.9,3,4,0,3.14,0.7,Improved,Low
+STU-00978,United States,Non-binary,21,Undergraduate,4,Medicine & Health,Public,Allowed with disclosure,12,2.68,Weekly,ChatGPT,3,Research & summaries,25,0,3,25.4,67.5,3.3,1.5,5.2,4,8,0,2.37,-0.31,Declined,Medium
+STU-00979,United Kingdom,Male,28,Postgraduate,1,Medicine & Health,Public,Restricted,25,3.44,Daily,Claude,5.3,Research & summaries,27,0,3,17.7,70.2,9.9,3.2,8.1,5,8,0,2.98,-0.46,Declined,High
+STU-00980,Nigeria,Female,18,Undergraduate,1,Social Sciences,Public,Allowed with disclosure,0,2.89,Monthly,Microsoft Copilot,0.7,Explaining concepts,0,1,1,12.3,66.8,8.6,3.7,5.6,3,6,0,2.81,-0.08,Stable,Medium
+STU-00981,Philippines,Female,23,Undergraduate,4,Business & Economics,Public,Allowed with disclosure,0,2.43,Daily,Gemini,7.7,Research & summaries,35,0,2,14,78.5,8.6,4.1,5.3,7,7,0,2.4,-0.03,Stable,Low
+STU-00982,Canada,Female,21,Undergraduate,3,Social Sciences,Private,Allowed with disclosure,0,2.85,Weekly,ChatGPT,0.7,Brainstorming,12,0,4,20.7,78.8,4.5,2,8.5,2,5,0,3.24,0.39,Improved,Low
+STU-00983,Nigeria,Female,23,Postgraduate,2,Engineering,Private,Banned,15,3.35,Monthly,ChatGPT,0.5,Explaining concepts,0,0,5,26,69.8,5.9,0.9,6.7,1,10,0,3.56,0.21,Improved,High
+STU-00984,Brazil,Female,25,Postgraduate,1,Business & Economics,Public,Restricted,30,3.67,Weekly,ChatGPT,1.9,Writing assignments,23,0,4,13.1,53,5.7,2.7,6.3,5,6,0,2.44,-1.23,Declined,Medium
+STU-00985,Indonesia,Female,20,Undergraduate,3,Medicine & Health,Public,Allowed,17,3.07,Weekly,Gemini,1.4,Coding help,25,0,3,16.4,81.8,7.2,4,7.7,5,8,0,2.92,-0.15,Declined,High
+STU-00986,Canada,Female,29,Postgraduate,1,Computer Science,Private,Allowed,11,3.31,Weekly,ChatGPT,3.6,Research & summaries,17,0,3,21.3,77.6,3.2,1.3,7.5,2,4,0,3.58,0.27,Improved,Low
+STU-00987,Canada,Female,21,Undergraduate,4,Law,Public,Restricted,11,2.62,Daily,Perplexity,4.4,Research & summaries,18,0,3,20.4,87.9,7.9,4.2,4.5,0,7,0,2.86,0.24,Improved,High
+STU-00988,Nigeria,Non-binary,18,Undergraduate,1,Law,Private,Allowed with disclosure,0,3.09,Monthly,Gemini,0.6,Explaining concepts,2,0,2,14.8,83.2,8.1,2.4,9.3,0,4,0,3.4,0.31,Improved,Low
+STU-00989,United States,Male,21,Undergraduate,3,Engineering,Public,Allowed with disclosure,26,3.17,Weekly,ChatGPT,1.7,Translation & grammar,21,0,3,23.4,77.4,4,1.4,5.8,0,8,0,2.67,-0.5,Declined,Low
+STU-00990,Nigeria,Male,23,Postgraduate,2,Computer Science,Public,Allowed,8,3.67,Several times a day,Microsoft Copilot,11.1,Explaining concepts,26,0,3,14.3,100,6.8,3.3,6.7,3,7,0,3.59,-0.08,Stable,High
+STU-00991,India,Male,20,Undergraduate,3,Social Sciences,Public,Allowed with disclosure,19,3.15,Several times a day,ChatGPT,20.1,Translation & grammar,27,0,4,3.6,70.9,8.8,4.4,4,5,6,0,2.32,-0.83,Declined,High
+STU-00992,Australia,Male,21,Undergraduate,4,Business & Economics,Public,Restricted,0,3.82,Several times a day,ChatGPT,22.6,Research & summaries,19,1,5,27.1,99.9,10.3,4.7,7.8,5,5,0,3.75,-0.07,Stable,Medium
+STU-00993,India,Female,18,Undergraduate,1,Business & Economics,Private,Allowed with disclosure,0,2.65,Weekly,ChatGPT,2.9,Exam preparation,3,0,1,13,80.8,7.6,3.3,5.6,4,7,0,2.72,0.07,Stable,Medium
+STU-00994,United States,Female,21,Undergraduate,4,Medicine & Health,Public,Restricted,0,3.12,Daily,ChatGPT,6.4,Explaining concepts,3,0,4,22.4,91.7,10.3,5.1,6.1,4,9,0,3.42,0.3,Improved,High
+STU-00995,United States,Male,26,Postgraduate,2,Social Sciences,Public,Allowed,0,2.45,Monthly,ChatGPT,0.7,Explaining concepts,0,0,1,14,81.4,7.7,1.5,8.4,0,4,0,3.32,0.87,Improved,Low
+STU-00996,India,Male,20,Undergraduate,2,Arts & Humanities,Public,Allowed with disclosure,0,3.22,Monthly,ChatGPT,0.3,Writing assignments,22,0,3,20.2,80.1,6.2,2.7,6.1,0,6,0,3.35,0.13,Stable,Low
+STU-00997,Nigeria,Female,21,Undergraduate,4,Education,Public,Allowed,0,2.78,Weekly,ChatGPT,1.7,Explaining concepts,9,0,3,15.2,84.1,5.7,2.3,6.8,3,3,0,3.23,0.45,Improved,Medium
+STU-00998,India,Male,20,Undergraduate,3,Computer Science,Public,Allowed,9,3.4,Several times a day,Claude,21.1,Coding help,40,0,4,20.5,93,10.4,5.6,6.6,0,8,0,3.08,-0.32,Declined,High
+STU-00999,United States,Male,20,Undergraduate,3,Engineering,Public,Allowed with disclosure,10,3.36,Weekly,Gemini,2,Translation & grammar,10,0,3,22.8,83.9,5.6,2.5,7.1,6,5,0,3.87,0.51,Improved,Low
+STU-01000,India,Female,23,Postgraduate,1,Arts & Humanities,Public,Restricted,0,3.1,Weekly,Microsoft Copilot,1.7,Explaining concepts,7,0,3,14.8,77.5,7.4,1.7,8.3,4,4,0,2.86,-0.24,Declined,Low

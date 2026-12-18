@@ -1,0 +1,1142 @@
+{
+ "dataset_type": "relational",
+ "tables": {
+  "students": {
+   "dataset_type": "tabular",
+   "columns": {
+    "student_id": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "sequence",
+       "if": "DEFAULT",
+       "parameters": {
+        "prefix": "STU-",
+        "start": 1,
+        "step": 1,
+        "padding": 5
+       }
+      }
+     ],
+     "unique": true
+    },
+    "country": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "United States",
+          "percentage": 22
+         },
+         {
+          "value": "India",
+          "percentage": 20
+         },
+         {
+          "value": "United Kingdom",
+          "percentage": 10
+         },
+         {
+          "value": "Canada",
+          "percentage": 7
+         },
+         {
+          "value": "Nigeria",
+          "percentage": 7
+         },
+         {
+          "value": "Australia",
+          "percentage": 6
+         },
+         {
+          "value": "Germany",
+          "percentage": 6
+         },
+         {
+          "value": "Pakistan",
+          "percentage": 6
+         },
+         {
+          "value": "Philippines",
+          "percentage": 6
+         },
+         {
+          "value": "Brazil",
+          "percentage": 5
+         },
+         {
+          "value": "Indonesia",
+          "percentage": 5
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "gender": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Female",
+          "percentage": 51
+         },
+         {
+          "value": "Male",
+          "percentage": 45
+         },
+         {
+          "value": "Non-binary",
+          "percentage": 2
+         },
+         {
+          "value": "Prefer not to say",
+          "percentage": 2
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "age": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "{degree_level} == 'Postgraduate'",
+       "parameters": {
+        "equation": "{year_of_study} + 21 + if_else(random_int(1, 100) <= 55, random_int(0, 1), random_int(2, 7))"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "{year_of_study} + 17 + if_else(random_int(1, 100) <= 62, 0, if_else(random_int(1, 100) <= 70, 1, random_int(2, 4)))"
+       }
+      }
+     ]
+    },
+    "degree_level": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Undergraduate",
+          "percentage": 82
+         },
+         {
+          "value": "Postgraduate",
+          "percentage": 18
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "year_of_study": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{degree_level} == 'Postgraduate'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 1,
+          "percentage": 60
+         },
+         {
+          "value": 2,
+          "percentage": 40
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 1,
+          "percentage": 28
+         },
+         {
+          "value": 2,
+          "percentage": 26
+         },
+         {
+          "value": 3,
+          "percentage": 24
+         },
+         {
+          "value": 4,
+          "percentage": 22
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "field_of_study": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Computer Science",
+          "percentage": 16
+         },
+         {
+          "value": "Engineering",
+          "percentage": 14
+         },
+         {
+          "value": "Business & Economics",
+          "percentage": 16
+         },
+         {
+          "value": "Medicine & Health",
+          "percentage": 11
+         },
+         {
+          "value": "Natural Sciences",
+          "percentage": 9
+         },
+         {
+          "value": "Social Sciences",
+          "percentage": 10
+         },
+         {
+          "value": "Arts & Humanities",
+          "percentage": 9
+         },
+         {
+          "value": "Law",
+          "percentage": 5
+         },
+         {
+          "value": "Education",
+          "percentage": 5
+         },
+         {
+          "value": "Mathematics",
+          "percentage": 5
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "university_type": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Public",
+          "percentage": 68
+         },
+         {
+          "value": "Private",
+          "percentage": 32
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "university_ai_policy": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Allowed",
+          "percentage": 22
+         },
+         {
+          "value": "Allowed with disclosure",
+          "percentage": 41
+         },
+         {
+          "value": "Restricted",
+          "percentage": 27
+         },
+         {
+          "value": "Banned",
+          "percentage": 10
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "part_time_job_hours_per_week": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "random_int(1, 100) <= 52",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "if_else(random_int(1, 100) <= 62, random_int(5, 15), random_int(16, 30))"
+       }
+      }
+     ]
+    },
+    "previous_gpa": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(1.2, min(4.0, 3.0 + 0.42 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 2)"
+       }
+      }
+     ]
+    },
+    "ai_use_frequency": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{university_ai_policy} == 'Banned'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Never",
+          "percentage": 20
+         },
+         {
+          "value": "Monthly",
+          "percentage": 20
+         },
+         {
+          "value": "Weekly",
+          "percentage": 30
+         },
+         {
+          "value": "Daily",
+          "percentage": 22
+         },
+         {
+          "value": "Several times a day",
+          "percentage": 8
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{field_of_study} == 'Computer Science'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Never",
+          "percentage": 3
+         },
+         {
+          "value": "Monthly",
+          "percentage": 7
+         },
+         {
+          "value": "Weekly",
+          "percentage": 25
+         },
+         {
+          "value": "Daily",
+          "percentage": 40
+         },
+         {
+          "value": "Several times a day",
+          "percentage": 25
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{field_of_study} in ('Arts & Humanities', 'Law', 'Education')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Never",
+          "percentage": 12
+         },
+         {
+          "value": "Monthly",
+          "percentage": 18
+         },
+         {
+          "value": "Weekly",
+          "percentage": 35
+         },
+         {
+          "value": "Daily",
+          "percentage": 25
+         },
+         {
+          "value": "Several times a day",
+          "percentage": 10
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Never",
+          "percentage": 7
+         },
+         {
+          "value": "Monthly",
+          "percentage": 13
+         },
+         {
+          "value": "Weekly",
+          "percentage": 33
+         },
+         {
+          "value": "Daily",
+          "percentage": 33
+         },
+         {
+          "value": "Several times a day",
+          "percentage": 14
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "ai_tool_primary": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{ai_use_frequency} == 'Never'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "None",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "ChatGPT",
+          "percentage": 52
+         },
+         {
+          "value": "Gemini",
+          "percentage": 15
+         },
+         {
+          "value": "Microsoft Copilot",
+          "percentage": 10
+         },
+         {
+          "value": "Claude",
+          "percentage": 9
+         },
+         {
+          "value": "DeepSeek",
+          "percentage": 8
+         },
+         {
+          "value": "Perplexity",
+          "percentage": 6
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "ai_hours_per_week": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{ai_use_frequency} == 'Never'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{ai_use_frequency} == 'Monthly'",
+       "parameters": {
+        "equation": "round(random_float(0.2, 1), 1)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{ai_use_frequency} == 'Weekly'",
+       "parameters": {
+        "equation": "round(random_float(0.5, 4), 1)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "{ai_use_frequency} == 'Daily'",
+       "parameters": {
+        "equation": "round(random_float(3, 12), 1)"
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(random_float(8, 25), 1)"
+       }
+      }
+     ]
+    },
+    "ai_use_purpose": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "null_injection",
+       "if": "{ai_use_frequency} == 'Never'",
+       "parameters": {
+        "base_strategy": "categorical",
+        "base_parameters": {
+         "distribution": [
+          {
+           "value": "x",
+           "percentage": 100
+          }
+         ]
+        },
+        "null_rate": 1.0
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{field_of_study} in ('Computer Science', 'Mathematics')",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Coding help",
+          "percentage": 45
+         },
+         {
+          "value": "Explaining concepts",
+          "percentage": 20
+         },
+         {
+          "value": "Writing assignments",
+          "percentage": 10
+         },
+         {
+          "value": "Research & summaries",
+          "percentage": 10
+         },
+         {
+          "value": "Exam preparation",
+          "percentage": 10
+         },
+         {
+          "value": "Brainstorming",
+          "percentage": 5
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Explaining concepts",
+          "percentage": 24
+         },
+         {
+          "value": "Writing assignments",
+          "percentage": 22
+         },
+         {
+          "value": "Research & summaries",
+          "percentage": 18
+         },
+         {
+          "value": "Exam preparation",
+          "percentage": 16
+         },
+         {
+          "value": "Brainstorming",
+          "percentage": 8
+         },
+         {
+          "value": "Translation & grammar",
+          "percentage": 7
+         },
+         {
+          "value": "Coding help",
+          "percentage": 5
+         }
+        ]
+       }
+      }
+     ],
+     "nullable": true
+    },
+    "ai_generated_work_pct": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{ai_use_frequency} == 'Never'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "max(0, min(90, round(if_else({ai_use_purpose} == 'Writing assignments', 45, if_else({ai_use_purpose} == 'Coding help', 30, if_else({ai_use_purpose} == 'Research & summaries', 25, if_else({ai_use_purpose} == 'Translation & grammar', 18, if_else({ai_use_purpose} == 'Brainstorming', 15, if_else({ai_use_purpose} == 'Explaining concepts', 12, 8)))))) * if_else({ai_use_frequency} == 'Monthly', 0.4, if_else({ai_use_frequency} == 'Weekly', 0.8, if_else({ai_use_frequency} == 'Daily', 1.1, 1.4))) * if_else({university_ai_policy} == 'Allowed', 1.15, if_else({university_ai_policy} == 'Allowed with disclosure', 1.0, if_else({university_ai_policy} == 'Restricted', 0.75, 0.5))) + random_float(-8, 8))))"
+       }
+      }
+     ]
+    },
+    "paid_ai_subscription": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{ai_use_frequency} == 'Never'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "false",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{ai_use_frequency} == 'Several times a day'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 45
+         },
+         {
+          "value": "false",
+          "percentage": 55
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{ai_use_frequency} == 'Daily'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 28
+         },
+         {
+          "value": "false",
+          "percentage": 72
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{ai_use_frequency} == 'Weekly'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 10
+         },
+         {
+          "value": "false",
+          "percentage": 90
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 3
+         },
+         {
+          "value": "false",
+          "percentage": 97
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "ai_trust_level": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{ai_use_frequency} == 'Never'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 1,
+          "percentage": 35
+         },
+         {
+          "value": 2,
+          "percentage": 35
+         },
+         {
+          "value": 3,
+          "percentage": 22
+         },
+         {
+          "value": 4,
+          "percentage": 6
+         },
+         {
+          "value": 5,
+          "percentage": 2
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{ai_use_frequency} == 'Several times a day'",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 1,
+          "percentage": 2
+         },
+         {
+          "value": 2,
+          "percentage": 8
+         },
+         {
+          "value": 3,
+          "percentage": 30
+         },
+         {
+          "value": 4,
+          "percentage": 40
+         },
+         {
+          "value": 5,
+          "percentage": 20
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 1,
+          "percentage": 6
+         },
+         {
+          "value": 2,
+          "percentage": 18
+         },
+         {
+          "value": 3,
+          "percentage": 40
+         },
+         {
+          "value": 4,
+          "percentage": 28
+         },
+         {
+          "value": 5,
+          "percentage": 8
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "study_hours_per_week": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(1, min(45, (if_else({field_of_study} == 'Computer Science', 18, if_else({field_of_study} == 'Engineering', 20, if_else({field_of_study} == 'Business & Economics', 14, if_else({field_of_study} == 'Medicine & Health', 25, if_else({field_of_study} == 'Natural Sciences', 18, if_else({field_of_study} == 'Social Sciences', 13, if_else({field_of_study} == 'Arts & Humanities', 12, if_else({field_of_study} == 'Law', 22, if_else({field_of_study} == 'Education', 13, if_else({field_of_study} == 'Mathematics', 19, 15)))))))))) - 0.25 * {part_time_job_hours_per_week} + 2 * ({previous_gpa} - 3)) + 5 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 1)"
+       }
+      }
+     ]
+    },
+    "attendance_pct": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(35, min(100, (84 - 0.35 * {part_time_job_hours_per_week} + 6 * ({previous_gpa} - 3)) + 9 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 1)"
+       }
+      }
+     ]
+    },
+    "screen_time_hours_per_day": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(2, min(16, (6.5 + 0.1 * {ai_hours_per_week}) + 2 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 1)"
+       }
+      }
+     ]
+    },
+    "social_media_hours_per_day": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round({screen_time_hours_per_day} * round(max(0.05, min(0.85, 0.4 + 0.13 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 3), 1)"
+       }
+      }
+     ]
+    },
+    "sleep_hours_per_night": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(3.5, min(10, (7.3 - 0.15 * {social_media_hours_per_day} - 0.03 * {part_time_job_hours_per_week}) + 0.9 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 1)"
+       }
+      }
+     ]
+    },
+    "exercise_days_per_week": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": 0,
+          "percentage": 18
+         },
+         {
+          "value": 1,
+          "percentage": 16
+         },
+         {
+          "value": 2,
+          "percentage": 18
+         },
+         {
+          "value": 3,
+          "percentage": 18
+         },
+         {
+          "value": 4,
+          "percentage": 12
+         },
+         {
+          "value": 5,
+          "percentage": 9
+         },
+         {
+          "value": 6,
+          "percentage": 5
+         },
+         {
+          "value": 7,
+          "percentage": 4
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "stress_level": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(1, min(10, (5 + 0.07 * {part_time_job_hours_per_week} + 0.06 * ({study_hours_per_week} - 16) - 0.7 * ({sleep_hours_per_night} - 7) + 0.25 * {social_media_hours_per_day} - 0.7 + if_else({field_of_study} == 'Computer Science', 0.3, if_else({field_of_study} == 'Engineering', 0.5, if_else({field_of_study} == 'Business & Economics', 0.1, if_else({field_of_study} == 'Medicine & Health', 1.1, if_else({field_of_study} == 'Natural Sciences', 0.4, if_else({field_of_study} == 'Social Sciences', 0.0, if_else({field_of_study} == 'Arts & Humanities', -0.1, if_else({field_of_study} == 'Law', 0.8, if_else({field_of_study} == 'Education', 0.0, if_else({field_of_study} == 'Mathematics', 0.4, 0)))))))))) - 0.2 * {exercise_days_per_week} + 0.012 * {ai_generated_work_pct} + if_else({year_of_study} == 4, 0.5, 0)) + 1.3 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 0)"
+       }
+      }
+     ]
+    },
+    "academic_integrity_flag": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{ai_generated_work_pct} == 0",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "false",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "random_float(0, 1) < 0.0016 * {ai_generated_work_pct} * if_else({university_ai_policy} == 'Banned', 2.5, if_else({university_ai_policy} == 'Restricted', 1.6, if_else({university_ai_policy} == 'Allowed with disclosure', 0.8, 0.3)))",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "true",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "false",
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "semester_gpa": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round(max(0.0, min(4.0, (1.6 + 0.6 * {previous_gpa} + 0.022 * ({study_hours_per_week} - 16) + 0.011 * ({attendance_pct} - 82) - 0.09 * abs({sleep_hours_per_night} - 7.5) - 0.006 * {part_time_job_hours_per_week} - 0.035 * {social_media_hours_per_day} - 0.04 * ({stress_level} - 5) + if_else({ai_use_purpose} in ('Explaining concepts', 'Exam preparation', 'Coding help', 'Research & summaries'), 0.02 * min({ai_hours_per_week}, 8), 0) - 0.007 * {ai_generated_work_pct} - 0.02 * max(0, {ai_hours_per_week} - 15)) + 0.2 * (random_float(-1, 1) + random_float(-1, 1) + random_float(-1, 1)))), 2)"
+       }
+      }
+     ]
+    },
+    "gpa_change": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "calculated",
+       "if": "DEFAULT",
+       "parameters": {
+        "equation": "round({semester_gpa} - {previous_gpa}, 2)"
+       }
+      }
+     ]
+    },
+    "grade_trend": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "{gpa_change} >= 0.15",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Improved",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "{gpa_change} <= -0.15",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Declined",
+          "percentage": 100
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "Stable",
+          "percentage": 100
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "burnout_risk": {
+     "data_type": "string",
+     "rules": [
+      {
+       "generate_via": "categorical",
+       "if": "({stress_level} + if_else({sleep_hours_per_night} < 6, 1.5, 0) + {part_time_job_hours_per_week} / 12 + if_else({exercise_days_per_week} <= 1, 1, 0)) >= 10",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "High",
+          "percentage": 72
+         },
+         {
+          "value": "Medium",
+          "percentage": 24
+         },
+         {
+          "value": "Low",
+          "percentage": 4
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "({stress_level} + if_else({sleep_hours_per_night} < 6, 1.5, 0) + {part_time_job_hours_per_week} / 12 + if_else({exercise_days_per_week} <= 1, 1, 0)) >= 7.5",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "High",
+          "percentage": 32
+         },
+         {
+          "value": "Medium",
+          "percentage": 53
+         },
+         {
+          "value": "Low",
+          "percentage": 15
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "({stress_level} + if_else({sleep_hours_per_night} < 6, 1.5, 0) + {part_time_job_hours_per_week} / 12 + if_else({exercise_days_per_week} <= 1, 1, 0)) >= 5.5",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "High",
+          "percentage": 7
+         },
+         {
+          "value": "Medium",
+          "percentage": 50
+         },
+         {
+          "value": "Low",
+          "percentage": 43
+         }
+        ]
+       }
+      },
+      {
+       "generate_via": "categorical",
+       "if": "DEFAULT",
+       "parameters": {
+        "distribution": [
+         {
+          "value": "High",
+          "percentage": 2
+         },
+         {
+          "value": "Medium",
+          "percentage": 18
+         },
+         {
+          "value": "Low",
+          "percentage": 80
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "total_rows": 10000
+  }
+ },
+ "total_rows": 10000,
+ "dataset_name": "Student AI Use, Study Habits and Grades 2026"
+}
